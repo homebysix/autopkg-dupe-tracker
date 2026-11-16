@@ -329,6 +329,163 @@
       "verdict": "recommend"
     },
     {
+      "app_name": "OpenWebStart",
+      "criteria": [
+        {
+          "key": "codesig",
+          "label": "CodeSignatureVerifier"
+        },
+        {
+          "key": "endofcheck",
+          "label": "EndOfCheckPhase"
+        },
+        {
+          "key": "source",
+          "label": "Source resilience"
+        },
+        {
+          "key": "arch",
+          "label": "Architecture support"
+        },
+        {
+          "key": "release",
+          "label": "Release/channel support"
+        },
+        {
+          "key": "history",
+          "label": "First commit tiebreaker"
+        }
+      ],
+      "deprecate": [
+        {
+          "dependent_count": 1,
+          "reason": "no CodeSignatureVerifier",
+          "rel_path": "OpenWebStart/OpenWebStart.download.recipe.yaml",
+          "repo": "markkenny-recipes",
+          "score": 5.75
+        }
+      ],
+      "deprecation_message": "Consider switching to OpenWebStart recipes in the nstrauss-recipes repo. This recipe is deprecated and will be removed in the future.",
+      "duplicate_confidence": "HIGH",
+      "id": "d1b0bb343d0f",
+      "keep": [
+        {
+          "reason": "has CodeSignatureVerifier; has EndOfCheckPhase; has architecture input; github source",
+          "rel_path": "OpenWebStart/OpenWebStart.download.recipe",
+          "repo": "nstrauss-recipes",
+          "score": 10.35
+        }
+      ],
+      "keeper_confidence": "HIGH",
+      "match_reasons": [
+        "same github source",
+        "same normalized name and source domain",
+        "same normalized recipe name",
+        "similar name plus weak identity match"
+      ],
+      "member_count": 2,
+      "members": [
+        {
+          "artifact_formats": [
+            "dmg"
+          ],
+          "codesig_authorities": [],
+          "dependent_count": 1,
+          "dependent_repos": [
+            "markkenny-recipes"
+          ],
+          "description": "Download the latest release of the OpenWebStart installer from GitHub. Taken from NStraus and added platform running on YML",
+          "display_name": "OpenWebStart",
+          "first_commit": "2024-01-30T22:01:18+01:00",
+          "has_arch_var": false,
+          "has_codesig": false,
+          "has_endofcheck": true,
+          "has_release_var": false,
+          "identifier": "com.github.markkenny.autopkg.download.OpenWebStart",
+          "input_vars": [
+            "NAME"
+          ],
+          "name_key": "openwebstart",
+          "parent_recipe": "",
+          "processors": [
+            "GitHubReleasesInfoProvider",
+            "URLDownloader",
+            "EndOfCheckPhase"
+          ],
+          "rel_path": "OpenWebStart/OpenWebStart.download.recipe.yaml",
+          "repo": "markkenny-recipes",
+          "skip_reason": null,
+          "source_domain": "github.com",
+          "source_key": "karakun/openwebstart",
+          "source_type": "github"
+        },
+        {
+          "artifact_formats": [
+            "dmg"
+          ],
+          "codesig_authorities": [
+            "anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = M975RKD6AX"
+          ],
+          "dependent_count": 1,
+          "dependent_repos": [
+            "nstrauss-recipes"
+          ],
+          "description": "Download the latest release of the OpenWebStart installer from GitHub.\n    \nAcceptable values for ARCH include:\n- aarch64 (Apple Silicon, default)\n- x64 (Intel)\n",
+          "display_name": "OpenWebStart",
+          "first_commit": "2019-12-09T22:50:14-06:00",
+          "has_arch_var": true,
+          "has_codesig": true,
+          "has_endofcheck": true,
+          "has_release_var": false,
+          "identifier": "com.github.nstrauss.download.OpenWebStart",
+          "input_vars": [
+            "ARCH",
+            "NAME"
+          ],
+          "name_key": "openwebstart",
+          "parent_recipe": "",
+          "processors": [
+            "GitHubReleasesInfoProvider",
+            "URLDownloader",
+            "EndOfCheckPhase",
+            "CodeSignatureVerifier"
+          ],
+          "rel_path": "OpenWebStart/OpenWebStart.download.recipe",
+          "repo": "nstrauss-recipes",
+          "skip_reason": null,
+          "source_domain": "github.com",
+          "source_key": "karakun/openwebstart",
+          "source_type": "github"
+        }
+      ],
+      "rationale": [
+        {
+          "category": "duplicate",
+          "text": "same github source; same normalized name and source domain; same normalized recipe name; similar name plus weak identity match"
+        },
+        {
+          "category": "artifact",
+          "text": "same artifact format: dmg"
+        },
+        {
+          "category": "keeper",
+          "text": "has CodeSignatureVerifier; has EndOfCheckPhase; has architecture input; github source"
+        },
+        {
+          "category": "deprecate",
+          "text": "markkenny-recipes: no CodeSignatureVerifier"
+        }
+      ],
+      "substitutability": {
+        "compatible_artifact": true,
+        "notes": [
+          "same artifact format: dmg"
+        ],
+        "same_product": true
+      },
+      "verdict": "recommend"
+    },
+    {
       "app_name": "Signal",
       "criteria": [
         {
@@ -8843,6 +9000,162 @@
         {
           "category": "deprecate",
           "text": "peshay-recipes: no CodeSignatureVerifier"
+        }
+      ],
+      "substitutability": {
+        "compatible_artifact": true,
+        "notes": [
+          "same artifact format: dmg"
+        ],
+        "same_product": true
+      },
+      "verdict": "recommend"
+    },
+    {
+      "app_name": "Mister Horse Product Manager",
+      "criteria": [
+        {
+          "key": "codesig",
+          "label": "CodeSignatureVerifier"
+        },
+        {
+          "key": "endofcheck",
+          "label": "EndOfCheckPhase"
+        },
+        {
+          "key": "source",
+          "label": "Source resilience"
+        },
+        {
+          "key": "arch",
+          "label": "Architecture support"
+        },
+        {
+          "key": "release",
+          "label": "Release/channel support"
+        },
+        {
+          "key": "history",
+          "label": "First commit tiebreaker"
+        }
+      ],
+      "deprecate": [
+        {
+          "dependent_count": 1,
+          "reason": "weaker duplicate",
+          "rel_path": "Mister Horse/MisterHorseProductManager.download.recipe.yaml",
+          "repo": "markkenny-recipes",
+          "score": 7.25
+        }
+      ],
+      "deprecation_message": "Consider switching to Mister Horse Product Manager recipes in the jannheider-recipes repo. This recipe is deprecated and will be removed in the future.",
+      "duplicate_confidence": "HIGH",
+      "id": "3a24c282f844",
+      "keep": [
+        {
+          "reason": "has CodeSignatureVerifier; has EndOfCheckPhase; url source; has useful description",
+          "rel_path": "Mister Horse Product Manager/Mister Horse Product Manager.download.recipe",
+          "repo": "jannheider-recipes",
+          "score": 7.85
+        }
+      ],
+      "keeper_confidence": "LOW",
+      "match_reasons": [
+        "same normalized name and code signing authority",
+        "same normalized name and source domain",
+        "same normalized recipe name",
+        "same url source",
+        "similar name plus weak identity match"
+      ],
+      "member_count": 2,
+      "members": [
+        {
+          "artifact_formats": [
+            "dmg"
+          ],
+          "codesig_authorities": [
+            "anchor apple generic and identifier \"com.misterhorse.ProductManager\" and (certificate leaf[field.1.2.840.113635.100.6.1.9] /* exists */ or certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = H6366SAGL3)"
+          ],
+          "dependent_count": 3,
+          "dependent_repos": [
+            "jannheider-recipes"
+          ],
+          "description": "Downloads the latest version of Mister Horse Product Manager.",
+          "display_name": "Mister Horse Product Manager",
+          "first_commit": "2022-12-14T19:23:29+01:00",
+          "has_arch_var": false,
+          "has_codesig": true,
+          "has_endofcheck": true,
+          "has_release_var": false,
+          "identifier": "com.github.jannheider.download.MisterHorseProductManager",
+          "input_vars": [
+            "NAME"
+          ],
+          "name_key": "misterhorseproductmanager",
+          "parent_recipe": "",
+          "processors": [
+            "URLDownloader",
+            "EndOfCheckPhase",
+            "CodeSignatureVerifier",
+            "Versioner"
+          ],
+          "rel_path": "Mister Horse Product Manager/Mister Horse Product Manager.download.recipe",
+          "repo": "jannheider-recipes",
+          "skip_reason": null,
+          "source_domain": "misterhorse.com",
+          "source_key": "misterhorse.com/downloads/product-manager/osx",
+          "source_type": "url"
+        },
+        {
+          "artifact_formats": [
+            "dmg"
+          ],
+          "codesig_authorities": [
+            "anchor apple generic and identifier \"com.misterhorse.ProductManager\" and (certificate leaf[field.1.2.840.113635.100.6.1.9] /* exists */ or certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = H6366SAGL3)"
+          ],
+          "dependent_count": 1,
+          "dependent_repos": [
+            "markkenny-recipes"
+          ],
+          "description": "Downloads the latest version of Mister Horse Product Manager.",
+          "display_name": "Mister Horse Product Manager",
+          "first_commit": "2026-11-10T18:32:37+01:00",
+          "has_arch_var": false,
+          "has_codesig": true,
+          "has_endofcheck": true,
+          "has_release_var": false,
+          "identifier": "com.github.markkenny.autopkg.download.MisterHorseProductManager",
+          "input_vars": [
+            "NAME"
+          ],
+          "name_key": "misterhorseproductmanager",
+          "parent_recipe": "",
+          "processors": [
+            "URLDownloader",
+            "EndOfCheckPhase",
+            "CodeSignatureVerifier",
+            "Versioner"
+          ],
+          "rel_path": "Mister Horse/MisterHorseProductManager.download.recipe.yaml",
+          "repo": "markkenny-recipes",
+          "skip_reason": null,
+          "source_domain": "misterhorse.com",
+          "source_key": "misterhorse.com/downloads/product-manager/osx",
+          "source_type": "url"
+        }
+      ],
+      "rationale": [
+        {
+          "category": "duplicate",
+          "text": "same normalized name and code signing authority; same normalized name and source domain; same normalized recipe name; same url source; similar name plus weak identity match"
+        },
+        {
+          "category": "artifact",
+          "text": "same artifact format: dmg"
+        },
+        {
+          "category": "keeper",
+          "text": "has CodeSignatureVerifier; has EndOfCheckPhase; url source; has useful description"
         }
       ],
       "substitutability": {
@@ -20839,6 +21152,179 @@
       "verdict": "recommend"
     },
     {
+      "app_name": "Microsoft .NET",
+      "criteria": [
+        {
+          "key": "codesig",
+          "label": "CodeSignatureVerifier"
+        },
+        {
+          "key": "endofcheck",
+          "label": "EndOfCheckPhase"
+        },
+        {
+          "key": "source",
+          "label": "Source resilience"
+        },
+        {
+          "key": "arch",
+          "label": "Architecture support"
+        },
+        {
+          "key": "release",
+          "label": "Release/channel support"
+        },
+        {
+          "key": "history",
+          "label": "First commit tiebreaker"
+        }
+      ],
+      "deprecate": [
+        {
+          "dependent_count": 1,
+          "reason": "weaker duplicate",
+          "rel_path": "Microsoft_NET/dotnet.download.recipe.yaml",
+          "repo": "smithjw-recipes",
+          "score": 7.25
+        }
+      ],
+      "deprecation_message": "Consider switching to Microsoft .NET recipes in the markkenny-recipes repo. This recipe is deprecated and will be removed in the future.",
+      "duplicate_confidence": "MEDIUM",
+      "id": "e735aed2142c",
+      "keep": [
+        {
+          "reason": "has CodeSignatureVerifier; has EndOfCheckPhase; has architecture input; url source",
+          "rel_path": "Microsoft DotNet/Microsoft.NET.download.recipe.yaml",
+          "repo": "markkenny-recipes",
+          "score": 8.75
+        }
+      ],
+      "keeper_confidence": "MEDIUM",
+      "match_reasons": [
+        "same normalized name and code signing authority",
+        "same normalized name and source domain",
+        "same normalized recipe name",
+        "similar name plus weak identity match"
+      ],
+      "member_count": 2,
+      "members": [
+        {
+          "artifact_formats": [
+            "pkg"
+          ],
+          "codesig_authorities": [
+            "Apple Root CA",
+            "Developer ID Certification Authority",
+            "Developer ID Installer: Microsoft Corporation (UBF8T346G9)"
+          ],
+          "dependent_count": 1,
+          "dependent_repos": [
+            "markkenny-recipes"
+          ],
+          "description": "Downloads Microsoft .NET - Needs lots of options!",
+          "display_name": "Microsoft.NET",
+          "first_commit": "2026-11-10T19:53:09+01:00",
+          "has_arch_var": true,
+          "has_codesig": true,
+          "has_endofcheck": true,
+          "has_release_var": false,
+          "identifier": "com.github.markkenny.autopkg.download.microsoft.NET",
+          "input_vars": [
+            "APP_TYPE",
+            "APP_VERSION",
+            "ARCH_TYPE",
+            "NAME"
+          ],
+          "name_key": "microsoftnet",
+          "parent_recipe": "",
+          "processors": [
+            "URLTextSearcher",
+            "URLTextSearcher",
+            "URLDownloader",
+            "EndOfCheckPhase",
+            "CodeSignatureVerifier"
+          ],
+          "rel_path": "Microsoft DotNet/Microsoft.NET.download.recipe.yaml",
+          "repo": "markkenny-recipes",
+          "skip_reason": null,
+          "source_domain": "dotnet.microsoft.com",
+          "source_key": "dotnet.microsoft.com/en-us/download/dotnet/8.0",
+          "source_type": "url"
+        },
+        {
+          "artifact_formats": [
+            "pkg"
+          ],
+          "codesig_authorities": [
+            "Apple Root CA",
+            "Developer ID Certification Authority",
+            "Developer ID Installer: Microsoft Corporation (UBF8T346G9)"
+          ],
+          "dependent_count": 1,
+          "dependent_repos": [
+            "smithjw-recipes"
+          ],
+          "description": "Downloads Microsoft .NET SDK",
+          "display_name": "Microsoft .NET",
+          "first_commit": "2026-06-05T17:05:34+10:00",
+          "has_arch_var": false,
+          "has_codesig": true,
+          "has_endofcheck": true,
+          "has_release_var": false,
+          "identifier": "com.github.smithjw.download.dotnet",
+          "input_vars": [
+            "BYPASS_STOP_PROCESSING_IF_DOWNLOAD_UNCHANGED",
+            "DOWNLOAD_MISSING_FILE",
+            "NAME",
+            "SDK_VERSION",
+            "SOFTWARE_TITLE"
+          ],
+          "name_key": "microsoftnet",
+          "parent_recipe": "",
+          "processors": [
+            "URLTextSearcher",
+            "URLTextSearcher",
+            "URLDownloaderPython",
+            "URLTextSearcher",
+            "URLTextSearcher",
+            "URLDownloaderPython",
+            "EndOfCheckPhase",
+            "StopProcessingIf",
+            "CodeSignatureVerifier",
+            "CodeSignatureVerifier"
+          ],
+          "rel_path": "Microsoft_NET/dotnet.download.recipe.yaml",
+          "repo": "smithjw-recipes",
+          "skip_reason": null,
+          "source_domain": "dotnet.microsoft.com",
+          "source_key": "dotnet.microsoft.com/en-us/download/dotnet/9.0",
+          "source_type": "url"
+        }
+      ],
+      "rationale": [
+        {
+          "category": "duplicate",
+          "text": "same normalized name and code signing authority; same normalized name and source domain; same normalized recipe name; similar name plus weak identity match"
+        },
+        {
+          "category": "artifact",
+          "text": "same artifact format: pkg"
+        },
+        {
+          "category": "keeper",
+          "text": "has CodeSignatureVerifier; has EndOfCheckPhase; has architecture input; url source"
+        }
+      ],
+      "substitutability": {
+        "compatible_artifact": true,
+        "notes": [
+          "same artifact format: pkg"
+        ],
+        "same_product": true
+      },
+      "verdict": "recommend"
+    },
+    {
       "app_name": "MuseScore 4",
       "criteria": [
         {
@@ -30230,9 +30716,8 @@
             "Developer ID Certification Authority",
             "Developer ID Installer: Microsoft Corporation (UBF8T346G9)"
           ],
-          "dependent_count": 3,
+          "dependent_count": 2,
           "dependent_repos": [
-            "dataJAR-recipes",
             "rtrouton-recipes"
           ],
           "description": "Downloads the latest Microsoft Teams Classic installer pkg.",
@@ -38462,102 +38947,6 @@
       "verdict": "review"
     },
     {
-      "app_name": "MindManager",
-      "duplicate_confidence": "LOW",
-      "id": "8eb1c3659363",
-      "keeper_confidence": "LOW",
-      "match_reasons": [
-        "similar name plus weak identity match"
-      ],
-      "member_count": 2,
-      "members": [
-        {
-          "artifact_formats": [
-            "dmg"
-          ],
-          "codesig_authorities": [
-            "identifier \"com.mindjet.mindmanager.25\" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = ZF6ZZ779N5"
-          ],
-          "dependent_count": 1,
-          "dependent_repos": [
-            "rtrouton-recipes"
-          ],
-          "description": "Downloads latest version of MindManager.",
-          "display_name": "MindManager",
-          "first_commit": "2023-08-23T07:54:06-04:00",
-          "has_arch_var": false,
-          "has_codesig": true,
-          "has_endofcheck": true,
-          "has_release_var": false,
-          "identifier": "com.github.rtrouton.download.MindManager",
-          "input_vars": [
-            "NAME",
-            "SOFTWARETITLE",
-            "VENDOR"
-          ],
-          "name_key": "mindmanager",
-          "parent_recipe": "",
-          "processors": [
-            "URLDownloader",
-            "EndOfCheckPhase",
-            "CodeSignatureVerifier"
-          ],
-          "rel_path": "MindManager/MindManager.download.recipe",
-          "repo": "rtrouton-recipes",
-          "skip_reason": null,
-          "source_domain": "www.mindmanager.com",
-          "source_key": "www.mindmanager.com/mm-mac-dmg",
-          "source_type": "url"
-        },
-        {
-          "artifact_formats": [
-            "dmg"
-          ],
-          "codesig_authorities": [
-            "identifier \"com.mindjet.mindmanager.22\" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = ZF6ZZ779N5"
-          ],
-          "dependent_count": 1,
-          "dependent_repos": [
-            "dataJAR-recipes"
-          ],
-          "description": "Downloads latest version of MindManager 22.",
-          "display_name": "MindManager22",
-          "first_commit": "2022-04-27T15:33:02+01:00",
-          "has_arch_var": false,
-          "has_codesig": true,
-          "has_endofcheck": true,
-          "has_release_var": false,
-          "identifier": "com.github.dataJAR-recipes.download.MindManager 22",
-          "input_vars": [
-            "NAME"
-          ],
-          "name_key": "mindmanager22",
-          "parent_recipe": "",
-          "processors": [
-            "URLTextSearcher",
-            "URLDownloader",
-            "EndOfCheckPhase",
-            "CodeSignatureVerifier"
-          ],
-          "rel_path": "MindManager 22/MindManager 22.download.recipe",
-          "repo": "dataJAR-recipes",
-          "skip_reason": null,
-          "source_domain": "www.mindmanager.com",
-          "source_key": "www.mindmanager.com/en/support/download-library",
-          "source_type": "url"
-        }
-      ],
-      "skip_reason": "low duplicate confidence; needs qualitative review",
-      "substitutability": {
-        "compatible_artifact": true,
-        "notes": [
-          "same artifact format: dmg"
-        ],
-        "same_product": true
-      },
-      "verdict": "review"
-    },
-    {
       "app_name": "MTR",
       "duplicate_confidence": "LOW",
       "id": "bf22efed0cd6",
@@ -39136,7 +39525,7 @@
     {
       "app_name": "Onyx",
       "duplicate_confidence": "LOW",
-      "id": "07d95a3a9468",
+      "id": "3029336022fe",
       "keeper_confidence": "LOW",
       "match_reasons": [
         "same normalized recipe name"
@@ -39152,7 +39541,7 @@
           ],
           "dependent_count": 2,
           "dependent_repos": [
-            "ScruffyInLondon-recipes"
+            "hudson-trading-recipes"
           ],
           "description": "Downloads the latest version of Onyx Desktop App.",
           "display_name": "Onyx",
@@ -39161,7 +39550,7 @@
           "has_codesig": true,
           "has_endofcheck": true,
           "has_release_var": false,
-          "identifier": "com.github.ScruffyInLondon.download.OnyxDesktop",
+          "identifier": "com.github.hudson-trading.download.OnyxDesktop",
           "input_vars": [
             "NAME"
           ],
@@ -39174,7 +39563,7 @@
             "CodeSignatureVerifier"
           ],
           "rel_path": "OnyxDesktop/OnyxDesktop.download.recipe",
-          "repo": "ScruffyInLondon-recipes",
+          "repo": "hudson-trading-recipes",
           "skip_reason": null,
           "source_domain": "github.com",
           "source_key": "onyx-dot-app/onyx",
@@ -49337,31 +49726,31 @@
   ],
   "summary": {
     "duplicate_confidence": {
-      "HIGH": 98,
-      "LOW": 147,
-      "MEDIUM": 98
+      "HIGH": 100,
+      "LOW": 146,
+      "MEDIUM": 99
     },
-    "generated_at": "2026-11-09T10:23:13.950085+00:00",
+    "generated_at": "2026-11-16T10:12:34.265032+00:00",
     "keeper_confidence": {
-      "HIGH": 10,
+      "HIGH": 11,
       "LOW": 210,
-      "MEDIUM": 47,
+      "MEDIUM": 48,
       "NONE": 76
     },
     "scan": {
-      "download_recipes": 4708,
+      "download_recipes": 4721,
       "skipped": {
         "child_of_download": 113,
-        "deprecated": 646,
+        "deprecated": 569,
         "package_required": 22,
         "windows": 275
       },
-      "total_recipe_files": 19437
+      "total_recipe_files": 19377
     },
-    "total_sets": 343,
+    "total_sets": 345,
     "verdicts": {
-      "recommend": 147,
-      "review": 120,
+      "recommend": 150,
+      "review": 119,
       "skip": 76
     }
   }

@@ -13940,112 +13940,6 @@
       "verdict": "skip"
     },
     {
-      "app_name": "cmux",
-      "duplicate_confidence": "HIGH",
-      "id": "9e38ae1d7136",
-      "keeper_confidence": "NONE",
-      "match_reasons": [
-        "same github source",
-        "same normalized name and code signing authority",
-        "same normalized name and source domain",
-        "same normalized recipe name",
-        "similar name plus weak identity match"
-      ],
-      "member_count": 2,
-      "members": [
-        {
-          "artifact_formats": [
-            "dmg"
-          ],
-          "codesig_authorities": [
-            "identifier \"com.cmuxterm.app\" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = \"7WLXT3NR37\""
-          ],
-          "dependent_count": 2,
-          "dependent_repos": [
-            "kevinmcox-recipes"
-          ],
-          "description": "Downloads the latest version of cmux from Github.",
-          "display_name": "cmux",
-          "first_commit": "2026-03-17T17:47:33-05:00",
-          "has_arch_var": false,
-          "has_codesig": true,
-          "has_endofcheck": true,
-          "has_release_var": false,
-          "identifier": "com.github.kevinmcox.download.cmux",
-          "input_vars": [
-            "NAME"
-          ],
-          "name_key": "cmux",
-          "parent_recipe": "",
-          "processors": [
-            "GitHubReleasesInfoProvider",
-            "URLDownloader",
-            "EndOfCheckPhase",
-            "CodeSignatureVerifier"
-          ],
-          "rel_path": "Manaflow/cmux.download.recipe.yaml",
-          "repo": "kevinmcox-recipes",
-          "skip_reason": null,
-          "source_domain": "github.com",
-          "source_key": "manaflow-ai/cmux",
-          "source_type": "github"
-        },
-        {
-          "artifact_formats": [
-            "dmg"
-          ],
-          "codesig_authorities": [
-            "identifier \"com.cmuxterm.app\" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = \"7WLXT3NR37\""
-          ],
-          "dependent_count": 1,
-          "dependent_repos": [
-            "smithjw-recipes"
-          ],
-          "description": "Downloads the latest version of cmux from the project's GitHub releases.\n\nRun as part of the full download -> pkg -> upload chain. URLDownloaderPython caches\nby ETag/Last-Modified and the StopProcessingIf download_changed predicate\nshort-circuits the chain on no-op re-runs. The release asset (cmux-macos.dmg) has a\nfixed name, so the app version is read from the mounted app rather than the filename.\n",
-          "display_name": "cmux",
-          "first_commit": "2026-06-04T15:15:23+10:00",
-          "has_arch_var": false,
-          "has_codesig": true,
-          "has_endofcheck": true,
-          "has_release_var": false,
-          "identifier": "com.github.smithjw.download.cmux",
-          "input_vars": [
-            "BYPASS_STOP_PROCESSING_IF_DOWNLOAD_UNCHANGED",
-            "DOWNLOAD_MISSING_FILE",
-            "INCLUDE_PRERELEASES",
-            "NAME",
-            "SOFTWARE_TITLE"
-          ],
-          "name_key": "cmux",
-          "parent_recipe": "",
-          "processors": [
-            "GitHubReleasesInfoProvider",
-            "URLDownloaderPython",
-            "EndOfCheckPhase",
-            "StopProcessingIf",
-            "AppDmgVersioner",
-            "CodeSignatureVerifier"
-          ],
-          "rel_path": "cmux/cmux.download.recipe.yaml",
-          "repo": "smithjw-recipes",
-          "skip_reason": null,
-          "source_domain": "github.com",
-          "source_key": "manaflow-ai/cmux",
-          "source_type": "github"
-        }
-      ],
-      "skip_reason": "smithjw-recipes description indicates distinct distribution: modified",
-      "substitutability": {
-        "compatible_artifact": true,
-        "notes": [
-          "same artifact format: dmg",
-          "smithjw-recipes description indicates distinct distribution: modified"
-        ],
-        "same_product": false
-      },
-      "verdict": "skip"
-    },
-    {
       "app_name": "dockutil",
       "duplicate_confidence": "HIGH",
       "id": "920755764c88",
@@ -23129,6 +23023,163 @@
       "verdict": "recommend"
     },
     {
+      "app_name": "Vibe",
+      "criteria": [
+        {
+          "key": "codesig",
+          "label": "CodeSignatureVerifier"
+        },
+        {
+          "key": "endofcheck",
+          "label": "EndOfCheckPhase"
+        },
+        {
+          "key": "source",
+          "label": "Source resilience"
+        },
+        {
+          "key": "arch",
+          "label": "Architecture support"
+        },
+        {
+          "key": "release",
+          "label": "Release/channel support"
+        },
+        {
+          "key": "history",
+          "label": "First commit tiebreaker"
+        }
+      ],
+      "deprecate": [
+        {
+          "dependent_count": 3,
+          "reason": "weaker duplicate",
+          "rel_path": "Vibe/Vibe.download.recipe",
+          "repo": "homebysix-recipes",
+          "score": 9.35
+        }
+      ],
+      "deprecation_message": "Consider switching to Vibe recipes in the dataJAR-recipes repo. This recipe is deprecated and will be removed in the future.",
+      "duplicate_confidence": "MEDIUM",
+      "id": "54c01f7b3f9a",
+      "keep": [
+        {
+          "reason": "has CodeSignatureVerifier; has EndOfCheckPhase; has architecture input; github source",
+          "rel_path": "Vibe/Vibe.download.recipe",
+          "repo": "dataJAR-recipes",
+          "score": 10.35
+        }
+      ],
+      "keeper_confidence": "MEDIUM",
+      "match_reasons": [
+        "same normalized name and source domain",
+        "same normalized recipe name",
+        "similar name plus weak identity match"
+      ],
+      "member_count": 2,
+      "members": [
+        {
+          "artifact_formats": [
+            "dmg"
+          ],
+          "codesig_authorities": [
+            "identifier \"github.com.thewh1teagle.vibe\" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = VSTAWC326G"
+          ],
+          "dependent_count": 1,
+          "dependent_repos": [
+            "dataJAR-recipes"
+          ],
+          "description": "Downloads the latest version of Vibe from GitHub and verifies its code signature.\n\nTo download Apple Silicon use: \"aarch64\" in the DOWNLOAD_ARCH variable\nTo download Intel use: \"x64\" in the DOWNLOAD_ARCH variable\n\nThe Vibe munki recipe has a separate SUPPORTED_ARCH variable which must be changed together with DOWNLOAD_ARCH (aarch64 = arm64, x64 = x86_64).\n\nSet PRERELEASE to a non-empty string to download prereleases, either\nvia Input in an override or via the -k option,\ni.e.: `-k PRERELEASE=yes`",
+          "display_name": "Vibe",
+          "first_commit": "2026-11-17T14:40:52Z",
+          "has_arch_var": true,
+          "has_codesig": true,
+          "has_endofcheck": true,
+          "has_release_var": false,
+          "identifier": "com.github.dataJAR-recipes.download.Vibe",
+          "input_vars": [
+            "DOWNLOAD_ARCH",
+            "NAME",
+            "PRERELEASE"
+          ],
+          "name_key": "vibe",
+          "parent_recipe": "",
+          "processors": [
+            "GitHubReleasesInfoProvider",
+            "URLDownloader",
+            "EndOfCheckPhase",
+            "CodeSignatureVerifier"
+          ],
+          "rel_path": "Vibe/Vibe.download.recipe",
+          "repo": "dataJAR-recipes",
+          "skip_reason": null,
+          "source_domain": "github.com",
+          "source_key": "thewh1teagle/vibe",
+          "source_type": "github"
+        },
+        {
+          "artifact_formats": [
+            "dmg"
+          ],
+          "codesig_authorities": [
+            "anchor apple generic and identifier \"com.commonwealthrecordings.Vibe\" and (certificate leaf[field.1.2.840.113635.100.6.1.9] /* exists */ or certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = \"4UEV752JH4\")"
+          ],
+          "dependent_count": 3,
+          "dependent_repos": [
+            "homebysix-recipes"
+          ],
+          "description": "Downloads the latest version of Vibe.",
+          "display_name": "Vibe",
+          "first_commit": "2026-10-05T19:19:31-07:00",
+          "has_arch_var": false,
+          "has_codesig": true,
+          "has_endofcheck": true,
+          "has_release_var": false,
+          "identifier": "com.github.homebysix.download.Vibe",
+          "input_vars": [
+            "NAME"
+          ],
+          "name_key": "vibe",
+          "parent_recipe": "",
+          "processors": [
+            "GitHubReleasesInfoProvider",
+            "URLDownloader",
+            "EndOfCheckPhase",
+            "CodeSignatureVerifier",
+            "Versioner"
+          ],
+          "rel_path": "Vibe/Vibe.download.recipe",
+          "repo": "homebysix-recipes",
+          "skip_reason": null,
+          "source_domain": "github.com",
+          "source_key": "cmicali/vibe",
+          "source_type": "github"
+        }
+      ],
+      "rationale": [
+        {
+          "category": "duplicate",
+          "text": "same normalized name and source domain; same normalized recipe name; similar name plus weak identity match"
+        },
+        {
+          "category": "artifact",
+          "text": "same artifact format: dmg"
+        },
+        {
+          "category": "keeper",
+          "text": "has CodeSignatureVerifier; has EndOfCheckPhase; has architecture input; github source"
+        }
+      ],
+      "substitutability": {
+        "compatible_artifact": true,
+        "notes": [
+          "same artifact format: dmg"
+        ],
+        "same_product": true
+      },
+      "verdict": "recommend"
+    },
+    {
       "app_name": "Yubico Authenticator",
       "criteria": [
         {
@@ -28302,321 +28353,6 @@
       "verdict": "recommend"
     },
     {
-      "app_name": "SQLPro for Postgres",
-      "criteria": [
-        {
-          "key": "codesig",
-          "label": "CodeSignatureVerifier"
-        },
-        {
-          "key": "endofcheck",
-          "label": "EndOfCheckPhase"
-        },
-        {
-          "key": "source",
-          "label": "Source resilience"
-        },
-        {
-          "key": "arch",
-          "label": "Architecture support"
-        },
-        {
-          "key": "release",
-          "label": "Release/channel support"
-        },
-        {
-          "key": "history",
-          "label": "First commit tiebreaker"
-        }
-      ],
-      "deprecate": [
-        {
-          "dependent_count": 1,
-          "reason": "weaker duplicate",
-          "rel_path": "SQLPro for Postgres/SQLPro for Postgres.download.recipe",
-          "repo": "Lotusshaney-recipes",
-          "score": 7.35
-        }
-      ],
-      "deprecation_message": "Consider switching to SQLPro for Postgres recipes in the apizz-recipes repo. This recipe is deprecated and will be removed in the future.",
-      "duplicate_confidence": "MEDIUM",
-      "id": "b5cbaf7ea8f7",
-      "keep": [
-        {
-          "reason": "has CodeSignatureVerifier; has EndOfCheckPhase; url source; has useful description",
-          "rel_path": "SQLPro_for_Postgres/SQLProforPostgres.download.recipe",
-          "repo": "apizz-recipes",
-          "score": 7.35
-        }
-      ],
-      "keeper_confidence": "LOW",
-      "match_reasons": [
-        "same normalized name and code signing authority",
-        "same normalized recipe name",
-        "similar name plus weak identity match"
-      ],
-      "member_count": 2,
-      "members": [
-        {
-          "artifact_formats": [
-            "zip"
-          ],
-          "codesig_authorities": [
-            "anchor apple generic and identifier \"com.hankinsoft.osx.SQLProPostgres\" and (certificate leaf[field.1.2.840.113635.100.6.1.9] /* exists */ or certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = LKJB72232C)"
-          ],
-          "dependent_count": 1,
-          "dependent_repos": [
-            "Lotusshaney-recipes"
-          ],
-          "description": "Downloads the latest version of SQLPro for Postgres.",
-          "display_name": "SQLPro for Postgres",
-          "first_commit": "2024-11-18T16:10:20Z",
-          "has_arch_var": false,
-          "has_codesig": true,
-          "has_endofcheck": true,
-          "has_release_var": false,
-          "identifier": "com.github.Lotusshaney.download.SQLProforPostgres",
-          "input_vars": [
-            "NAME"
-          ],
-          "name_key": "sqlproforpostgres",
-          "parent_recipe": "",
-          "processors": [
-            "URLDownloader",
-            "EndOfCheckPhase",
-            "Unarchiver",
-            "CodeSignatureVerifier",
-            "Versioner"
-          ],
-          "rel_path": "SQLPro for Postgres/SQLPro for Postgres.download.recipe",
-          "repo": "Lotusshaney-recipes",
-          "skip_reason": null,
-          "source_domain": "macpostgresclient.com",
-          "source_key": "macpostgresclient.com/download.php",
-          "source_type": "url"
-        },
-        {
-          "artifact_formats": [
-            "zip"
-          ],
-          "codesig_authorities": [
-            "anchor apple generic and identifier \"com.hankinsoft.osx.SQLProPostgres\" and (certificate leaf[field.1.2.840.113635.100.6.1.9] /* exists */ or certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = LKJB72232C)"
-          ],
-          "dependent_count": 1,
-          "dependent_repos": [
-            "apizz-recipes"
-          ],
-          "description": "Downloads the latest verison of SQLPro for Postgres.",
-          "display_name": "SQLProforPostgres",
-          "first_commit": "2020-12-01T21:42:15-05:00",
-          "has_arch_var": false,
-          "has_codesig": true,
-          "has_endofcheck": true,
-          "has_release_var": false,
-          "identifier": "com.github.apizz.download.SQLProforPostgres",
-          "input_vars": [
-            "NAME",
-            "USER_AGENT"
-          ],
-          "name_key": "sqlproforpostgres",
-          "parent_recipe": "",
-          "processors": [
-            "URLDownloader",
-            "EndOfCheckPhase",
-            "Unarchiver",
-            "CodeSignatureVerifier",
-            "PlistReader"
-          ],
-          "rel_path": "SQLPro_for_Postgres/SQLProforPostgres.download.recipe",
-          "repo": "apizz-recipes",
-          "skip_reason": null,
-          "source_domain": "www.macpostgresclient.com",
-          "source_key": "www.macpostgresclient.com/download.php",
-          "source_type": "url"
-        }
-      ],
-      "rationale": [
-        {
-          "category": "duplicate",
-          "text": "same normalized name and code signing authority; same normalized recipe name; similar name plus weak identity match"
-        },
-        {
-          "category": "artifact",
-          "text": "same artifact format: zip"
-        },
-        {
-          "category": "keeper",
-          "text": "has CodeSignatureVerifier; has EndOfCheckPhase; url source; has useful description"
-        }
-      ],
-      "substitutability": {
-        "compatible_artifact": true,
-        "notes": [
-          "same artifact format: zip"
-        ],
-        "same_product": true
-      },
-      "verdict": "recommend"
-    },
-    {
-      "app_name": "SQLPro Studio",
-      "criteria": [
-        {
-          "key": "codesig",
-          "label": "CodeSignatureVerifier"
-        },
-        {
-          "key": "endofcheck",
-          "label": "EndOfCheckPhase"
-        },
-        {
-          "key": "source",
-          "label": "Source resilience"
-        },
-        {
-          "key": "arch",
-          "label": "Architecture support"
-        },
-        {
-          "key": "release",
-          "label": "Release/channel support"
-        },
-        {
-          "key": "history",
-          "label": "First commit tiebreaker"
-        }
-      ],
-      "deprecate": [
-        {
-          "dependent_count": 1,
-          "reason": "weaker duplicate",
-          "rel_path": "SQLPro Studio/SQLPro Studio.download.recipe",
-          "repo": "Lotusshaney-recipes",
-          "score": 7.35
-        }
-      ],
-      "deprecation_message": "Consider switching to SQLPro Studio recipes in the apizz-recipes repo. This recipe is deprecated and will be removed in the future.",
-      "duplicate_confidence": "MEDIUM",
-      "id": "a2d29c7f45e3",
-      "keep": [
-        {
-          "reason": "has CodeSignatureVerifier; has EndOfCheckPhase; url source; has useful description",
-          "rel_path": "SQLPro_Studio/SQLProStudio.download.recipe",
-          "repo": "apizz-recipes",
-          "score": 7.35
-        }
-      ],
-      "keeper_confidence": "LOW",
-      "match_reasons": [
-        "same normalized name and code signing authority",
-        "same normalized name and source domain",
-        "same normalized recipe name",
-        "similar name plus weak identity match"
-      ],
-      "member_count": 2,
-      "members": [
-        {
-          "artifact_formats": [
-            "zip"
-          ],
-          "codesig_authorities": [
-            "anchor apple generic and identifier \"com.hankinsoft.osx.sqlprostudio\" and (certificate leaf[field.1.2.840.113635.100.6.1.9] /* exists */ or certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = LKJB72232C)"
-          ],
-          "dependent_count": 1,
-          "dependent_repos": [
-            "Lotusshaney-recipes"
-          ],
-          "description": "Downloads the latest version of SQLPro Studio.",
-          "display_name": "SQLPro Studio",
-          "first_commit": "2024-11-18T16:10:20Z",
-          "has_arch_var": false,
-          "has_codesig": true,
-          "has_endofcheck": true,
-          "has_release_var": false,
-          "identifier": "com.github.Lotusshaney.download.SQLProStudio",
-          "input_vars": [
-            "NAME"
-          ],
-          "name_key": "sqlprostudio",
-          "parent_recipe": "",
-          "processors": [
-            "URLDownloader",
-            "EndOfCheckPhase",
-            "Unarchiver",
-            "CodeSignatureVerifier",
-            "Versioner"
-          ],
-          "rel_path": "SQLPro Studio/SQLPro Studio.download.recipe",
-          "repo": "Lotusshaney-recipes",
-          "skip_reason": null,
-          "source_domain": "www.sqlprostudio.com",
-          "source_key": "www.sqlprostudio.com/download",
-          "source_type": "url"
-        },
-        {
-          "artifact_formats": [
-            "zip"
-          ],
-          "codesig_authorities": [
-            "anchor apple generic and identifier \"com.hankinsoft.osx.sqlprostudio\" and (certificate leaf[field.1.2.840.113635.100.6.1.9] /* exists */ or certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = LKJB72232C)"
-          ],
-          "dependent_count": 1,
-          "dependent_repos": [
-            "apizz-recipes"
-          ],
-          "description": "Downloads the latest verison of SQLPro Studio.",
-          "display_name": "SQLProStudio",
-          "first_commit": "2020-12-01T21:58:38-05:00",
-          "has_arch_var": false,
-          "has_codesig": true,
-          "has_endofcheck": true,
-          "has_release_var": false,
-          "identifier": "com.github.apizz.download.SQLProStudio",
-          "input_vars": [
-            "NAME",
-            "USER_AGENT"
-          ],
-          "name_key": "sqlprostudio",
-          "parent_recipe": "",
-          "processors": [
-            "URLDownloader",
-            "EndOfCheckPhase",
-            "Unarchiver",
-            "CodeSignatureVerifier",
-            "PlistReader"
-          ],
-          "rel_path": "SQLPro_Studio/SQLProStudio.download.recipe",
-          "repo": "apizz-recipes",
-          "skip_reason": null,
-          "source_domain": "www.sqlprostudio.com",
-          "source_key": "www.sqlprostudio.com/download.php",
-          "source_type": "url"
-        }
-      ],
-      "rationale": [
-        {
-          "category": "duplicate",
-          "text": "same normalized name and code signing authority; same normalized name and source domain; same normalized recipe name; similar name plus weak identity match"
-        },
-        {
-          "category": "artifact",
-          "text": "same artifact format: zip"
-        },
-        {
-          "category": "keeper",
-          "text": "has CodeSignatureVerifier; has EndOfCheckPhase; url source; has useful description"
-        }
-      ],
-      "substitutability": {
-        "compatible_artifact": true,
-        "notes": [
-          "same artifact format: zip"
-        ],
-        "same_product": true
-      },
-      "verdict": "recommend"
-    },
-    {
       "app_name": "Tower",
       "criteria": [
         {
@@ -29506,6 +29242,114 @@
           "same artifact format: dmg"
         ],
         "same_product": true
+      },
+      "verdict": "skip"
+    },
+    {
+      "app_name": "cmux",
+      "duplicate_confidence": "MEDIUM",
+      "id": "9e38ae1d7136",
+      "keeper_confidence": "NONE",
+      "match_reasons": [
+        "same normalized name and code signing authority",
+        "same normalized recipe name",
+        "similar name plus weak identity match"
+      ],
+      "member_count": 2,
+      "members": [
+        {
+          "artifact_formats": [
+            "dmg"
+          ],
+          "codesig_authorities": [
+            "identifier \"com.cmuxterm.app\" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = \"7WLXT3NR37\""
+          ],
+          "dependent_count": 2,
+          "dependent_repos": [
+            "kevinmcox-recipes"
+          ],
+          "description": "Downloads the latest version of cmux from Github. Set ARCH to either universal, arm64 or x86_64.",
+          "display_name": "cmux",
+          "first_commit": "2026-03-17T17:47:33-05:00",
+          "has_arch_var": true,
+          "has_codesig": true,
+          "has_endofcheck": true,
+          "has_release_var": false,
+          "identifier": "com.github.kevinmcox.download.cmux",
+          "input_vars": [
+            "ARCH",
+            "NAME"
+          ],
+          "name_key": "cmux",
+          "parent_recipe": "",
+          "processors": [
+            "FindAndReplace",
+            "FindAndReplace",
+            "FindAndReplace",
+            "GitHubReleasesInfoProvider",
+            "URLDownloader",
+            "EndOfCheckPhase",
+            "CodeSignatureVerifier"
+          ],
+          "rel_path": "Manaflow/cmux.download.recipe.yaml",
+          "repo": "kevinmcox-recipes",
+          "skip_reason": null,
+          "source_domain": null,
+          "source_key": "processor:FindAndReplace",
+          "source_type": "unknown"
+        },
+        {
+          "artifact_formats": [
+            "dmg"
+          ],
+          "codesig_authorities": [
+            "identifier \"com.cmuxterm.app\" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = \"7WLXT3NR37\""
+          ],
+          "dependent_count": 1,
+          "dependent_repos": [
+            "smithjw-recipes"
+          ],
+          "description": "Downloads the latest version of cmux from the project's GitHub releases.\n\nRun as part of the full download -> pkg -> upload chain. URLDownloaderPython caches\nby ETag/Last-Modified and the StopProcessingIf download_changed predicate\nshort-circuits the chain on no-op re-runs. The release asset (cmux-macos.dmg) has a\nfixed name, so the app version is read from the mounted app rather than the filename.\n",
+          "display_name": "cmux",
+          "first_commit": "2026-06-04T15:15:23+10:00",
+          "has_arch_var": false,
+          "has_codesig": true,
+          "has_endofcheck": true,
+          "has_release_var": false,
+          "identifier": "com.github.smithjw.download.cmux",
+          "input_vars": [
+            "BYPASS_STOP_PROCESSING_IF_DOWNLOAD_UNCHANGED",
+            "DOWNLOAD_MISSING_FILE",
+            "INCLUDE_PRERELEASES",
+            "NAME",
+            "SOFTWARE_TITLE"
+          ],
+          "name_key": "cmux",
+          "parent_recipe": "",
+          "processors": [
+            "GitHubReleasesInfoProvider",
+            "URLDownloaderPython",
+            "EndOfCheckPhase",
+            "StopProcessingIf",
+            "AppDmgVersioner",
+            "CodeSignatureVerifier"
+          ],
+          "rel_path": "cmux/cmux.download.recipe.yaml",
+          "repo": "smithjw-recipes",
+          "skip_reason": null,
+          "source_domain": "github.com",
+          "source_key": "manaflow-ai/cmux",
+          "source_type": "github"
+        }
+      ],
+      "skip_reason": "smithjw-recipes description indicates distinct distribution: modified",
+      "substitutability": {
+        "compatible_artifact": true,
+        "notes": [
+          "same artifact format: dmg",
+          "smithjw-recipes description indicates distinct distribution: modified"
+        ],
+        "same_product": false
       },
       "verdict": "skip"
     },
@@ -42759,6 +42603,207 @@
       "verdict": "review"
     },
     {
+      "app_name": "SQLPro for Postgres",
+      "duplicate_confidence": "LOW",
+      "id": "b5cbaf7ea8f7",
+      "keeper_confidence": "LOW",
+      "match_reasons": [
+        "same normalized name and code signing authority",
+        "same normalized recipe name",
+        "similar name plus weak identity match"
+      ],
+      "member_count": 2,
+      "members": [
+        {
+          "artifact_formats": [
+            "dmg"
+          ],
+          "codesig_authorities": [
+            "anchor apple generic and identifier \"com.hankinsoft.osx.SQLProPostgres\" and (certificate leaf[field.1.2.840.113635.100.6.1.9] /* exists */ or certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = LKJB72232C)"
+          ],
+          "dependent_count": 1,
+          "dependent_repos": [
+            "Lotusshaney-recipes"
+          ],
+          "description": "Downloads the latest version of SQLPro for Postgres.",
+          "display_name": "SQLPro for Postgres",
+          "first_commit": "2024-11-18T16:10:20Z",
+          "has_arch_var": false,
+          "has_codesig": true,
+          "has_endofcheck": true,
+          "has_release_var": false,
+          "identifier": "com.github.Lotusshaney.download.SQLProforPostgres",
+          "input_vars": [
+            "NAME"
+          ],
+          "name_key": "sqlproforpostgres",
+          "parent_recipe": "",
+          "processors": [
+            "URLDownloader",
+            "EndOfCheckPhase",
+            "Copier",
+            "CodeSignatureVerifier",
+            "Versioner"
+          ],
+          "rel_path": "SQLPro for Postgres/SQLPro for Postgres.download.recipe",
+          "repo": "Lotusshaney-recipes",
+          "skip_reason": null,
+          "source_domain": "macpostgresclient.com",
+          "source_key": "macpostgresclient.com/download.php",
+          "source_type": "url"
+        },
+        {
+          "artifact_formats": [
+            "zip"
+          ],
+          "codesig_authorities": [
+            "anchor apple generic and identifier \"com.hankinsoft.osx.SQLProPostgres\" and (certificate leaf[field.1.2.840.113635.100.6.1.9] /* exists */ or certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = LKJB72232C)"
+          ],
+          "dependent_count": 1,
+          "dependent_repos": [
+            "apizz-recipes"
+          ],
+          "description": "Downloads the latest verison of SQLPro for Postgres.",
+          "display_name": "SQLProforPostgres",
+          "first_commit": "2020-12-01T21:42:15-05:00",
+          "has_arch_var": false,
+          "has_codesig": true,
+          "has_endofcheck": true,
+          "has_release_var": false,
+          "identifier": "com.github.apizz.download.SQLProforPostgres",
+          "input_vars": [
+            "NAME",
+            "USER_AGENT"
+          ],
+          "name_key": "sqlproforpostgres",
+          "parent_recipe": "",
+          "processors": [
+            "URLDownloader",
+            "EndOfCheckPhase",
+            "Unarchiver",
+            "CodeSignatureVerifier",
+            "PlistReader"
+          ],
+          "rel_path": "SQLPro_for_Postgres/SQLProforPostgres.download.recipe",
+          "repo": "apizz-recipes",
+          "skip_reason": null,
+          "source_domain": "www.macpostgresclient.com",
+          "source_key": "www.macpostgresclient.com/download.php",
+          "source_type": "url"
+        }
+      ],
+      "skip_reason": "different artifact formats: dmg, zip",
+      "substitutability": {
+        "compatible_artifact": false,
+        "notes": [
+          "different artifact formats: dmg, zip"
+        ],
+        "same_product": true
+      },
+      "verdict": "review"
+    },
+    {
+      "app_name": "SQLPro Studio",
+      "duplicate_confidence": "LOW",
+      "id": "a2d29c7f45e3",
+      "keeper_confidence": "LOW",
+      "match_reasons": [
+        "same normalized name and code signing authority",
+        "same normalized name and source domain",
+        "same normalized recipe name",
+        "similar name plus weak identity match"
+      ],
+      "member_count": 2,
+      "members": [
+        {
+          "artifact_formats": [
+            "dmg"
+          ],
+          "codesig_authorities": [
+            "anchor apple generic and identifier \"com.hankinsoft.osx.sqlprostudio\" and (certificate leaf[field.1.2.840.113635.100.6.1.9] /* exists */ or certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = LKJB72232C)"
+          ],
+          "dependent_count": 1,
+          "dependent_repos": [
+            "Lotusshaney-recipes"
+          ],
+          "description": "Downloads the latest version of SQLPro Studio.",
+          "display_name": "SQLPro Studio",
+          "first_commit": "2024-11-18T16:10:20Z",
+          "has_arch_var": false,
+          "has_codesig": true,
+          "has_endofcheck": true,
+          "has_release_var": false,
+          "identifier": "com.github.Lotusshaney.download.SQLProStudio",
+          "input_vars": [
+            "NAME"
+          ],
+          "name_key": "sqlprostudio",
+          "parent_recipe": "",
+          "processors": [
+            "URLDownloader",
+            "EndOfCheckPhase",
+            "Copier",
+            "CodeSignatureVerifier",
+            "Versioner"
+          ],
+          "rel_path": "SQLPro Studio/SQLPro Studio.download.recipe",
+          "repo": "Lotusshaney-recipes",
+          "skip_reason": null,
+          "source_domain": "www.sqlprostudio.com",
+          "source_key": "www.sqlprostudio.com/download",
+          "source_type": "url"
+        },
+        {
+          "artifact_formats": [
+            "zip"
+          ],
+          "codesig_authorities": [
+            "anchor apple generic and identifier \"com.hankinsoft.osx.sqlprostudio\" and (certificate leaf[field.1.2.840.113635.100.6.1.9] /* exists */ or certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = LKJB72232C)"
+          ],
+          "dependent_count": 1,
+          "dependent_repos": [
+            "apizz-recipes"
+          ],
+          "description": "Downloads the latest verison of SQLPro Studio.",
+          "display_name": "SQLProStudio",
+          "first_commit": "2020-12-01T21:58:38-05:00",
+          "has_arch_var": false,
+          "has_codesig": true,
+          "has_endofcheck": true,
+          "has_release_var": false,
+          "identifier": "com.github.apizz.download.SQLProStudio",
+          "input_vars": [
+            "NAME",
+            "USER_AGENT"
+          ],
+          "name_key": "sqlprostudio",
+          "parent_recipe": "",
+          "processors": [
+            "URLDownloader",
+            "EndOfCheckPhase",
+            "Unarchiver",
+            "CodeSignatureVerifier",
+            "PlistReader"
+          ],
+          "rel_path": "SQLPro_Studio/SQLProStudio.download.recipe",
+          "repo": "apizz-recipes",
+          "skip_reason": null,
+          "source_domain": "www.sqlprostudio.com",
+          "source_key": "www.sqlprostudio.com/download.php",
+          "source_type": "url"
+        }
+      ],
+      "skip_reason": "different artifact formats: dmg, zip",
+      "substitutability": {
+        "compatible_artifact": false,
+        "notes": [
+          "different artifact formats: dmg, zip"
+        ],
+        "same_product": true
+      },
+      "verdict": "review"
+    },
+    {
       "app_name": "STARFACE",
       "duplicate_confidence": "LOW",
       "id": "41a340a6563d",
@@ -49259,6 +49304,111 @@
       "verdict": "skip"
     },
     {
+      "app_name": "TechSmith Snagit",
+      "duplicate_confidence": "LOW",
+      "id": "cf28c233c696",
+      "keeper_confidence": "NONE",
+      "match_reasons": [
+        "same normalized recipe name"
+      ],
+      "member_count": 2,
+      "members": [
+        {
+          "artifact_formats": [
+            "dmg"
+          ],
+          "codesig_authorities": [
+            "anchor apple generic and identifier \"com.TechSmith.Snagit\" and (certificate leaf[field.1.2.840.113635.100.6.1.9] /* exists */ or certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = \"7TQL462TU8\")"
+          ],
+          "dependent_count": 1,
+          "dependent_repos": [
+            "WorkSpaceOneImporter-recipes"
+          ],
+          "description": "Downloads the latest TechSmith Snagit offline-licensing (\"Passive\") build from the anonymous OneDrive/SharePoint\nfolder link that TechSmith shares with volume-licence customers. The public consumer build is a different build;\nuse com.github.dataJAR-recipes.download.Snagit for that. Do not mix consumer and offline-licensing builds on the\nsame Macs; see the SnagitOffline munki recipe description.\n\nSet WS1_SP_SHARE_URL_SNAGIT to the share link, preferably through the AUTOPKG_WS1_SP_SHARE_URL_SNAGIT environment\nvariable (treat it as a secret; never commit it). The link covers one major version (e.g. \"Snagit 2026\"); update\nit when TechSmith shares the next one.\n\nSharePoint offers no ETag/304, so SharePointSharedFolderURLProvider detects an unchanged cached file itself and\nhands it to URLDownloader as PKG (no transfer, no new download reported); the rest of the recipe still runs.\nTo force a fresh download, delete the cached DMG from the recipe cache downloads folder first.\n",
+          "display_name": "TechSmith Snagit",
+          "first_commit": "2026-11-16T17:18:18+01:00",
+          "has_arch_var": false,
+          "has_codesig": true,
+          "has_endofcheck": true,
+          "has_release_var": false,
+          "identifier": "com.github.codeskipper.download.SnagitOffline",
+          "input_vars": [
+            "NAME",
+            "SP_FILENAME_REGEX",
+            "SP_SUBFOLDER",
+            "WS1_SP_SHARE_URL_SNAGIT"
+          ],
+          "name_key": "techsmithsnagit",
+          "parent_recipe": "",
+          "processors": [
+            "SharePointSharedFolderURLProvider",
+            "URLDownloader",
+            "EndOfCheckPhase",
+            "CodeSignatureVerifier"
+          ],
+          "rel_path": "ws1-parent-recipes/SnagitOffline.download.recipe.yaml",
+          "repo": "WorkSpaceOneImporter-recipes",
+          "skip_reason": null,
+          "source_domain": null,
+          "source_key": "processor:SharePointSharedFolderURLProvider",
+          "source_type": "unknown"
+        },
+        {
+          "artifact_formats": [
+            "dmg"
+          ],
+          "codesig_authorities": [
+            "identifier \"%bundleid%\" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = \"7TQL462TU8\""
+          ],
+          "dependent_count": 3,
+          "dependent_repos": [
+            "bkerns-recipes",
+            "moofit-recipes"
+          ],
+          "description": "Downloads the latest TechSmith Snagit disk image.\n\nTo use TechSmithSnagit.munki.recipe, TechSmith.pkg.recipe, or subsequent child recipes, a license key must be provided in an override via the SNAGIT_KEY input, which will license Snagit during the installation.",
+          "display_name": "TechSmithSnagit",
+          "first_commit": "2015-06-11T10:35:29-04:00",
+          "has_arch_var": false,
+          "has_codesig": true,
+          "has_endofcheck": true,
+          "has_release_var": false,
+          "identifier": "com.github.autopkg.kernsb.download.TechSmithSnagit",
+          "input_vars": [
+            "NAME",
+            "POSTINSTALL_SCRIPT",
+            "PREINSTALL_SCRIPT",
+            "SNAGIT_KEY"
+          ],
+          "name_key": "techsmithsnagit",
+          "parent_recipe": "",
+          "processors": [
+            "StopProcessingIf",
+            "TechSmithURLProvider",
+            "URLDownloader",
+            "EndOfCheckPhase",
+            "AppDmgVersioner",
+            "CodeSignatureVerifier"
+          ],
+          "rel_path": "TechSmithSnagit/TechSmithSnagit.download.recipe",
+          "repo": "bkerns-recipes",
+          "skip_reason": null,
+          "source_domain": null,
+          "source_key": "processor:TechSmithURLProvider",
+          "source_type": "unknown"
+        }
+      ],
+      "skip_reason": "WorkSpaceOneImporter-recipes description indicates distinct distribution: custom",
+      "substitutability": {
+        "compatible_artifact": true,
+        "notes": [
+          "same artifact format: dmg",
+          "WorkSpaceOneImporter-recipes description indicates distinct distribution: custom"
+        ],
+        "same_product": false
+      },
+      "verdict": "skip"
+    },
+    {
       "app_name": "TeXLiveUtility",
       "duplicate_confidence": "LOW",
       "id": "37cafe304b31",
@@ -49726,32 +49876,32 @@
   ],
   "summary": {
     "duplicate_confidence": {
-      "HIGH": 100,
-      "LOW": 146,
+      "HIGH": 99,
+      "LOW": 149,
       "MEDIUM": 99
     },
-    "generated_at": "2026-11-16T10:12:34.265032+00:00",
+    "generated_at": "2026-11-23T11:19:26.758813+00:00",
     "keeper_confidence": {
       "HIGH": 11,
       "LOW": 210,
-      "MEDIUM": 48,
-      "NONE": 76
+      "MEDIUM": 49,
+      "NONE": 77
     },
     "scan": {
-      "download_recipes": 4721,
+      "download_recipes": 4730,
       "skipped": {
         "child_of_download": 113,
-        "deprecated": 569,
+        "deprecated": 570,
         "package_required": 22,
         "windows": 275
       },
-      "total_recipe_files": 19377
+      "total_recipe_files": 19411
     },
-    "total_sets": 345,
+    "total_sets": 347,
     "verdicts": {
-      "recommend": 150,
-      "review": 119,
-      "skip": 76
+      "recommend": 149,
+      "review": 121,
+      "skip": 77
     }
   }
 }

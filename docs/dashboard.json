@@ -2878,6 +2878,164 @@
       "verdict": "recommend"
     },
     {
+      "app_name": "Vysor",
+      "criteria": [
+        {
+          "key": "codesig",
+          "label": "CodeSignatureVerifier"
+        },
+        {
+          "key": "endofcheck",
+          "label": "EndOfCheckPhase"
+        },
+        {
+          "key": "source",
+          "label": "Source resilience"
+        },
+        {
+          "key": "arch",
+          "label": "Architecture support"
+        },
+        {
+          "key": "release",
+          "label": "Release/channel support"
+        },
+        {
+          "key": "history",
+          "label": "First commit tiebreaker"
+        }
+      ],
+      "deprecate": [
+        {
+          "dependent_count": 1,
+          "reason": "weaker duplicate",
+          "rel_path": "Vysor/Vysor.download.recipe",
+          "repo": "dataJAR-recipes",
+          "score": 8.85
+        }
+      ],
+      "deprecation_message": "Consider switching to Vysor recipes in the ahousseini-recipes repo. This recipe is deprecated and will be removed in the future.",
+      "duplicate_confidence": "HIGH",
+      "id": "3ae33726dc22",
+      "keep": [
+        {
+          "reason": "has CodeSignatureVerifier; has EndOfCheckPhase; has architecture input; github source",
+          "rel_path": "Vysor/Vysor.download.recipe",
+          "repo": "ahousseini-recipes",
+          "score": 10.35
+        }
+      ],
+      "keeper_confidence": "MEDIUM",
+      "match_reasons": [
+        "same github source",
+        "same normalized name and code signing authority",
+        "same normalized name and source domain",
+        "same normalized recipe name",
+        "similar name plus weak identity match"
+      ],
+      "member_count": 2,
+      "members": [
+        {
+          "artifact_formats": [
+            "dmg"
+          ],
+          "codesig_authorities": [
+            "identifier \"com.electron.vysor\" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = XT4C9EJNUG"
+          ],
+          "dependent_count": 1,
+          "dependent_repos": [
+            "ahousseini-recipes"
+          ],
+          "description": "Downloads the latest version of Vysor.",
+          "display_name": "Vysor",
+          "first_commit": "2020-06-21T16:17:24+02:00",
+          "has_arch_var": true,
+          "has_codesig": true,
+          "has_endofcheck": true,
+          "has_release_var": false,
+          "identifier": "com.github.ahousseini-recipes.download.Vysor",
+          "input_vars": [
+            "ARCH",
+            "NAME"
+          ],
+          "name_key": "vysor",
+          "parent_recipe": "",
+          "processors": [
+            "GitHubReleasesInfoProvider",
+            "URLDownloader",
+            "EndOfCheckPhase",
+            "CodeSignatureVerifier"
+          ],
+          "rel_path": "Vysor/Vysor.download.recipe",
+          "repo": "ahousseini-recipes",
+          "skip_reason": null,
+          "source_domain": "github.com",
+          "source_key": "koush/vysor.io",
+          "source_type": "github"
+        },
+        {
+          "artifact_formats": [
+            "dmg"
+          ],
+          "codesig_authorities": [
+            "identifier \"com.electron.vysor\" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = XT4C9EJNUG"
+          ],
+          "dependent_count": 1,
+          "dependent_repos": [
+            "dataJAR-recipes"
+          ],
+          "description": "Downloads the latest DMG version of Vysor.\nSet PRERELEASE to a non-empty string to download prereleases, either\nvia Input in an override or via the -k option,\ni.e.: `-k PRERELEASE=yes`",
+          "display_name": "Vysor",
+          "first_commit": "2022-01-18T12:03:33Z",
+          "has_arch_var": false,
+          "has_codesig": true,
+          "has_endofcheck": true,
+          "has_release_var": false,
+          "identifier": "com.github.dataJAR-recipes.download.Vysor",
+          "input_vars": [
+            "NAME",
+            "PRERELEASE"
+          ],
+          "name_key": "vysor",
+          "parent_recipe": "",
+          "processors": [
+            "GitHubReleasesInfoProvider",
+            "URLDownloader",
+            "EndOfCheckPhase",
+            "CodeSignatureVerifier"
+          ],
+          "rel_path": "Vysor/Vysor.download.recipe",
+          "repo": "dataJAR-recipes",
+          "skip_reason": null,
+          "source_domain": "github.com",
+          "source_key": "koush/vysor.io",
+          "source_type": "github"
+        }
+      ],
+      "rationale": [
+        {
+          "category": "duplicate",
+          "text": "same github source; same normalized name and code signing authority; same normalized name and source domain; same normalized recipe name; similar name plus weak identity match"
+        },
+        {
+          "category": "artifact",
+          "text": "same artifact format: dmg"
+        },
+        {
+          "category": "keeper",
+          "text": "has CodeSignatureVerifier; has EndOfCheckPhase; has architecture input; github source"
+        }
+      ],
+      "substitutability": {
+        "compatible_artifact": true,
+        "notes": [
+          "same artifact format: dmg"
+        ],
+        "same_product": true
+      },
+      "verdict": "recommend"
+    },
+    {
       "app_name": "3DCoat",
       "criteria": [
         {
@@ -13527,7 +13685,7 @@
             "dmg"
           ],
           "codesig_authorities": [
-            "identifier \"net.ankiweb.launcher\" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = \"7ZM8SLJM4P\""
+            "identifier \"net.ankiweb.anki\" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = \"ZL66D3NMZM\""
           ],
           "dependent_count": 2,
           "dependent_repos": [
@@ -44853,107 +45011,6 @@
       "verdict": "review"
     },
     {
-      "app_name": "Vysor",
-      "duplicate_confidence": "LOW",
-      "id": "3ae33726dc22",
-      "keeper_confidence": "LOW",
-      "match_reasons": [
-        "same github source",
-        "same normalized name and code signing authority",
-        "same normalized name and source domain",
-        "same normalized recipe name",
-        "similar name plus weak identity match"
-      ],
-      "member_count": 2,
-      "members": [
-        {
-          "artifact_formats": [
-            "zip"
-          ],
-          "codesig_authorities": [
-            "identifier \"com.electron.vysor\" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = XT4C9EJNUG"
-          ],
-          "dependent_count": 1,
-          "dependent_repos": [
-            "ahousseini-recipes"
-          ],
-          "description": "Downloads the latest version of Vysor.",
-          "display_name": "Vysor",
-          "first_commit": "2020-06-21T16:17:24+02:00",
-          "has_arch_var": false,
-          "has_codesig": true,
-          "has_endofcheck": true,
-          "has_release_var": false,
-          "identifier": "com.github.ahousseini-recipes.download.Vysor",
-          "input_vars": [
-            "NAME"
-          ],
-          "name_key": "vysor",
-          "parent_recipe": "",
-          "processors": [
-            "GitHubReleasesInfoProvider",
-            "URLDownloader",
-            "EndOfCheckPhase",
-            "Unarchiver",
-            "CodeSignatureVerifier"
-          ],
-          "rel_path": "Vysor/Vysor.download.recipe",
-          "repo": "ahousseini-recipes",
-          "skip_reason": null,
-          "source_domain": "github.com",
-          "source_key": "koush/vysor.io",
-          "source_type": "github"
-        },
-        {
-          "artifact_formats": [
-            "dmg"
-          ],
-          "codesig_authorities": [
-            "identifier \"com.electron.vysor\" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = XT4C9EJNUG"
-          ],
-          "dependent_count": 1,
-          "dependent_repos": [
-            "dataJAR-recipes"
-          ],
-          "description": "Downloads the latest DMG version of Vysor.\nSet PRERELEASE to a non-empty string to download prereleases, either\nvia Input in an override or via the -k option,\ni.e.: `-k PRERELEASE=yes`",
-          "display_name": "Vysor",
-          "first_commit": "2022-01-18T12:03:33Z",
-          "has_arch_var": false,
-          "has_codesig": true,
-          "has_endofcheck": true,
-          "has_release_var": false,
-          "identifier": "com.github.dataJAR-recipes.download.Vysor",
-          "input_vars": [
-            "NAME",
-            "PRERELEASE"
-          ],
-          "name_key": "vysor",
-          "parent_recipe": "",
-          "processors": [
-            "GitHubReleasesInfoProvider",
-            "URLDownloader",
-            "EndOfCheckPhase",
-            "CodeSignatureVerifier"
-          ],
-          "rel_path": "Vysor/Vysor.download.recipe",
-          "repo": "dataJAR-recipes",
-          "skip_reason": null,
-          "source_domain": "github.com",
-          "source_key": "koush/vysor.io",
-          "source_type": "github"
-        }
-      ],
-      "skip_reason": "different artifact formats: dmg, zip",
-      "substitutability": {
-        "compatible_artifact": false,
-        "notes": [
-          "different artifact formats: dmg, zip"
-        ],
-        "same_product": true
-      },
-      "verdict": "review"
-    },
-    {
       "app_name": "Wacom Intuos Driver",
       "duplicate_confidence": "LOW",
       "id": "9a5654969dff",
@@ -46894,7 +46951,7 @@
           "dependent_repos": [
             "hjuutilainen-recipes"
           ],
-          "description": "Downloads the latest version of Dash specified by MAJOR_VERSION.\n    \nTested successfully with major versions 4, 5, 6, 7, and 8 in November 2025.",
+          "description": "Downloads the latest version of Dash specified by MAJOR_VERSION.\n\nTested successfully with major versions 4, 5, 6, 7, and 8 in November 2025.",
           "display_name": "Dash",
           "first_commit": "2025-11-02T20:42:58-08:00",
           "has_arch_var": false,
@@ -49876,31 +49933,31 @@
   ],
   "summary": {
     "duplicate_confidence": {
-      "HIGH": 99,
-      "LOW": 149,
+      "HIGH": 100,
+      "LOW": 148,
       "MEDIUM": 99
     },
-    "generated_at": "2026-11-23T11:19:26.758813+00:00",
+    "generated_at": "2026-11-30T12:23:36.854390+00:00",
     "keeper_confidence": {
       "HIGH": 11,
-      "LOW": 210,
-      "MEDIUM": 49,
+      "LOW": 209,
+      "MEDIUM": 50,
       "NONE": 77
     },
     "scan": {
-      "download_recipes": 4730,
+      "download_recipes": 4734,
       "skipped": {
         "child_of_download": 113,
-        "deprecated": 570,
+        "deprecated": 568,
         "package_required": 22,
-        "windows": 275
+        "windows": 277
       },
-      "total_recipe_files": 19411
+      "total_recipe_files": 19420
     },
     "total_sets": 347,
     "verdicts": {
-      "recommend": 149,
-      "review": 121,
+      "recommend": 150,
+      "review": 120,
       "skip": 77
     }
   }

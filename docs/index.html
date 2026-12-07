@@ -207,7 +207,7 @@ a:hover { text-decoration: underline; }
   <div class="header-inner">
     <h1>AutoPkg Recipe Deduplication Dashboard</h1>
     <div class="subtitle">Potentially duplicated recipes across the AutoPkg org, categorized and quantified for review.</div>
-    <div class="stat-row" id="stats"><div class="stat-item"><span class="stat-num">150</span> recommendations</div><div class="stat-item"><span class="stat-num stat-num-high">100</span> high dup. confidence</div><div class="stat-item"><span class="stat-num stat-num-review">120</span> to review</div><div class="stat-item"><span class="stat-num">109</span> repos</div><div class="stat-item" style="margin-left:auto" id="genTime" data-iso="2026-11-30T12:23:36.854390+00:00"></div></div>
+    <div class="stat-row" id="stats"><div class="stat-item"><span class="stat-num">150</span> recommendations</div><div class="stat-item"><span class="stat-num stat-num-high">101</span> high dup. confidence</div><div class="stat-item"><span class="stat-num stat-num-review">122</span> to review</div><div class="stat-item"><span class="stat-num">109</span> repos</div><div class="stat-item" style="margin-left:auto" id="genTime" data-iso="2026-12-07T12:10:00.921909+00:00"></div></div>
   </div>
 </div>
 
@@ -3898,6 +3898,43 @@ a:hover { text-decoration: underline; }
         <span class="role-tag role-member">&mdash;</span>
         <div class="recipe-info">
           <div class="recipe-path"><a href="https://github.com/autopkg/smithjw-recipes/blob/HEAD/Obsidian/Obsidian.download.recipe.yaml" target="_blank" rel="noopener">smithjw-recipes<span class="path-rest">/Obsidian/Obsidian.download.recipe.yaml</span></a></div>
+          
+          <div class="feature-tags"><span class="ftag ftag-pos">CodeSig</span><span class="ftag ftag-pos">EndOfCheck</span><span class="ftag ftag-neutral">github</span><span class="ftag ftag-neutral">dmg</span></div>
+        </div>
+        <div class="dep-count" title="Dependent recipes">&#8595;1</div>
+      </div></div>
+        
+        <div class="banner banner-warn"><strong>Skipped:</strong> smithjw-recipes description indicates distinct distribution: modified</div>
+      </div>
+    </details>
+
+    <details class="card verdict-skip dup-high"
+      data-tab="SKIP"
+      data-dup="HIGH"
+      data-keep="NONE"
+      data-repos="jleggat-recipes|smithjw-recipes"
+      data-search="postgres.app jleggat-recipes/postgresapp/postgresapp.download.recipe smithjw-recipes/postgresapp/postgresapp.download.recipe.yaml">
+      <summary class="card-hd">
+        <span class="expand-arrow">&#9654;</span>
+        <span class="card-app">Postgres.app</span>
+        <span class="card-meta"><span class="badge badge-skip">Skip</span><span class="badge badge-conf-high" title="Duplicate confidence">Dup&nbsp;High</span></span>
+      </summary>
+      <div class="card-body">
+        <div class="match">Matched by: same github source; same normalized name and source domain; same normalized recipe name; similar name plus weak identity match</div>
+        <div class="members">
+      <div class="recipe-row">
+        <span class="role-tag role-member">&mdash;</span>
+        <div class="recipe-info">
+          <div class="recipe-path"><a href="https://github.com/autopkg/jleggat-recipes/blob/HEAD/PostgresApp/PostgresApp.download.recipe" target="_blank" rel="noopener">jleggat-recipes<span class="path-rest">/PostgresApp/PostgresApp.download.recipe</span></a></div>
+          
+          <div class="feature-tags"><span class="ftag ftag-pos">EndOfCheck</span><span class="ftag ftag-neutral">github</span><span class="ftag ftag-neutral">dmg</span></div>
+        </div>
+        <div class="dep-count" title="Dependent recipes">&#8595;3</div>
+      </div>
+      <div class="recipe-row">
+        <span class="role-tag role-member">&mdash;</span>
+        <div class="recipe-info">
+          <div class="recipe-path"><a href="https://github.com/autopkg/smithjw-recipes/blob/HEAD/PostgresApp/PostgresApp.download.recipe.yaml" target="_blank" rel="noopener">smithjw-recipes<span class="path-rest">/PostgresApp/PostgresApp.download.recipe.yaml</span></a></div>
           
           <div class="feature-tags"><span class="ftag ftag-pos">CodeSig</span><span class="ftag ftag-pos">EndOfCheck</span><span class="ftag ftag-neutral">github</span><span class="ftag ftag-neutral">dmg</span></div>
         </div>
@@ -8022,52 +8059,6 @@ a:hover { text-decoration: underline; }
       data-tab="SKIP"
       data-dup="MEDIUM"
       data-keep="NONE"
-      data-repos="keeleysam-recipes|recipes"
-      data-search="transmit keeleysam-recipes/panic/transmit.download.recipe recipes/panic/transmit.download.recipe recipes/panic/transmit5.download.recipe">
-      <summary class="card-hd">
-        <span class="expand-arrow">&#9654;</span>
-        <span class="card-app">Transmit</span>
-        <span class="card-meta"><span class="badge badge-skip">Skip</span><span class="badge badge-conf-medium" title="Duplicate confidence">Dup&nbsp;Medium</span></span>
-      </summary>
-      <div class="card-body">
-        <div class="match">Matched by: same normalized name and source domain; same normalized recipe name; similar name plus weak identity match</div>
-        <div class="members">
-      <div class="recipe-row">
-        <span class="role-tag role-member">&mdash;</span>
-        <div class="recipe-info">
-          <div class="recipe-path"><a href="https://github.com/autopkg/keeleysam-recipes/blob/HEAD/Panic/Transmit.download.recipe" target="_blank" rel="noopener">keeleysam-recipes<span class="path-rest">/Panic/Transmit.download.recipe</span></a></div>
-          
-          <div class="feature-tags"><span class="ftag ftag-pos">EndOfCheck</span><span class="ftag ftag-neutral">sparkle</span><span class="ftag ftag-neutral">zip</span></div>
-        </div>
-        <div class="dep-count" title="Dependent recipes">&#8595;1</div>
-      </div>
-      <div class="recipe-row">
-        <span class="role-tag role-member">&mdash;</span>
-        <div class="recipe-info">
-          <div class="recipe-path"><a href="https://github.com/autopkg/recipes/blob/HEAD/Panic/Transmit.download.recipe" target="_blank" rel="noopener">recipes<span class="path-rest">/Panic/Transmit.download.recipe</span></a></div>
-          
-          <div class="feature-tags"><span class="ftag ftag-pos">CodeSig</span><span class="ftag ftag-pos">EndOfCheck</span><span class="ftag ftag-neutral">sparkle</span><span class="ftag ftag-neutral">zip</span></div>
-        </div>
-        <div class="dep-count" title="Dependent recipes">&#8595;2</div>
-      </div>
-      <div class="recipe-row">
-        <span class="role-tag role-member">&mdash;</span>
-        <div class="recipe-info">
-          <div class="recipe-path"><a href="https://github.com/autopkg/recipes/blob/HEAD/Panic/Transmit5.download.recipe" target="_blank" rel="noopener">recipes<span class="path-rest">/Panic/Transmit5.download.recipe</span></a></div>
-          
-          <div class="feature-tags"><span class="ftag ftag-pos">CodeSig</span><span class="ftag ftag-pos">EndOfCheck</span><span class="ftag ftag-neutral">sparkle</span><span class="ftag ftag-neutral">zip</span></div>
-        </div>
-        <div class="dep-count" title="Dependent recipes">&#8595;3</div>
-      </div></div>
-        
-        <div class="banner banner-warn"><strong>Skipped:</strong> These recipes download different major versions of Transmit. The recipes repo downloads Transmit 4 (description says &#x27;latest Transmit 4&#x27;) using Panic&#x27;s general update.php feed, while keeleysam downloads the current release using the transmit-en.xml feed. The recipes repo version is likely obsolete as Transmit 5 is current, but they target different product versions. A deprecation PR is already open at autopkg/keeleysam-recipes#188.</div>
-      </div>
-    </details>
-
-    <details class="card verdict-skip dup-medium"
-      data-tab="SKIP"
-      data-dup="MEDIUM"
-      data-keep="NONE"
       data-repos="andrewvalentine-recipes|faumac-recipes"
       data-search="typora andrewvalentine-recipes/typora/typora.download.recipe faumac-recipes/typora/typora.download.recipe">
       <summary class="card-hd">
@@ -10984,6 +10975,43 @@ a:hover { text-decoration: underline; }
       data-tab="REVIEW"
       data-dup="LOW"
       data-keep="LOW"
+      data-repos="homebysix-recipes|keeleysam-recipes"
+      data-search="parallels desktop homebysix-recipes/parallels/parallelsdesktop.download.recipe keeleysam-recipes/parallelsdesktop/parallelsdesktop.download.recipe">
+      <summary class="card-hd">
+        <span class="expand-arrow">&#9654;</span>
+        <span class="card-app">Parallels Desktop</span>
+        <span class="card-meta"><span class="badge badge-review">Review</span><span class="badge badge-conf-low" title="Duplicate confidence">Dup&nbsp;Low</span><span class="badge badge-conf-low" title="Keeper confidence">Keep&nbsp;Low</span></span>
+      </summary>
+      <div class="card-body">
+        <div class="match">Matched by: same normalized recipe name</div>
+        <div class="members">
+      <div class="recipe-row">
+        <span class="role-tag role-member">&mdash;</span>
+        <div class="recipe-info">
+          <div class="recipe-path"><a href="https://github.com/autopkg/homebysix-recipes/blob/HEAD/Parallels/ParallelsDesktop.download.recipe" target="_blank" rel="noopener">homebysix-recipes<span class="path-rest">/Parallels/ParallelsDesktop.download.recipe</span></a></div>
+          
+          <div class="feature-tags"><span class="ftag ftag-pos">CodeSig</span><span class="ftag ftag-pos">EndOfCheck</span><span class="ftag ftag-pos">Multi-arch</span><span class="ftag ftag-pos">Channel</span><span class="ftag ftag-neutral">url</span><span class="ftag ftag-neutral">dmg</span></div>
+        </div>
+        <div class="dep-count" title="Dependent recipes">&#8595;3</div>
+      </div>
+      <div class="recipe-row">
+        <span class="role-tag role-member">&mdash;</span>
+        <div class="recipe-info">
+          <div class="recipe-path"><a href="https://github.com/autopkg/keeleysam-recipes/blob/HEAD/ParallelsDesktop/ParallelsDesktop.download.recipe" target="_blank" rel="noopener">keeleysam-recipes<span class="path-rest">/ParallelsDesktop/ParallelsDesktop.download.recipe</span></a></div>
+          
+          <div class="feature-tags"><span class="ftag ftag-pos">CodeSig</span><span class="ftag ftag-pos">EndOfCheck</span><span class="ftag ftag-neutral">dmg</span></div>
+        </div>
+        <div class="dep-count" title="Dependent recipes">&#8595;1</div>
+      </div></div>
+        
+        <div class="banner banner-warn"><strong>Needs review:</strong> low duplicate confidence; needs qualitative review</div>
+      </div>
+    </details>
+
+    <details class="card verdict-review dup-low"
+      data-tab="REVIEW"
+      data-dup="LOW"
+      data-keep="LOW"
       data-repos="orbsmiv-recipes|paul-cossey-recipes"
       data-search="pd orbsmiv-recipes/pd/pd.download.recipe paul-cossey-recipes/pd/pd.download.recipe">
       <summary class="card-hd">
@@ -12101,6 +12129,43 @@ a:hover { text-decoration: underline; }
       data-tab="REVIEW"
       data-dup="LOW"
       data-keep="LOW"
+      data-repos="dataJAR-recipes|moofit-recipes"
+      data-search="studio 3t datajar-recipes/studio 3t/studio 3t.download.recipe moofit-recipes/studio 3t/studio3tuniversal.download.recipe.yaml">
+      <summary class="card-hd">
+        <span class="expand-arrow">&#9654;</span>
+        <span class="card-app">Studio 3T</span>
+        <span class="card-meta"><span class="badge badge-review">Review</span><span class="badge badge-conf-low" title="Duplicate confidence">Dup&nbsp;Low</span><span class="badge badge-conf-low" title="Keeper confidence">Keep&nbsp;Low</span></span>
+      </summary>
+      <div class="card-body">
+        <div class="match">Matched by: same normalized recipe name</div>
+        <div class="members">
+      <div class="recipe-row">
+        <span class="role-tag role-member">&mdash;</span>
+        <div class="recipe-info">
+          <div class="recipe-path"><a href="https://github.com/autopkg/dataJAR-recipes/blob/HEAD/Studio 3T/Studio 3T.download.recipe" target="_blank" rel="noopener">dataJAR-recipes<span class="path-rest">/Studio 3T/Studio 3T.download.recipe</span></a></div>
+          
+          <div class="feature-tags"><span class="ftag ftag-pos">CodeSig</span><span class="ftag ftag-pos">EndOfCheck</span><span class="ftag ftag-pos">Multi-arch</span><span class="ftag ftag-neutral">url</span><span class="ftag ftag-neutral">dmg</span></div>
+        </div>
+        <div class="dep-count" title="Dependent recipes">&#8595;1</div>
+      </div>
+      <div class="recipe-row">
+        <span class="role-tag role-member">&mdash;</span>
+        <div class="recipe-info">
+          <div class="recipe-path"><a href="https://github.com/autopkg/moofit-recipes/blob/HEAD/Studio 3T/Studio3TUniversal.download.recipe.yaml" target="_blank" rel="noopener">moofit-recipes<span class="path-rest">/Studio 3T/Studio3TUniversal.download.recipe.yaml</span></a></div>
+          
+          <div class="feature-tags"><span class="ftag ftag-pos">EndOfCheck</span><span class="ftag ftag-neutral">url</span><span class="ftag ftag-neutral">dmg</span></div>
+        </div>
+        <div class="dep-count" title="Dependent recipes">&#8595;1</div>
+      </div></div>
+        
+        <div class="banner banner-warn"><strong>Needs review:</strong> low duplicate confidence; needs qualitative review</div>
+      </div>
+    </details>
+
+    <details class="card verdict-review dup-low"
+      data-tab="REVIEW"
+      data-dup="LOW"
+      data-keep="LOW"
       data-repos="dataJAR-recipes|gmarnin-recipes|smithjw-recipes"
       data-search="suitcase fusion smithjw-recipes/suitcase_fusion/suitcase_fusion.download.recipe.yaml datajar-recipes/suitcase fusion 21/suitcase fusion 21.download.recipe gmarnin-recipes/extensis/suitcasefusion5.download.recipe">
       <summary class="card-hd">
@@ -13206,15 +13271,15 @@ a:hover { text-decoration: underline; }
       data-tab="SKIP"
       data-dup="LOW"
       data-keep="NONE"
-      data-repos="dataJAR-recipes|homebysix-recipes|keeleysam-recipes"
-      data-search="bartender homebysix-recipes/bartender/bartender.download.recipe keeleysam-recipes/surteesstudios/bartender.download.recipe datajar-recipes/bartender 4/bartender 4.download.recipe">
+      data-repos="dataJAR-recipes|homebysix-recipes"
+      data-search="bartender homebysix-recipes/bartender/bartender.download.recipe datajar-recipes/bartender 4/bartender 4.download.recipe">
       <summary class="card-hd">
         <span class="expand-arrow">&#9654;</span>
         <span class="card-app">Bartender</span>
         <span class="card-meta"><span class="badge badge-skip">Skip</span><span class="badge badge-conf-low" title="Duplicate confidence">Dup&nbsp;Low</span></span>
       </summary>
       <div class="card-body">
-        <div class="match">Matched by: same normalized name and source domain; same normalized recipe name; similar name plus weak identity match</div>
+        <div class="match">Matched by: similar name plus weak identity match</div>
         <div class="members">
       <div class="recipe-row">
         <span class="role-tag role-member">&mdash;</span>
@@ -13224,15 +13289,6 @@ a:hover { text-decoration: underline; }
           <div class="feature-tags"><span class="ftag ftag-pos">CodeSig</span><span class="ftag ftag-pos">EndOfCheck</span><span class="ftag ftag-pos">Channel</span><span class="ftag ftag-neutral">sparkle</span><span class="ftag ftag-neutral">zip</span></div>
         </div>
         <div class="dep-count" title="Dependent recipes">&#8595;4</div>
-      </div>
-      <div class="recipe-row">
-        <span class="role-tag role-member">&mdash;</span>
-        <div class="recipe-info">
-          <div class="recipe-path"><a href="https://github.com/autopkg/keeleysam-recipes/blob/HEAD/SurteesStudios/Bartender.download.recipe" target="_blank" rel="noopener">keeleysam-recipes<span class="path-rest">/SurteesStudios/Bartender.download.recipe</span></a></div>
-          
-          <div class="feature-tags"><span class="ftag ftag-pos">EndOfCheck</span><span class="ftag ftag-neutral">sparkle</span></div>
-        </div>
-        <div class="dep-count" title="Dependent recipes">&#8595;1</div>
       </div>
       <div class="recipe-row">
         <span class="role-tag role-member">&mdash;</span>
@@ -13843,45 +13899,8 @@ a:hover { text-decoration: underline; }
       data-tab="SKIP"
       data-dup="LOW"
       data-keep="NONE"
-      data-repos="jleggat-recipes|smithjw-recipes"
-      data-search="postgres.app jleggat-recipes/postgresapp/postgresapp.download.recipe smithjw-recipes/postgresapp/postgresapp.download.recipe.yaml">
-      <summary class="card-hd">
-        <span class="expand-arrow">&#9654;</span>
-        <span class="card-app">Postgres.app</span>
-        <span class="card-meta"><span class="badge badge-skip">Skip</span><span class="badge badge-conf-low" title="Duplicate confidence">Dup&nbsp;Low</span></span>
-      </summary>
-      <div class="card-body">
-        <div class="match">Matched by: same normalized recipe name</div>
-        <div class="members">
-      <div class="recipe-row">
-        <span class="role-tag role-member">&mdash;</span>
-        <div class="recipe-info">
-          <div class="recipe-path"><a href="https://github.com/autopkg/jleggat-recipes/blob/HEAD/PostgresApp/PostgresApp.download.recipe" target="_blank" rel="noopener">jleggat-recipes<span class="path-rest">/PostgresApp/PostgresApp.download.recipe</span></a></div>
-          
-          <div class="feature-tags"><span class="ftag ftag-pos">EndOfCheck</span><span class="ftag ftag-neutral">sparkle</span><span class="ftag ftag-neutral">dmg</span></div>
-        </div>
-        <div class="dep-count" title="Dependent recipes">&#8595;3</div>
-      </div>
-      <div class="recipe-row">
-        <span class="role-tag role-member">&mdash;</span>
-        <div class="recipe-info">
-          <div class="recipe-path"><a href="https://github.com/autopkg/smithjw-recipes/blob/HEAD/PostgresApp/PostgresApp.download.recipe.yaml" target="_blank" rel="noopener">smithjw-recipes<span class="path-rest">/PostgresApp/PostgresApp.download.recipe.yaml</span></a></div>
-          
-          <div class="feature-tags"><span class="ftag ftag-pos">CodeSig</span><span class="ftag ftag-pos">EndOfCheck</span><span class="ftag ftag-neutral">github</span><span class="ftag ftag-neutral">dmg</span></div>
-        </div>
-        <div class="dep-count" title="Dependent recipes">&#8595;1</div>
-      </div></div>
-        
-        <div class="banner banner-warn"><strong>Skipped:</strong> smithjw-recipes description indicates distinct distribution: modified</div>
-      </div>
-    </details>
-
-    <details class="card verdict-skip dup-low"
-      data-tab="SKIP"
-      data-dup="LOW"
-      data-keep="NONE"
       data-repos="gregneagle-recipes|keeleysam-recipes|smithjw-recipes"
-      data-search="sublime text smithjw-recipes/sublime_text/sublime_text.download.recipe.yaml keeleysam-recipes/sublimetext/sublimetext2.download.recipe keeleysam-recipes/sublimetext/sublimetext3.download.recipe gregneagle-recipes/sublimetext/sublimetext4.download.recipe">
+      data-search="sublime text smithjw-recipes/sublime_text/sublime_text.download.recipe.yaml keeleysam-recipes/sublimetext/sublimetext3.download.recipe gregneagle-recipes/sublimetext/sublimetext4.download.recipe">
       <summary class="card-hd">
         <span class="expand-arrow">&#9654;</span>
         <span class="card-app">Sublime Text</span>
@@ -13896,15 +13915,6 @@ a:hover { text-decoration: underline; }
           <div class="recipe-path"><a href="https://github.com/autopkg/smithjw-recipes/blob/HEAD/Sublime_Text/Sublime_Text.download.recipe.yaml" target="_blank" rel="noopener">smithjw-recipes<span class="path-rest">/Sublime_Text/Sublime_Text.download.recipe.yaml</span></a></div>
           
           <div class="feature-tags"><span class="ftag ftag-pos">CodeSig</span><span class="ftag ftag-pos">EndOfCheck</span><span class="ftag ftag-neutral">url</span><span class="ftag ftag-neutral">zip</span></div>
-        </div>
-        <div class="dep-count" title="Dependent recipes">&#8595;1</div>
-      </div>
-      <div class="recipe-row">
-        <span class="role-tag role-member">&mdash;</span>
-        <div class="recipe-info">
-          <div class="recipe-path"><a href="https://github.com/autopkg/keeleysam-recipes/blob/HEAD/SublimeText/SublimeText2.download.recipe" target="_blank" rel="noopener">keeleysam-recipes<span class="path-rest">/SublimeText/SublimeText2.download.recipe</span></a></div>
-          
-          <div class="feature-tags"><span class="ftag ftag-pos">EndOfCheck</span><span class="ftag ftag-neutral">sparkle</span><span class="ftag ftag-neutral">dmg</span></div>
         </div>
         <div class="dep-count" title="Dependent recipes">&#8595;1</div>
       </div>
@@ -14293,7 +14303,7 @@ a:hover { text-decoration: underline; }
 </div>
 
 <div class="footer">
-  Scanned 4734 download recipes out of 19420 recipe files.
+  Scanned 4738 download recipes out of 19477 recipe files.
   Recommendations are AI-free and deterministic, intended as a basis for human review.
   Always read the actual recipes before acting on any recommendation.
 </div>

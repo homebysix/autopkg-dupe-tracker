@@ -15309,6 +15309,111 @@
       "verdict": "skip"
     },
     {
+      "app_name": "Postgres.app",
+      "duplicate_confidence": "HIGH",
+      "id": "402d47bbfc61",
+      "keeper_confidence": "NONE",
+      "match_reasons": [
+        "same github source",
+        "same normalized name and source domain",
+        "same normalized recipe name",
+        "similar name plus weak identity match"
+      ],
+      "member_count": 2,
+      "members": [
+        {
+          "artifact_formats": [
+            "dmg"
+          ],
+          "codesig_authorities": [],
+          "dependent_count": 3,
+          "dependent_repos": [
+            "jleggat-recipes",
+            "peshay-recipes"
+          ],
+          "description": "Downloads the current stable multi-version bundle of Postgres.app. Override ASSET_REGEX to select a different official release asset. Existing overrides using the obsolete release appcast URL input should migrate to ASSET_REGEX.",
+          "display_name": "PostgresApp",
+          "first_commit": "2013-10-17T18:33:39-07:00",
+          "has_arch_var": false,
+          "has_codesig": false,
+          "has_endofcheck": true,
+          "has_release_var": false,
+          "identifier": "com.github.jleggat.PostgresApp.download",
+          "input_vars": [
+            "ASSET_REGEX",
+            "NAME"
+          ],
+          "name_key": "postgresapp",
+          "parent_recipe": "",
+          "processors": [
+            "GitHubReleasesInfoProvider",
+            "URLDownloader",
+            "EndOfCheckPhase"
+          ],
+          "rel_path": "PostgresApp/PostgresApp.download.recipe",
+          "repo": "jleggat-recipes",
+          "skip_reason": null,
+          "source_domain": "github.com",
+          "source_key": "postgresapp/postgresapp",
+          "source_type": "github"
+        },
+        {
+          "artifact_formats": [
+            "dmg"
+          ],
+          "codesig_authorities": [
+            "identifier \"com.postgresapp.Postgres2\" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = \"ZF84SJ5A3G\""
+          ],
+          "dependent_count": 1,
+          "dependent_repos": [
+            "smithjw-recipes"
+          ],
+          "description": "Downloads the selected PostgreSQL major-version build of Postgres.app from the\nproject's GitHub releases.\n\nRun as part of the full download -> pkg -> upload chain. URLDownloaderPython\ncaches by ETag/Last-Modified and the StopProcessingIf download_changed predicate\nshort-circuits the chain on no-op re-runs.\n\nPostgres.app publishes one DMG per PostgreSQL major version (e.g. 14-18) plus a\ncombined all-versions DMG. POSTGRES_VERSION selects which single-version DMG to\nfetch (default 18). asset_regex is anchored so it matches only the single-version\nasset and never the combined \"-14-15-16-17-18\" build. The app version is read\nfrom the mounted app rather than the release tag.\n",
+          "display_name": "Postgres.app",
+          "first_commit": "2026-06-02T12:37:23+10:00",
+          "has_arch_var": false,
+          "has_codesig": true,
+          "has_endofcheck": true,
+          "has_release_var": false,
+          "identifier": "com.github.smithjw.download.PostgresApp",
+          "input_vars": [
+            "BYPASS_STOP_PROCESSING_IF_DOWNLOAD_UNCHANGED",
+            "DOWNLOAD_MISSING_FILE",
+            "INCLUDE_PRERELEASES",
+            "NAME",
+            "POSTGRES_VERSION",
+            "SOFTWARE_TITLE"
+          ],
+          "name_key": "postgresapp",
+          "parent_recipe": "",
+          "processors": [
+            "GitHubReleasesInfoProvider",
+            "URLDownloaderPython",
+            "EndOfCheckPhase",
+            "StopProcessingIf",
+            "AppDmgVersioner",
+            "CodeSignatureVerifier"
+          ],
+          "rel_path": "PostgresApp/PostgresApp.download.recipe.yaml",
+          "repo": "smithjw-recipes",
+          "skip_reason": null,
+          "source_domain": "github.com",
+          "source_key": "postgresapp/postgresapp",
+          "source_type": "github"
+        }
+      ],
+      "skip_reason": "smithjw-recipes description indicates distinct distribution: modified",
+      "substitutability": {
+        "compatible_artifact": true,
+        "notes": [
+          "same artifact format: dmg",
+          "smithjw-recipes description indicates distinct distribution: modified"
+        ],
+        "same_product": false
+      },
+      "verdict": "skip"
+    },
+    {
       "app_name": "Privileges",
       "duplicate_confidence": "HIGH",
       "id": "5c8e6fdcd448",
@@ -16632,7 +16737,7 @@
           "codesig_authorities": [
             "Apple Root CA",
             "Developer ID Certification Authority",
-            "Developer ID Installer: Zoom Video Communications, Inc. (BJ4HAAB9B3)"
+            "Developer ID Installer: Zoom Communications, Inc. (BJ4HAAB9B3)"
           ],
           "dependent_count": 1,
           "dependent_repos": [
@@ -31461,141 +31566,6 @@
       "verdict": "skip"
     },
     {
-      "app_name": "Transmit",
-      "duplicate_confidence": "MEDIUM",
-      "id": "25ed63de622b",
-      "keeper_confidence": "NONE",
-      "match_reasons": [
-        "same normalized name and source domain",
-        "same normalized recipe name",
-        "similar name plus weak identity match"
-      ],
-      "member_count": 3,
-      "members": [
-        {
-          "artifact_formats": [
-            "zip"
-          ],
-          "codesig_authorities": [],
-          "dependent_count": 1,
-          "dependent_repos": [
-            "keeleysam-recipes"
-          ],
-          "description": "Downloads the current release version of Transmit.",
-          "display_name": "Transmit",
-          "first_commit": "2015-10-01T21:09:39-07:00",
-          "has_arch_var": false,
-          "has_codesig": false,
-          "has_endofcheck": true,
-          "has_release_var": false,
-          "identifier": "com.github.keeleysam.autopkg.download.Transmit",
-          "input_vars": [
-            "NAME",
-            "SPARKLE_FEED_URL"
-          ],
-          "name_key": "transmit",
-          "parent_recipe": "",
-          "processors": [
-            "SparkleUpdateInfoProvider",
-            "URLDownloader",
-            "EndOfCheckPhase"
-          ],
-          "rel_path": "Panic/Transmit.download.recipe",
-          "repo": "keeleysam-recipes",
-          "skip_reason": null,
-          "source_domain": "www.panic.com",
-          "source_key": "www.panic.com/updates/transmit/transmit-en.xml",
-          "source_type": "sparkle"
-        },
-        {
-          "artifact_formats": [
-            "zip"
-          ],
-          "codesig_authorities": [
-            "anchor apple generic and identifier \"com.panic.Transmit\" and (certificate leaf[field.1.2.840.113635.100.6.1.9] /* exists */ or certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = VE8FC488U5)"
-          ],
-          "dependent_count": 2,
-          "dependent_repos": [
-            "recipes"
-          ],
-          "description": "Downloads the latest Transmit 4 using Panic's Sparkle feed",
-          "display_name": "Transmit",
-          "first_commit": "2014-10-13T08:38:44+03:00",
-          "has_arch_var": false,
-          "has_codesig": true,
-          "has_endofcheck": true,
-          "has_release_var": false,
-          "identifier": "com.github.autopkg.download.transmit",
-          "input_vars": [
-            "NAME"
-          ],
-          "name_key": "transmit",
-          "parent_recipe": "",
-          "processors": [
-            "SparkleUpdateInfoProvider",
-            "URLDownloader",
-            "EndOfCheckPhase",
-            "Unarchiver",
-            "CodeSignatureVerifier"
-          ],
-          "rel_path": "Panic/Transmit.download.recipe",
-          "repo": "recipes",
-          "skip_reason": null,
-          "source_domain": "www.panic.com",
-          "source_key": "www.panic.com/updates/update.php",
-          "source_type": "sparkle"
-        },
-        {
-          "artifact_formats": [
-            "zip"
-          ],
-          "codesig_authorities": [
-            "anchor apple generic and identifier \"com.panic.Transmit\" and (certificate leaf[field.1.2.840.113635.100.6.1.9] /* exists */ or certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = VE8FC488U5)"
-          ],
-          "dependent_count": 3,
-          "dependent_repos": [
-            "almenscorner-recipes",
-            "recipes"
-          ],
-          "description": "Downloads the latest Transmit 5 using Panic's Sparkle feed",
-          "display_name": "Transmit5",
-          "first_commit": "2017-07-19T10:26:00-04:00",
-          "has_arch_var": false,
-          "has_codesig": true,
-          "has_endofcheck": true,
-          "has_release_var": false,
-          "identifier": "com.github.autopkg.download.transmit5",
-          "input_vars": [
-            "NAME"
-          ],
-          "name_key": "transmit5",
-          "parent_recipe": "",
-          "processors": [
-            "SparkleUpdateInfoProvider",
-            "URLDownloader",
-            "EndOfCheckPhase",
-            "Unarchiver",
-            "CodeSignatureVerifier"
-          ],
-          "rel_path": "Panic/Transmit5.download.recipe",
-          "repo": "recipes",
-          "skip_reason": null,
-          "source_domain": "www.panic.com",
-          "source_key": "www.panic.com/updates/update.php",
-          "source_type": "sparkle"
-        }
-      ],
-      "skip_reason": "These recipes download different major versions of Transmit. The recipes repo downloads Transmit 4 (description says 'latest Transmit 4') using Panic's general update.php feed, while keeleysam downloads the current release using the transmit-en.xml feed. The recipes repo version is likely obsolete as Transmit 5 is current, but they target different product versions. A deprecation PR is already open at autopkg/keeleysam-recipes#188.",
-      "substitutability": {
-        "compatible_artifact": true,
-        "notes": [
-          "same artifact format: zip"
-        ],
-        "same_product": true
-      },
-      "verdict": "skip"
-    },
-    {
       "app_name": "Typora",
       "duplicate_confidence": "MEDIUM",
       "id": "c1faec7d42e5",
@@ -39987,6 +39957,106 @@
       "verdict": "review"
     },
     {
+      "app_name": "Parallels Desktop",
+      "duplicate_confidence": "LOW",
+      "id": "d8ccc9389ed9",
+      "keeper_confidence": "LOW",
+      "match_reasons": [
+        "same normalized recipe name"
+      ],
+      "member_count": 2,
+      "members": [
+        {
+          "artifact_formats": [
+            "dmg"
+          ],
+          "codesig_authorities": [
+            "anchor apple generic and (certificate leaf[field.1.2.840.113635.100.6.1.9] /* exists */ or certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = \"4C6364ACXT\")"
+          ],
+          "dependent_count": 3,
+          "dependent_repos": [
+            "homebysix-recipes",
+            "peshay-recipes",
+            "rtrouton-recipes"
+          ],
+          "description": "Downloads the major version of Parallels Desktop specified by MAJOR_VERSION. This recipe has been tested with major versions 10 through 20.\n\nThis recipe differs from the one in keeleysam-recipes because it offers code signature verification, does not require a ParallelsURLProvider processor, and also includes pkg and install recipes.\n\nInput variable tips:\n- For major versions 10 through 15 or 17 through 20, leave the PLATFORM_ARCH blank in your override.\n- For major version 16, set the PLATFORM_ARCH in your override to either \"intel\" or \"m1\" depending on your desired architecture.\n",
+          "display_name": "Parallels Desktop",
+          "first_commit": "2015-09-15T15:46:34-07:00",
+          "has_arch_var": true,
+          "has_codesig": true,
+          "has_endofcheck": true,
+          "has_release_var": true,
+          "identifier": "com.github.homebysix.download.ParallelsDesktop",
+          "input_vars": [
+            "MAJOR_VERSION",
+            "NAME",
+            "PLATFORM_ARCH"
+          ],
+          "name_key": "parallelsdesktop",
+          "parent_recipe": "",
+          "processors": [
+            "URLTextSearcher",
+            "URLDownloader",
+            "EndOfCheckPhase",
+            "CodeSignatureVerifier",
+            "Versioner"
+          ],
+          "rel_path": "Parallels/ParallelsDesktop.download.recipe",
+          "repo": "homebysix-recipes",
+          "skip_reason": null,
+          "source_domain": "download.parallels.com",
+          "source_key": "download.parallels.com/website_links/desktop/20/builds-en_us.json",
+          "source_type": "url"
+        },
+        {
+          "artifact_formats": [
+            "dmg"
+          ],
+          "codesig_authorities": [
+            "identifier \"com.parallels.desktop.console\" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = \"4C6364ACXT\""
+          ],
+          "dependent_count": 1,
+          "dependent_repos": [
+            "keeleysam-recipes"
+          ],
+          "description": "Downloads the current installation package for the specified version of Parallels Desktop.\n\nSpecify the version via the NAME variable: ParallelsDesktop followed by a major version (for example ParallelsDesktop26), or plain ParallelsDesktop (the default) for the latest major version.",
+          "display_name": "ParallelsDesktop",
+          "first_commit": "2013-09-05T21:08:50-05:00",
+          "has_arch_var": false,
+          "has_codesig": true,
+          "has_endofcheck": true,
+          "has_release_var": false,
+          "identifier": "com.github.keeleysam.recipes.ParallelsDesktop.download",
+          "input_vars": [
+            "NAME"
+          ],
+          "name_key": "parallelsdesktop",
+          "parent_recipe": "",
+          "processors": [
+            "ParallelsURLProvider",
+            "URLDownloader",
+            "EndOfCheckPhase",
+            "CodeSignatureVerifier"
+          ],
+          "rel_path": "ParallelsDesktop/ParallelsDesktop.download.recipe",
+          "repo": "keeleysam-recipes",
+          "skip_reason": null,
+          "source_domain": null,
+          "source_key": "processor:ParallelsURLProvider",
+          "source_type": "unknown"
+        }
+      ],
+      "skip_reason": "low duplicate confidence; needs qualitative review",
+      "substitutability": {
+        "compatible_artifact": true,
+        "notes": [
+          "same artifact format: dmg"
+        ],
+        "same_product": true
+      },
+      "verdict": "review"
+    },
+    {
       "app_name": "Pd",
       "duplicate_confidence": "LOW",
       "id": "ec9fecc6ead2",
@@ -43150,6 +43220,104 @@
         "compatible_artifact": false,
         "notes": [
           "different artifact formats: gz, tar"
+        ],
+        "same_product": true
+      },
+      "verdict": "review"
+    },
+    {
+      "app_name": "Studio 3T",
+      "duplicate_confidence": "LOW",
+      "id": "41b4836f145e",
+      "keeper_confidence": "LOW",
+      "match_reasons": [
+        "same normalized recipe name"
+      ],
+      "member_count": 2,
+      "members": [
+        {
+          "artifact_formats": [
+            "dmg"
+          ],
+          "codesig_authorities": [
+            "identifier \"com.install4j.0526-4458-1435-8154.837\" and anchor apple generic and certificate leaf[subject.OU] = \"SNN4BCRZGB\""
+          ],
+          "dependent_count": 1,
+          "dependent_repos": [
+            "dataJAR-recipes"
+          ],
+          "description": "Downloads the latest Studio 3T DMG and verifies the code signature of the app.\n\nThe latest version is read from the Homebrew cask API, as studio3t.com/download does not contain the version and the vendor publishes no stable \"latest\" download URL. This version lookup is a deliberate exception to the \"no versioning in download recipes\" rule, as the version is needed to build the download URL. The regex requires the \"studio-3t\" cask token and takes the first \"version\" field after it, so it fails if the token is missing or its first \"version\" value is not a dotted numeric version. The download URL itself is the vendor's versioned URL: https://download.studio3t.com/studio-3t/<DOWNLOAD_ARCH>/<version>/Studio-3T.dmg\n\nTo download Apple Silicon use: \"mac-aarch64\" in the DOWNLOAD_ARCH variable (default)\nTo download Intel use: \"mac\" in the DOWNLOAD_ARCH variable",
+          "display_name": "Studio3T",
+          "first_commit": "2026-11-30T17:56:49Z",
+          "has_arch_var": true,
+          "has_codesig": true,
+          "has_endofcheck": true,
+          "has_release_var": false,
+          "identifier": "com.github.dataJAR-recipes.download.Studio 3T",
+          "input_vars": [
+            "DOWNLOAD_ARCH",
+            "NAME"
+          ],
+          "name_key": "studio3t",
+          "parent_recipe": "",
+          "processors": [
+            "URLTextSearcher",
+            "URLDownloader",
+            "EndOfCheckPhase",
+            "CodeSignatureVerifier"
+          ],
+          "rel_path": "Studio 3T/Studio 3T.download.recipe",
+          "repo": "dataJAR-recipes",
+          "skip_reason": null,
+          "source_domain": "formulae.brew.sh",
+          "source_key": "formulae.brew.sh/api/cask/studio-3t.json",
+          "source_type": "url"
+        },
+        {
+          "artifact_formats": [
+            "dmg"
+          ],
+          "codesig_authorities": [],
+          "dependent_count": 1,
+          "dependent_repos": [
+            "moofit-recipes"
+          ],
+          "description": "Downloads the latest version of Studio3T",
+          "display_name": "Studio 3T",
+          "first_commit": "2023-08-23T13:56:45+01:00",
+          "has_arch_var": false,
+          "has_codesig": false,
+          "has_endofcheck": true,
+          "has_release_var": false,
+          "identifier": "com.github.moofit-recipes.download.Studio3TUniversal",
+          "input_vars": [
+            "NAME",
+            "URL"
+          ],
+          "name_key": "studio3t",
+          "parent_recipe": "",
+          "processors": [
+            "URLTextSearcher",
+            "URLDownloader",
+            "EndOfCheckPhase",
+            "Versioner",
+            "URLDownloader",
+            "EndOfCheckPhase",
+            "Versioner"
+          ],
+          "rel_path": "Studio 3T/Studio3TUniversal.download.recipe.yaml",
+          "repo": "moofit-recipes",
+          "skip_reason": null,
+          "source_domain": "studio3t.com",
+          "source_key": "studio3t.com/download",
+          "source_type": "url"
+        }
+      ],
+      "skip_reason": "low duplicate confidence; needs qualitative review",
+      "substitutability": {
+        "compatible_artifact": true,
+        "notes": [
+          "same artifact format: dmg"
         ],
         "same_product": true
       },
@@ -46634,14 +46802,12 @@
     {
       "app_name": "Bartender",
       "duplicate_confidence": "LOW",
-      "id": "7842ad49c962",
+      "id": "87f566135410",
       "keeper_confidence": "NONE",
       "match_reasons": [
-        "same normalized name and source domain",
-        "same normalized recipe name",
         "similar name plus weak identity match"
       ],
-      "member_count": 3,
+      "member_count": 2,
       "members": [
         {
           "artifact_formats": [
@@ -46682,40 +46848,6 @@
           "skip_reason": null,
           "source_domain": "www.macbartender.com",
           "source_key": "www.macbartender.com/b2/updates/appcastb6.xml",
-          "source_type": "sparkle"
-        },
-        {
-          "artifact_formats": [],
-          "codesig_authorities": [],
-          "dependent_count": 1,
-          "dependent_repos": [
-            "keeleysam-recipes"
-          ],
-          "description": "Downloads the current release version of Bartender.",
-          "display_name": "Bartender",
-          "first_commit": "2015-12-11T10:44:57-08:00",
-          "has_arch_var": false,
-          "has_codesig": false,
-          "has_endofcheck": true,
-          "has_release_var": false,
-          "identifier": "com.github.keeleysam.recipes.surteesstudios.Bartender.download",
-          "input_vars": [
-            "NAME",
-            "SPARKLE_FEED_URL",
-            "USER_AGENT"
-          ],
-          "name_key": "bartender",
-          "parent_recipe": "",
-          "processors": [
-            "SparkleUpdateInfoProvider",
-            "URLDownloader",
-            "EndOfCheckPhase"
-          ],
-          "rel_path": "SurteesStudios/Bartender.download.recipe",
-          "repo": "keeleysam-recipes",
-          "skip_reason": null,
-          "source_domain": "www.macbartender.com",
-          "source_key": "www.macbartender.com/b2/updates/appcast.xml",
           "source_type": "sparkle"
         },
         {
@@ -48520,8 +48652,8 @@
           "processors": [
             "OperaURLProvider",
             "URLDownloader",
-            "CodeSignatureVerifier",
-            "EndOfCheckPhase"
+            "EndOfCheckPhase",
+            "CodeSignatureVerifier"
           ],
           "rel_path": "Opera/Opera.download.recipe",
           "repo": "keeleysam-recipes",
@@ -48545,116 +48677,14 @@
       "verdict": "skip"
     },
     {
-      "app_name": "Postgres.app",
-      "duplicate_confidence": "LOW",
-      "id": "402d47bbfc61",
-      "keeper_confidence": "NONE",
-      "match_reasons": [
-        "same normalized recipe name"
-      ],
-      "member_count": 2,
-      "members": [
-        {
-          "artifact_formats": [
-            "dmg"
-          ],
-          "codesig_authorities": [],
-          "dependent_count": 3,
-          "dependent_repos": [
-            "jleggat-recipes",
-            "peshay-recipes"
-          ],
-          "description": "Downloads the current release version of Postgres.app.",
-          "display_name": "PostgresApp",
-          "first_commit": "2013-10-17T18:33:39-07:00",
-          "has_arch_var": false,
-          "has_codesig": false,
-          "has_endofcheck": true,
-          "has_release_var": false,
-          "identifier": "com.github.jleggat.PostgresApp.download",
-          "input_vars": [
-            "NAME",
-            "release"
-          ],
-          "name_key": "postgresapp",
-          "parent_recipe": "",
-          "processors": [
-            "SparkleUpdateInfoProvider",
-            "URLDownloader",
-            "EndOfCheckPhase"
-          ],
-          "rel_path": "PostgresApp/PostgresApp.download.recipe",
-          "repo": "jleggat-recipes",
-          "skip_reason": null,
-          "source_domain": "postgresapp.com",
-          "source_key": "postgresapp.com/sparkle/updates_11_12_13_14_15_16.xml",
-          "source_type": "sparkle"
-        },
-        {
-          "artifact_formats": [
-            "dmg"
-          ],
-          "codesig_authorities": [
-            "identifier \"com.postgresapp.Postgres2\" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = \"ZF84SJ5A3G\""
-          ],
-          "dependent_count": 1,
-          "dependent_repos": [
-            "smithjw-recipes"
-          ],
-          "description": "Downloads the selected PostgreSQL major-version build of Postgres.app from the\nproject's GitHub releases.\n\nRun as part of the full download -> pkg -> upload chain. URLDownloaderPython\ncaches by ETag/Last-Modified and the StopProcessingIf download_changed predicate\nshort-circuits the chain on no-op re-runs.\n\nPostgres.app publishes one DMG per PostgreSQL major version (e.g. 14-18) plus a\ncombined all-versions DMG. POSTGRES_VERSION selects which single-version DMG to\nfetch (default 18). asset_regex is anchored so it matches only the single-version\nasset and never the combined \"-14-15-16-17-18\" build. The app version is read\nfrom the mounted app rather than the release tag.\n",
-          "display_name": "Postgres.app",
-          "first_commit": "2026-06-02T12:37:23+10:00",
-          "has_arch_var": false,
-          "has_codesig": true,
-          "has_endofcheck": true,
-          "has_release_var": false,
-          "identifier": "com.github.smithjw.download.PostgresApp",
-          "input_vars": [
-            "BYPASS_STOP_PROCESSING_IF_DOWNLOAD_UNCHANGED",
-            "DOWNLOAD_MISSING_FILE",
-            "INCLUDE_PRERELEASES",
-            "NAME",
-            "POSTGRES_VERSION",
-            "SOFTWARE_TITLE"
-          ],
-          "name_key": "postgresapp",
-          "parent_recipe": "",
-          "processors": [
-            "GitHubReleasesInfoProvider",
-            "URLDownloaderPython",
-            "EndOfCheckPhase",
-            "StopProcessingIf",
-            "AppDmgVersioner",
-            "CodeSignatureVerifier"
-          ],
-          "rel_path": "PostgresApp/PostgresApp.download.recipe.yaml",
-          "repo": "smithjw-recipes",
-          "skip_reason": null,
-          "source_domain": "github.com",
-          "source_key": "postgresapp/postgresapp",
-          "source_type": "github"
-        }
-      ],
-      "skip_reason": "smithjw-recipes description indicates distinct distribution: modified",
-      "substitutability": {
-        "compatible_artifact": true,
-        "notes": [
-          "same artifact format: dmg",
-          "smithjw-recipes description indicates distinct distribution: modified"
-        ],
-        "same_product": false
-      },
-      "verdict": "skip"
-    },
-    {
       "app_name": "Sublime Text",
       "duplicate_confidence": "LOW",
-      "id": "ab5e68a421ec",
+      "id": "7aa711fe1eb9",
       "keeper_confidence": "NONE",
       "match_reasons": [
         "similar name plus weak identity match"
       ],
-      "member_count": 4,
+      "member_count": 3,
       "members": [
         {
           "artifact_formats": [
@@ -48698,41 +48728,6 @@
           "source_domain": "www.sublimetext.com",
           "source_key": "www.sublimetext.com/download",
           "source_type": "url"
-        },
-        {
-          "artifact_formats": [
-            "dmg"
-          ],
-          "codesig_authorities": [],
-          "dependent_count": 1,
-          "dependent_repos": [
-            "keeleysam-recipes"
-          ],
-          "description": "Downloads the current release version of Sublime Text 2.",
-          "display_name": "SublimeText2",
-          "first_commit": "2013-10-15T10:56:52-04:00",
-          "has_arch_var": false,
-          "has_codesig": false,
-          "has_endofcheck": true,
-          "has_release_var": false,
-          "identifier": "com.github.keeleysam.recipes.SublimeText.SublimeText2.download",
-          "input_vars": [
-            "NAME",
-            "SPARKLE_FEED_URL"
-          ],
-          "name_key": "sublimetext2",
-          "parent_recipe": "",
-          "processors": [
-            "SparkleUpdateInfoProvider",
-            "URLDownloader",
-            "EndOfCheckPhase"
-          ],
-          "rel_path": "SublimeText/SublimeText2.download.recipe",
-          "repo": "keeleysam-recipes",
-          "skip_reason": null,
-          "source_domain": "www.sublimetext.com",
-          "source_key": "www.sublimetext.com/updates/2/stable/appcast_osx.xml",
-          "source_type": "sparkle"
         },
         {
           "artifact_formats": [
@@ -49933,32 +49928,32 @@
   ],
   "summary": {
     "duplicate_confidence": {
-      "HIGH": 100,
-      "LOW": 148,
-      "MEDIUM": 99
+      "HIGH": 101,
+      "LOW": 149,
+      "MEDIUM": 98
     },
-    "generated_at": "2026-11-30T12:23:36.854390+00:00",
+    "generated_at": "2026-12-07T12:10:00.921909+00:00",
     "keeper_confidence": {
       "HIGH": 11,
-      "LOW": 209,
+      "LOW": 211,
       "MEDIUM": 50,
-      "NONE": 77
+      "NONE": 76
     },
     "scan": {
-      "download_recipes": 4734,
+      "download_recipes": 4738,
       "skipped": {
         "child_of_download": 113,
-        "deprecated": 568,
+        "deprecated": 578,
         "package_required": 22,
-        "windows": 277
+        "windows": 278
       },
-      "total_recipe_files": 19420
+      "total_recipe_files": 19477
     },
-    "total_sets": 347,
+    "total_sets": 348,
     "verdicts": {
       "recommend": 150,
-      "review": 120,
-      "skip": 77
+      "review": 122,
+      "skip": 76
     }
   }
 }

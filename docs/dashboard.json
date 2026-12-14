@@ -1249,8 +1249,7 @@
             "URLDownloader",
             "EndOfCheckPhase",
             "CodeSignatureVerifier",
-            "CodeSignatureVerifier",
-            "EndOfCheckPhase"
+            "CodeSignatureVerifier"
           ],
           "rel_path": "GIMP/GIMP-Universal.download.recipe.yaml",
           "repo": "MLBZ521-recipes",
@@ -3719,8 +3718,7 @@
             "URLDownloader",
             "EndOfCheckPhase",
             "CodeSignatureVerifier",
-            "CodeSignatureVerifier",
-            "EndOfCheckPhase"
+            "CodeSignatureVerifier"
           ],
           "rel_path": "Arduino/Arduino.download.recipe.yaml",
           "repo": "MLBZ521-recipes",
@@ -5964,8 +5962,7 @@
             "AppDmgVersioner",
             "EndOfCheckPhase",
             "CodeSignatureVerifier",
-            "CodeSignatureVerifier",
-            "EndOfCheckPhase"
+            "CodeSignatureVerifier"
           ],
           "rel_path": "Dropbox/Dropbox-Universal.download.recipe.yaml",
           "repo": "MLBZ521-recipes",
@@ -9426,8 +9423,7 @@
             "URLDownloader",
             "EndOfCheckPhase",
             "CodeSignatureVerifier",
-            "CodeSignatureVerifier",
-            "EndOfCheckPhase"
+            "CodeSignatureVerifier"
           ],
           "rel_path": "MySQL/MySQLWorkbench-Universal.download.recipe.yaml",
           "repo": "MLBZ521-recipes",
@@ -9833,9 +9829,9 @@
           "parent_recipe": "",
           "processors": [
             "URLDownloader",
+            "EndOfCheckPhase",
             "CodeSignatureVerifier",
-            "AppDmgVersioner",
-            "EndOfCheckPhase"
+            "AppDmgVersioner"
           ],
           "rel_path": "NVivo/NVivo15.download.recipe.yaml",
           "repo": "MLBZ521-recipes",
@@ -10737,8 +10733,8 @@
             "URLTextSearcher",
             "VersionMajorMinor",
             "URLDownloader",
-            "CodeSignatureVerifier",
-            "EndOfCheckPhase"
+            "EndOfCheckPhase",
+            "CodeSignatureVerifier"
           ],
           "rel_path": "Python-Version/Python-Version.download.recipe.yaml",
           "repo": "MLBZ521-recipes",
@@ -12261,8 +12257,7 @@
             "AppDmgVersioner",
             "EndOfCheckPhase",
             "CodeSignatureVerifier",
-            "CodeSignatureVerifier",
-            "EndOfCheckPhase"
+            "CodeSignatureVerifier"
           ],
           "rel_path": "Ultimaker Cura/UltimakerCura-Universal.download.recipe.yaml",
           "repo": "MLBZ521-recipes",
@@ -16205,8 +16200,7 @@
             "URLDownloader",
             "EndOfCheckPhase",
             "CodeSignatureVerifier",
-            "CodeSignatureVerifier",
-            "EndOfCheckPhase"
+            "CodeSignatureVerifier"
           ],
           "rel_path": "Spotify/Spotify-Universal.download.recipe.yaml",
           "repo": "MLBZ521-recipes",
@@ -16602,7 +16596,7 @@
     {
       "app_name": "Zoom",
       "duplicate_confidence": "HIGH",
-      "id": "3ffc0c6b1fc8",
+      "id": "a63d02064884",
       "keeper_confidence": "NONE",
       "match_reasons": [
         "same normalized name and code signing authority",
@@ -16611,48 +16605,8 @@
         "same url source",
         "similar name plus weak identity match"
       ],
-      "member_count": 4,
+      "member_count": 3,
       "members": [
-        {
-          "artifact_formats": [
-            "pkg"
-          ],
-          "codesig_authorities": [
-            "Apple Root CA",
-            "Developer ID Certification Authority",
-            "Developer ID Installer: Zoom Video Communications, Inc. (BJ4HAAB9B3)"
-          ],
-          "dependent_count": 2,
-          "dependent_repos": [
-            "MLBZ521-recipes",
-            "jazzace-recipes"
-          ],
-          "description": "Downloads the latest version of Zoom for IT Admins package.  For customizing the package (i.e. SSO, etc).",
-          "display_name": "Zoom",
-          "first_commit": "2018-05-25T17:35:35-07:00",
-          "has_arch_var": false,
-          "has_codesig": true,
-          "has_endofcheck": true,
-          "has_release_var": false,
-          "identifier": "com.github.mlbz521.download.ZoomUS-ForIT",
-          "input_vars": [
-            "DOWNLOAD_URL",
-            "NAME"
-          ],
-          "name_key": "zoom",
-          "parent_recipe": "",
-          "processors": [
-            "URLDownloader",
-            "EndOfCheckPhase",
-            "CodeSignatureVerifier"
-          ],
-          "rel_path": "Zoom/Zoom-ForIT.download.recipe",
-          "repo": "MLBZ521-recipes",
-          "skip_reason": null,
-          "source_domain": "zoom.us",
-          "source_key": "zoom.us/client/latest/zoominstallerit.pkg",
-          "source_type": "url"
-        },
         {
           "artifact_formats": [
             "pkg"
@@ -16662,9 +16616,10 @@
             "Developer ID Certification Authority",
             "Developer ID Installer: Zoom Communications, Inc. (BJ4HAAB9B3)"
           ],
-          "dependent_count": 3,
+          "dependent_count": 4,
           "dependent_repos": [
             "Lotusshaney-recipes",
+            "MLBZ521-recipes",
             "homebysix-recipes",
             "peshay-recipes"
           ],
@@ -16781,7 +16736,7 @@
         "compatible_artifact": true,
         "notes": [
           "same artifact format: pkg",
-          "MLBZ521-recipes description indicates distinct distribution: custom"
+          "kkeilson-recipes description indicates distinct distribution: custom"
         ],
         "same_product": false
       },
@@ -26385,8 +26340,7 @@
             "VersionSplitter",
             "EndOfCheckPhase",
             "CodeSignatureVerifier",
-            "CodeSignatureVerifier",
-            "EndOfCheckPhase"
+            "CodeSignatureVerifier"
           ],
           "rel_path": "Keybase/Keybase-Universal.download.recipe.yaml",
           "repo": "MLBZ521-recipes",
@@ -31106,8 +31060,7 @@
             "URLDownloader",
             "EndOfCheckPhase",
             "CodeSignatureVerifier",
-            "CodeSignatureVerifier",
-            "EndOfCheckPhase"
+            "CodeSignatureVerifier"
           ],
           "rel_path": "R/R-Universal.download.recipe.yaml",
           "repo": "MLBZ521-recipes",
@@ -32745,11 +32698,11 @@
           "parent_recipe": "",
           "processors": [
             "OfflineApps",
+            "EndOfCheckPhase",
             "FileFinder",
             "AppDmgVersioner",
             "Copier",
-            "CodeSignatureVerifier",
-            "EndOfCheckPhase"
+            "CodeSignatureVerifier"
           ],
           "rel_path": "AutoCAD/AutoCAD.download.recipe",
           "repo": "MLBZ521-recipes",
@@ -32794,10 +32747,10 @@
           "parent_recipe": "",
           "processors": [
             "OfflineApps",
+            "EndOfCheckPhase",
             "FileFinder",
             "Copier",
-            "CodeSignatureVerifier",
-            "EndOfCheckPhase"
+            "CodeSignatureVerifier"
           ],
           "rel_path": "AutoCAD/AutoCADLegacy.download.recipe",
           "repo": "MLBZ521-recipes",
@@ -34361,10 +34314,10 @@
           "parent_recipe": "",
           "processors": [
             "OfflineApps",
+            "EndOfCheckPhase",
             "FileFinder",
             "Versioner",
-            "CodeSignatureVerifier",
-            "EndOfCheckPhase"
+            "CodeSignatureVerifier"
           ],
           "rel_path": "Jamf Pro Tools/Composer.download.recipe.yaml",
           "repo": "MLBZ521-recipes",
@@ -38393,7 +38346,7 @@
             "almenscorner-recipes",
             "dataJAR-recipes"
           ],
-          "description": "Downloads the latest version of Little Snitch 6.",
+          "description": "Downloads the latest version of Little Snitch 6 from the Objective Development previous versions page, as Little Snitch 7 is now the current release.",
           "display_name": "LittleSnitch6",
           "first_commit": "2024-05-24T15:23:37+01:00",
           "has_arch_var": false,
@@ -38416,7 +38369,7 @@
           "repo": "dataJAR-recipes",
           "skip_reason": null,
           "source_domain": "www.obdev.at",
-          "source_key": "www.obdev.at/products/littlesnitch/download.html",
+          "source_key": "www.obdev.at/products/littlesnitch/download-previous-versions.html",
           "source_type": "url"
         }
       ],
@@ -41218,7 +41171,7 @@
           "dependent_repos": [
             "MLBZ521-recipes"
           ],
-          "description": "Downloads the latest Ricoh Driver package based on the override-able parameters:  model and OS Version.\n\nmodel example:  'SP C830DN'\nOS version options:  \n\t- latest\n\t\t- Setting the OS_VERSION key to latest will default to the latest version of macOS *supported by the Processor*\n\t- Ventura\n\t- Monterey\n\t- Big Sur\n\t- Catalina\n\t- Mojave\n\t- High Sierra\n\t- Sierra\n\t- (Windows and Linux could be supported by the processor with some tweaks, see my Shared Processors README)\n\nThe download recipe requires the Selenium Library (https://www.selenium.dev/documentation/) and a browser driver to be supplied.  See the RicohPrintDriverURLProvider section (https://github.com/autopkg/MLBZ521-recipes/blob/master/Shared%20Processors/ReadMe.md#RicohPrintDriverURLProvider) in my Shared Processors README for more info.\n\t\t",
+          "description": "Downloads the latest Ricoh Driver package based on the override-able parameters:  model and OS Version.\n\nmodel example:  'SP C830DN'\nOS version options:\n\t- latest\n\t\t- Setting the OS_VERSION key to latest will default to the latest version of macOS *supported by the Processor*\n\t- Ventura\n\t- Monterey\n\t- Big Sur\n\t- Catalina\n\t- Mojave\n\t- High Sierra\n\t- Sierra\n\t- (Windows and Linux could be supported by the processor with some tweaks, see my Shared Processors README)\n\nThe download recipe requires the Selenium Library (https://www.selenium.dev/documentation/) and a browser driver to be supplied.  See the RicohPrintDriverURLProvider section (https://github.com/autopkg/MLBZ521-recipes/blob/master/Shared%20Processors/ReadMe.md#RicohPrintDriverURLProvider) in my Shared Processors README for more info.\n\t\t",
           "display_name": "Ricoh Print Drivers",
           "first_commit": "2021-10-21T00:21:12-07:00",
           "has_arch_var": false,
@@ -41239,8 +41192,8 @@
           "processors": [
             "RicohPrintDriverURLProvider",
             "URLDownloader",
-            "CodeSignatureVerifier",
-            "EndOfCheckPhase"
+            "EndOfCheckPhase",
+            "CodeSignatureVerifier"
           ],
           "rel_path": "Ricoh Print Drivers/RicohPrintDrivers.download.recipe",
           "repo": "MLBZ521-recipes",
@@ -43779,7 +43732,6 @@
             "FileFinder",
             "Versioner",
             "EndOfCheckPhase",
-            "EndOfCheckPhase",
             "PathDeleter"
           ],
           "rel_path": "Tableau/TableauPublic-Universal.download.recipe.yaml",
@@ -43903,7 +43855,6 @@
             "PkgPayloadUnpacker",
             "FileFinder",
             "Versioner",
-            "EndOfCheckPhase",
             "EndOfCheckPhase",
             "PathDeleter"
           ],
@@ -45692,7 +45643,7 @@
             "flammable-recipes",
             "jazzace-recipes"
           ],
-          "description": "Downloads the latest Xerox package based on the override-able parameters:  model, download type, and OS Version.\n\nmodel example:  'Workcentre 6515'\ndownload types:  The download type desired; the provided string is searched in the web page.  Some examples are:\n    - \"macOS Print and Scan Driver Installer\" (default)\n    - \"ICA Scan USB Driver\"\n    - \"IMAC CA Scan USB Driver\"\n    - \"TWAIN Scan Driver\"\nOS version:  \n    - x11 (default)\n    - 10_15\n    - 10_14\n    - 10_13\n    - (older OS Versions should be supported, however the format changes; contact me for details if this is needed)\n\nTested both \"macOS Print and Scan Driver Installer\" and \"ICA Scan USB Driver\" to download and package successfully.\n    ",
+          "description": "Downloads the latest Xerox package based on the override-able parameters:  model, download type, and OS Version.\n\nmodel example:  'Workcentre 6515'\ndownload types:  The download type desired; the provided string is searched in the web page.  Some examples are:\n    - \"macOS Print and Scan Driver Installer\" (default)\n    - \"ICA Scan USB Driver\"\n    - \"IMAC CA Scan USB Driver\"\n    - \"TWAIN Scan Driver\"\nOS version:\n    - x11 (default)\n    - 10_15\n    - 10_14\n    - 10_13\n    - (older OS Versions should be supported, however the format changes; contact me for details if this is needed)\n\nTested both \"macOS Print and Scan Driver Installer\" and \"ICA Scan USB Driver\" to download and package successfully.\n    ",
           "display_name": "Xerox Print Drivers",
           "first_commit": "2019-07-16T10:04:14-07:00",
           "has_arch_var": false,
@@ -45711,14 +45662,14 @@
           "processors": [
             "XeroxPrintDriverURLProvider",
             "URLDownloader",
+            "EndOfCheckPhase",
             "CodeSignatureVerifier",
             "FlatPkgUnpacker",
             "FileFinder",
             "PkgPayloadUnpacker",
             "FileFinder",
             "Versioner",
-            "PathDeleter",
-            "EndOfCheckPhase"
+            "PathDeleter"
           ],
           "rel_path": "Xerox Print Drivers/XeroxPrintDriver.download.recipe",
           "repo": "MLBZ521-recipes",
@@ -46697,8 +46648,7 @@
             "URLDownloader",
             "EndOfCheckPhase",
             "CodeSignatureVerifier",
-            "CodeSignatureVerifier",
-            "EndOfCheckPhase"
+            "CodeSignatureVerifier"
           ],
           "rel_path": "AmazonCorretto/AmazonCorretto-Universal.download.recipe.yaml",
           "repo": "MLBZ521-recipes",
@@ -49932,7 +49882,7 @@
       "LOW": 149,
       "MEDIUM": 98
     },
-    "generated_at": "2026-12-07T12:10:00.921909+00:00",
+    "generated_at": "2026-12-14T18:02:10.687807+00:00",
     "keeper_confidence": {
       "HIGH": 11,
       "LOW": 211,
@@ -49940,14 +49890,14 @@
       "NONE": 76
     },
     "scan": {
-      "download_recipes": 4738,
+      "download_recipes": 4750,
       "skipped": {
         "child_of_download": 113,
-        "deprecated": 578,
+        "deprecated": 579,
         "package_required": 22,
         "windows": 278
       },
-      "total_recipe_files": 19477
+      "total_recipe_files": 19518
     },
     "total_sets": 348,
     "verdicts": {

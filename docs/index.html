@@ -207,7 +207,7 @@ a:hover { text-decoration: underline; }
   <div class="header-inner">
     <h1>AutoPkg Recipe Deduplication Dashboard</h1>
     <div class="subtitle">Potentially duplicated recipes across the AutoPkg org, categorized and quantified for review.</div>
-    <div class="stat-row" id="stats"><div class="stat-item"><span class="stat-num">150</span> recommendations</div><div class="stat-item"><span class="stat-num stat-num-high">101</span> high dup. confidence</div><div class="stat-item"><span class="stat-num stat-num-review">122</span> to review</div><div class="stat-item"><span class="stat-num">109</span> repos</div><div class="stat-item" style="margin-left:auto" id="genTime" data-iso="2026-12-14T18:02:10.687807+00:00"></div></div>
+    <div class="stat-row" id="stats"><div class="stat-item"><span class="stat-num">156</span> recommendations</div><div class="stat-item"><span class="stat-num stat-num-high">107</span> high dup. confidence</div><div class="stat-item"><span class="stat-num stat-num-review">125</span> to review</div><div class="stat-item"><span class="stat-num">109</span> repos</div><div class="stat-item" style="margin-left:auto" id="genTime" data-iso="2026-12-21T09:44:20.642502+00:00"></div></div>
   </div>
 </div>
 
@@ -407,6 +407,43 @@ a:hover { text-decoration: underline; }
         <div class="dep-count" title="Dependent recipes">&#8595;4</div>
       </div></div>
         <div class="set-info"><div class="set-info-row si-shared"><span class="set-info-icon">●</span><span><strong>Duplicate:</strong> same normalized name and code signing authority; same normalized name and source domain; same normalized recipe name; same url source; similar name plus weak identity match</span></div><div class="set-info-row si-artifact"><span class="set-info-icon">◆</span><span><strong>Artifact:</strong> same artifact format: dmg</span></div><div class="set-info-row si-keep"><span class="set-info-icon">✓</span><span><strong>Keeper:</strong> has CodeSignatureVerifier; has EndOfCheckPhase; url source; has useful description</span></div><div class="set-info-row si-depr"><span class="set-info-icon">✗</span><span><strong>Deprecate:</strong> crystalllized-recipes: repo flagged never_keep</span></div></div>
+        
+      </div>
+    </details>
+
+    <details class="card verdict-recommend dup-high"
+      data-tab="HIGH"
+      data-dup="HIGH"
+      data-keep="MEDIUM"
+      data-repos="dataJAR-recipes|joshua-d-miller-recipes"
+      data-search="audacity datajar-recipes/audacity/audacity.download.recipe joshua-d-miller-recipes/audacity/audacity.download.recipe">
+      <summary class="card-hd">
+        <span class="expand-arrow">&#9654;</span>
+        <span class="card-app">Audacity</span>
+        <span class="card-meta"><span class="badge badge-conf-high" title="Duplicate confidence">Dup&nbsp;High</span><span class="badge badge-conf-medium" title="Keeper confidence">Keep&nbsp;Medium</span></span>
+      </summary>
+      <div class="card-body">
+        <div class="match">Matched by: same github source; same normalized name and source domain; same normalized recipe name; similar name plus weak identity match</div>
+        <div class="members">
+      <div class="recipe-row">
+        <span class="role-tag role-keep">Keep</span>
+        <div class="recipe-info">
+          <div class="recipe-path"><a href="https://github.com/autopkg/dataJAR-recipes/blob/HEAD/Audacity/Audacity.download.recipe" target="_blank" rel="noopener">dataJAR-recipes<span class="path-rest">/Audacity/Audacity.download.recipe</span></a></div>
+          <div class="recipe-reason">has CodeSignatureVerifier; has EndOfCheckPhase; has architecture input; github source</div>
+          <div class="feature-tags"><span class="ftag ftag-pos">CodeSig</span><span class="ftag ftag-pos">EndOfCheck</span><span class="ftag ftag-pos">Multi-arch</span><span class="ftag ftag-neutral">github</span><span class="ftag ftag-neutral">dmg</span></div>
+        </div>
+        <div class="dep-count" title="Dependent recipes">&#8595;3</div>
+      </div>
+      <div class="recipe-row">
+        <span class="role-tag role-deprecate">Depr</span>
+        <div class="recipe-info">
+          <div class="recipe-path"><a href="https://github.com/autopkg/joshua-d-miller-recipes/blob/HEAD/Audacity/Audacity.download.recipe" target="_blank" rel="noopener">joshua-d-miller-recipes<span class="path-rest">/Audacity/Audacity.download.recipe</span></a></div>
+          <div class="recipe-reason">weaker duplicate</div>
+          <div class="feature-tags"><span class="ftag ftag-pos">CodeSig</span><span class="ftag ftag-pos">EndOfCheck</span><span class="ftag ftag-neutral">github</span><span class="ftag ftag-neutral">dmg</span></div>
+        </div>
+        <div class="dep-count" title="Dependent recipes">&#8595;2</div>
+      </div></div>
+        <div class="set-info"><div class="set-info-row si-shared"><span class="set-info-icon">●</span><span><strong>Duplicate:</strong> same github source; same normalized name and source domain; same normalized recipe name; similar name plus weak identity match</span></div><div class="set-info-row si-artifact"><span class="set-info-icon">◆</span><span><strong>Artifact:</strong> same artifact format: dmg</span></div><div class="set-info-row si-keep"><span class="set-info-icon">✓</span><span><strong>Keeper:</strong> has CodeSignatureVerifier; has EndOfCheckPhase; has architecture input; github source</span></div></div>
         
       </div>
     </details>
@@ -675,6 +712,43 @@ a:hover { text-decoration: underline; }
         <div class="dep-count" title="Dependent recipes">&#8595;5</div>
       </div></div>
         <div class="set-info"><div class="set-info-row si-shared"><span class="set-info-icon">●</span><span><strong>Duplicate:</strong> same github source; same normalized name and code signing authority; same normalized name and source domain; same normalized recipe name; similar name plus weak identity match</span></div><div class="set-info-row si-artifact"><span class="set-info-icon">◆</span><span><strong>Artifact:</strong> same artifact format: dmg</span></div><div class="set-info-row si-keep"><span class="set-info-icon">✓</span><span><strong>Keeper:</strong> has CodeSignatureVerifier; has EndOfCheckPhase; has architecture input; github source</span></div></div>
+        
+      </div>
+    </details>
+
+    <details class="card verdict-recommend dup-high"
+      data-tab="HIGH"
+      data-dup="HIGH"
+      data-keep="MEDIUM"
+      data-repos="homebysix-recipes|smithjw-recipes"
+      data-search="mysqlworkbench homebysix-recipes/mysqlworkbench/mysqlworkbench.download.recipe smithjw-recipes/mysql/mysqlworkbench.download.recipe.yaml">
+      <summary class="card-hd">
+        <span class="expand-arrow">&#9654;</span>
+        <span class="card-app">MySQLWorkbench</span>
+        <span class="card-meta"><span class="badge badge-conf-high" title="Duplicate confidence">Dup&nbsp;High</span><span class="badge badge-conf-medium" title="Keeper confidence">Keep&nbsp;Medium</span></span>
+      </summary>
+      <div class="card-body">
+        <div class="match">Matched by: same normalized name and source domain; same normalized recipe name; same url source; similar name plus weak identity match</div>
+        <div class="members">
+      <div class="recipe-row">
+        <span class="role-tag role-keep">Keep</span>
+        <div class="recipe-info">
+          <div class="recipe-path"><a href="https://github.com/autopkg/homebysix-recipes/blob/HEAD/MySQLWorkbench/MySQLWorkbench.download.recipe" target="_blank" rel="noopener">homebysix-recipes<span class="path-rest">/MySQLWorkbench/MySQLWorkbench.download.recipe</span></a></div>
+          <div class="recipe-reason">has CodeSignatureVerifier; has EndOfCheckPhase; has architecture input; url source</div>
+          <div class="feature-tags"><span class="ftag ftag-pos">CodeSig</span><span class="ftag ftag-pos">EndOfCheck</span><span class="ftag ftag-pos">Multi-arch</span><span class="ftag ftag-neutral">url</span><span class="ftag ftag-neutral">dmg</span></div>
+        </div>
+        <div class="dep-count" title="Dependent recipes">&#8595;4</div>
+      </div>
+      <div class="recipe-row">
+        <span class="role-tag role-deprecate">Depr</span>
+        <div class="recipe-info">
+          <div class="recipe-path"><a href="https://github.com/autopkg/smithjw-recipes/blob/HEAD/MySQL/MySQLWorkbench.download.recipe.yaml" target="_blank" rel="noopener">smithjw-recipes<span class="path-rest">/MySQL/MySQLWorkbench.download.recipe.yaml</span></a></div>
+          <div class="recipe-reason">weaker duplicate</div>
+          <div class="feature-tags"><span class="ftag ftag-pos">CodeSig</span><span class="ftag ftag-pos">EndOfCheck</span><span class="ftag ftag-neutral">url</span><span class="ftag ftag-neutral">dmg</span></div>
+        </div>
+        <div class="dep-count" title="Dependent recipes">&#8595;1</div>
+      </div></div>
+        <div class="set-info"><div class="set-info-row si-shared"><span class="set-info-icon">●</span><span><strong>Duplicate:</strong> same normalized name and source domain; same normalized recipe name; same url source; similar name plus weak identity match</span></div><div class="set-info-row si-artifact"><span class="set-info-icon">◆</span><span><strong>Artifact:</strong> same artifact format: dmg</span></div><div class="set-info-row si-keep"><span class="set-info-icon">✓</span><span><strong>Keeper:</strong> has CodeSignatureVerifier; has EndOfCheckPhase; has architecture input; url source</span></div></div>
         
       </div>
     </details>
@@ -1200,6 +1274,43 @@ a:hover { text-decoration: underline; }
       data-tab="HIGH"
       data-dup="HIGH"
       data-keep="LOW"
+      data-repos="hansen-m-recipes|joshua-d-miller-recipes"
+      data-search="box edit hansen-m-recipes/box/boxedit.download.recipe joshua-d-miller-recipes/box/boxedit.download.recipe">
+      <summary class="card-hd">
+        <span class="expand-arrow">&#9654;</span>
+        <span class="card-app">Box Edit</span>
+        <span class="card-meta"><span class="badge badge-conf-high" title="Duplicate confidence">Dup&nbsp;High</span><span class="badge badge-conf-low" title="Keeper confidence">Keep&nbsp;Low</span></span>
+      </summary>
+      <div class="card-body">
+        <div class="match">Matched by: same normalized name and source domain; same normalized recipe name; same url source; similar name plus weak identity match</div>
+        <div class="members">
+      <div class="recipe-row">
+        <span class="role-tag role-keep">Keep</span>
+        <div class="recipe-info">
+          <div class="recipe-path"><a href="https://github.com/autopkg/hansen-m-recipes/blob/HEAD/Box/BoxEdit.download.recipe" target="_blank" rel="noopener">hansen-m-recipes<span class="path-rest">/Box/BoxEdit.download.recipe</span></a></div>
+          <div class="recipe-reason">has CodeSignatureVerifier; has EndOfCheckPhase; url source; has useful description</div>
+          <div class="feature-tags"><span class="ftag ftag-pos">CodeSig</span><span class="ftag ftag-pos">EndOfCheck</span><span class="ftag ftag-neutral">url</span><span class="ftag ftag-neutral">dmg</span></div>
+        </div>
+        <div class="dep-count" title="Dependent recipes">&#8595;0</div>
+      </div>
+      <div class="recipe-row">
+        <span class="role-tag role-deprecate">Depr</span>
+        <div class="recipe-info">
+          <div class="recipe-path"><a href="https://github.com/autopkg/joshua-d-miller-recipes/blob/HEAD/Box/BoxEdit.download.recipe" target="_blank" rel="noopener">joshua-d-miller-recipes<span class="path-rest">/Box/BoxEdit.download.recipe</span></a></div>
+          <div class="recipe-reason">weaker duplicate</div>
+          <div class="feature-tags"><span class="ftag ftag-pos">CodeSig</span><span class="ftag ftag-pos">EndOfCheck</span><span class="ftag ftag-neutral">url</span><span class="ftag ftag-neutral">dmg</span></div>
+        </div>
+        <div class="dep-count" title="Dependent recipes">&#8595;1</div>
+      </div></div>
+        <div class="set-info"><div class="set-info-row si-shared"><span class="set-info-icon">●</span><span><strong>Duplicate:</strong> same normalized name and source domain; same normalized recipe name; same url source; similar name plus weak identity match</span></div><div class="set-info-row si-artifact"><span class="set-info-icon">◆</span><span><strong>Artifact:</strong> same artifact format: dmg</span></div><div class="set-info-row si-keep"><span class="set-info-icon">✓</span><span><strong>Keeper:</strong> has CodeSignatureVerifier; has EndOfCheckPhase; url source; has useful description</span></div></div>
+        
+      </div>
+    </details>
+
+    <details class="card verdict-recommend dup-high"
+      data-tab="HIGH"
+      data-dup="HIGH"
+      data-keep="LOW"
       data-repos="apettinen-recipes|drewdiver-recipes|moofit-recipes|swy-recipes"
       data-search="brave apettinen-recipes/brave/brave.download.recipe drewdiver-recipes/brave/brave.download.recipe moofit-recipes/brave/braveuniversal.download.recipe.yaml swy-recipes/braveuniversal/braveuniversal.download.recipe">
       <summary class="card-hd">
@@ -1651,6 +1762,43 @@ a:hover { text-decoration: underline; }
       data-tab="HIGH"
       data-dup="HIGH"
       data-keep="LOW"
+      data-repos="joshua-d-miller-recipes|recipes"
+      data-search="evernote joshua-d-miller-recipes/evernote/evernote.download.recipe recipes/evernote/evernote.download.recipe">
+      <summary class="card-hd">
+        <span class="expand-arrow">&#9654;</span>
+        <span class="card-app">Evernote</span>
+        <span class="card-meta"><span class="badge badge-conf-high" title="Duplicate confidence">Dup&nbsp;High</span><span class="badge badge-conf-low" title="Keeper confidence">Keep&nbsp;Low</span></span>
+      </summary>
+      <div class="card-body">
+        <div class="match">Matched by: same normalized name and source domain; same normalized recipe name; same url source; similar name plus weak identity match</div>
+        <div class="members">
+      <div class="recipe-row">
+        <span class="role-tag role-deprecate">Depr</span>
+        <div class="recipe-info">
+          <div class="recipe-path"><a href="https://github.com/autopkg/joshua-d-miller-recipes/blob/HEAD/Evernote/Evernote.download.recipe" target="_blank" rel="noopener">joshua-d-miller-recipes<span class="path-rest">/Evernote/Evernote.download.recipe</span></a></div>
+          <div class="recipe-reason">weaker duplicate</div>
+          <div class="feature-tags"><span class="ftag ftag-pos">CodeSig</span><span class="ftag ftag-pos">EndOfCheck</span><span class="ftag ftag-neutral">url</span><span class="ftag ftag-neutral">dmg</span></div>
+        </div>
+        <div class="dep-count" title="Dependent recipes">&#8595;2</div>
+      </div>
+      <div class="recipe-row">
+        <span class="role-tag role-keep">Keep</span>
+        <div class="recipe-info">
+          <div class="recipe-path"><a href="https://github.com/autopkg/recipes/blob/HEAD/Evernote/Evernote.download.recipe" target="_blank" rel="noopener">recipes<span class="path-rest">/Evernote/Evernote.download.recipe</span></a></div>
+          <div class="recipe-reason">has CodeSignatureVerifier; has EndOfCheckPhase; url source; has useful description</div>
+          <div class="feature-tags"><span class="ftag ftag-pos">CodeSig</span><span class="ftag ftag-pos">EndOfCheck</span><span class="ftag ftag-neutral">url</span><span class="ftag ftag-neutral">dmg</span></div>
+        </div>
+        <div class="dep-count" title="Dependent recipes">&#8595;5</div>
+      </div></div>
+        <div class="set-info"><div class="set-info-row si-shared"><span class="set-info-icon">●</span><span><strong>Duplicate:</strong> same normalized name and source domain; same normalized recipe name; same url source; similar name plus weak identity match</span></div><div class="set-info-row si-artifact"><span class="set-info-icon">◆</span><span><strong>Artifact:</strong> same artifact format: dmg</span></div><div class="set-info-row si-keep"><span class="set-info-icon">✓</span><span><strong>Keeper:</strong> has CodeSignatureVerifier; has EndOfCheckPhase; url source; has useful description</span></div></div>
+        
+      </div>
+    </details>
+
+    <details class="card verdict-recommend dup-high"
+      data-tab="HIGH"
+      data-dup="HIGH"
+      data-keep="LOW"
       data-repos="dataJAR-recipes|moofit-recipes"
       data-search="fcs express 7 research datajar-recipes/fcs express 7 research/fcs express 7 research.download.recipe moofit-recipes/fcs express/fcsexpress.download.recipe.yaml">
       <summary class="card-hd">
@@ -2067,43 +2215,6 @@ a:hover { text-decoration: underline; }
       data-tab="HIGH"
       data-dup="HIGH"
       data-keep="LOW"
-      data-repos="grahampugh-recipes|neilmartin83-recipes"
-      data-search="macoslaps grahampugh-recipes/macoslaps/macoslaps3.download.recipe.yaml neilmartin83-recipes/macoslaps/macoslaps.download.recipe.yaml">
-      <summary class="card-hd">
-        <span class="expand-arrow">&#9654;</span>
-        <span class="card-app">macOSLAPS</span>
-        <span class="card-meta"><span class="badge badge-conf-high" title="Duplicate confidence">Dup&nbsp;High</span><span class="badge badge-conf-low" title="Keeper confidence">Keep&nbsp;Low</span></span>
-      </summary>
-      <div class="card-body">
-        <div class="match">Matched by: same github source; same normalized name and code signing authority; same normalized name and source domain; same normalized recipe name; similar name plus weak identity match</div>
-        <div class="members">
-      <div class="recipe-row">
-        <span class="role-tag role-deprecate">Depr</span>
-        <div class="recipe-info">
-          <div class="recipe-path"><a href="https://github.com/autopkg/grahampugh-recipes/blob/HEAD/macOSLAPS/macOSLAPS3.download.recipe.yaml" target="_blank" rel="noopener">grahampugh-recipes<span class="path-rest">/macOSLAPS/macOSLAPS3.download.recipe.yaml</span></a></div>
-          <div class="recipe-reason">weaker duplicate</div>
-          <div class="feature-tags"><span class="ftag ftag-pos">CodeSig</span><span class="ftag ftag-pos">EndOfCheck</span><span class="ftag ftag-neutral">github</span><span class="ftag ftag-neutral">pkg</span></div>
-        </div>
-        <div class="dep-count" title="Dependent recipes">&#8595;1</div>
-      </div>
-      <div class="recipe-row">
-        <span class="role-tag role-keep">Keep</span>
-        <div class="recipe-info">
-          <div class="recipe-path"><a href="https://github.com/autopkg/neilmartin83-recipes/blob/HEAD/macOSLAPS/macOSLAPS.download.recipe.yaml" target="_blank" rel="noopener">neilmartin83-recipes<span class="path-rest">/macOSLAPS/macOSLAPS.download.recipe.yaml</span></a></div>
-          <div class="recipe-reason">has CodeSignatureVerifier; has EndOfCheckPhase; github source; has useful description</div>
-          <div class="feature-tags"><span class="ftag ftag-pos">CodeSig</span><span class="ftag ftag-pos">EndOfCheck</span><span class="ftag ftag-neutral">github</span><span class="ftag ftag-neutral">pkg</span></div>
-        </div>
-        <div class="dep-count" title="Dependent recipes">&#8595;3</div>
-      </div></div>
-        <div class="set-info"><div class="set-info-row si-shared"><span class="set-info-icon">●</span><span><strong>Duplicate:</strong> same github source; same normalized name and code signing authority; same normalized name and source domain; same normalized recipe name; similar name plus weak identity match</span></div><div class="set-info-row si-artifact"><span class="set-info-icon">◆</span><span><strong>Artifact:</strong> same artifact format: pkg</span></div><div class="set-info-row si-keep"><span class="set-info-icon">✓</span><span><strong>Keeper:</strong> has CodeSignatureVerifier; has EndOfCheckPhase; github source; has useful description</span></div></div>
-        
-      </div>
-    </details>
-
-    <details class="card verdict-recommend dup-high"
-      data-tab="HIGH"
-      data-dup="HIGH"
-      data-keep="LOW"
       data-repos="MichalMMac-recipes|smithjw-recipes"
       data-search="macpass michalmmac-recipes/macpass/macpass.download.recipe smithjw-recipes/macpass/macpass.download.recipe.yaml">
       <summary class="card-hd">
@@ -2353,52 +2464,6 @@ a:hover { text-decoration: underline; }
       data-tab="HIGH"
       data-dup="HIGH"
       data-keep="LOW"
-      data-repos="MLBZ521-recipes|homebysix-recipes|smithjw-recipes"
-      data-search="mysqlworkbench mlbz521-recipes/mysql/mysqlworkbench-universal.download.recipe.yaml homebysix-recipes/mysqlworkbench/mysqlworkbench.download.recipe smithjw-recipes/mysql/mysqlworkbench.download.recipe.yaml">
-      <summary class="card-hd">
-        <span class="expand-arrow">&#9654;</span>
-        <span class="card-app">MySQLWorkbench</span>
-        <span class="card-meta"><span class="badge badge-conf-high" title="Duplicate confidence">Dup&nbsp;High</span><span class="badge badge-conf-low" title="Keeper confidence">Keep&nbsp;Low</span></span>
-      </summary>
-      <div class="card-body">
-        <div class="match">Matched by: same normalized name and code signing authority; same normalized name and source domain; same normalized recipe name; same url source; similar name plus weak identity match</div>
-        <div class="members">
-      <div class="recipe-row">
-        <span class="role-tag role-deprecate">Depr</span>
-        <div class="recipe-info">
-          <div class="recipe-path"><a href="https://github.com/autopkg/MLBZ521-recipes/blob/HEAD/MySQL/MySQLWorkbench-Universal.download.recipe.yaml" target="_blank" rel="noopener">MLBZ521-recipes<span class="path-rest">/MySQL/MySQLWorkbench-Universal.download.recipe.yaml</span></a></div>
-          <div class="recipe-reason">weaker duplicate</div>
-          <div class="feature-tags"><span class="ftag ftag-pos">CodeSig</span><span class="ftag ftag-pos">EndOfCheck</span><span class="ftag ftag-pos">Multi-arch</span><span class="ftag ftag-neutral">url</span><span class="ftag ftag-neutral">dmg</span></div>
-        </div>
-        <div class="dep-count" title="Dependent recipes">&#8595;1</div>
-      </div>
-      <div class="recipe-row">
-        <span class="role-tag role-keep">Keep</span>
-        <div class="recipe-info">
-          <div class="recipe-path"><a href="https://github.com/autopkg/homebysix-recipes/blob/HEAD/MySQLWorkbench/MySQLWorkbench.download.recipe" target="_blank" rel="noopener">homebysix-recipes<span class="path-rest">/MySQLWorkbench/MySQLWorkbench.download.recipe</span></a></div>
-          <div class="recipe-reason">has CodeSignatureVerifier; has EndOfCheckPhase; has architecture input; url source</div>
-          <div class="feature-tags"><span class="ftag ftag-pos">CodeSig</span><span class="ftag ftag-pos">EndOfCheck</span><span class="ftag ftag-pos">Multi-arch</span><span class="ftag ftag-neutral">url</span><span class="ftag ftag-neutral">dmg</span></div>
-        </div>
-        <div class="dep-count" title="Dependent recipes">&#8595;4</div>
-      </div>
-      <div class="recipe-row">
-        <span class="role-tag role-deprecate">Depr</span>
-        <div class="recipe-info">
-          <div class="recipe-path"><a href="https://github.com/autopkg/smithjw-recipes/blob/HEAD/MySQL/MySQLWorkbench.download.recipe.yaml" target="_blank" rel="noopener">smithjw-recipes<span class="path-rest">/MySQL/MySQLWorkbench.download.recipe.yaml</span></a></div>
-          <div class="recipe-reason">weaker duplicate</div>
-          <div class="feature-tags"><span class="ftag ftag-pos">CodeSig</span><span class="ftag ftag-pos">EndOfCheck</span><span class="ftag ftag-neutral">url</span><span class="ftag ftag-neutral">dmg</span></div>
-        </div>
-        <div class="dep-count" title="Dependent recipes">&#8595;1</div>
-      </div></div>
-        <div class="set-info"><div class="set-info-row si-shared"><span class="set-info-icon">●</span><span><strong>Duplicate:</strong> same normalized name and code signing authority; same normalized name and source domain; same normalized recipe name; same url source; similar name plus weak identity match</span></div><div class="set-info-row si-artifact"><span class="set-info-icon">◆</span><span><strong>Artifact:</strong> same artifact format: dmg</span></div><div class="set-info-row si-keep"><span class="set-info-icon">✓</span><span><strong>Keeper:</strong> has CodeSignatureVerifier; has EndOfCheckPhase; has architecture input; url source</span></div></div>
-        
-      </div>
-    </details>
-
-    <details class="card verdict-recommend dup-high"
-      data-tab="HIGH"
-      data-dup="HIGH"
-      data-keep="LOW"
       data-repos="dataJAR-recipes|smithjw-recipes"
       data-search="neo4j desktop 2 datajar-recipes/neo4j desktop/neo4j desktop.download.recipe datajar-recipes/neo4j desktop 2/neo4j desktop 2.download.recipe smithjw-recipes/neo4j/neo4j_desktop_2.download.recipe.yaml">
       <summary class="card-hd">
@@ -2474,6 +2539,52 @@ a:hover { text-decoration: underline; }
         <div class="dep-count" title="Dependent recipes">&#8595;1</div>
       </div></div>
         <div class="set-info"><div class="set-info-row si-shared"><span class="set-info-icon">●</span><span><strong>Duplicate:</strong> same normalized name and code signing authority; same normalized name and source domain; same normalized recipe name; same url source; similar name plus weak identity match</span></div><div class="set-info-row si-artifact"><span class="set-info-icon">◆</span><span><strong>Artifact:</strong> same artifact format: dmg</span></div><div class="set-info-row si-keep"><span class="set-info-icon">✓</span><span><strong>Keeper:</strong> has CodeSignatureVerifier; has EndOfCheckPhase; url source; has useful description</span></div></div>
+        
+      </div>
+    </details>
+
+    <details class="card verdict-recommend dup-high"
+      data-tab="HIGH"
+      data-dup="HIGH"
+      data-keep="LOW"
+      data-repos="ahousseini-recipes|joshua-d-miller-recipes|nstrauss-recipes"
+      data-search="obs ahousseini-recipes/obs/obs.download.recipe joshua-d-miller-recipes/obs/obs.download.recipe nstrauss-recipes/obs/obs.download.recipe">
+      <summary class="card-hd">
+        <span class="expand-arrow">&#9654;</span>
+        <span class="card-app">OBS</span>
+        <span class="card-meta"><span class="badge badge-conf-high" title="Duplicate confidence">Dup&nbsp;High</span><span class="badge badge-conf-low" title="Keeper confidence">Keep&nbsp;Low</span></span>
+      </summary>
+      <div class="card-body">
+        <div class="match">Matched by: same normalized name and code signing authority; same normalized name and source domain; same normalized recipe name; same url source; similar name plus weak identity match</div>
+        <div class="members">
+      <div class="recipe-row">
+        <span class="role-tag role-deprecate">Depr</span>
+        <div class="recipe-info">
+          <div class="recipe-path"><a href="https://github.com/autopkg/ahousseini-recipes/blob/HEAD/OBS/OBS.download.recipe" target="_blank" rel="noopener">ahousseini-recipes<span class="path-rest">/OBS/OBS.download.recipe</span></a></div>
+          <div class="recipe-reason">weaker duplicate</div>
+          <div class="feature-tags"><span class="ftag ftag-pos">CodeSig</span><span class="ftag ftag-pos">EndOfCheck</span><span class="ftag ftag-pos">Multi-arch</span><span class="ftag ftag-neutral">dmg</span></div>
+        </div>
+        <div class="dep-count" title="Dependent recipes">&#8595;1</div>
+      </div>
+      <div class="recipe-row">
+        <span class="role-tag role-keep">Keep</span>
+        <div class="recipe-info">
+          <div class="recipe-path"><a href="https://github.com/autopkg/joshua-d-miller-recipes/blob/HEAD/OBS/OBS.download.recipe" target="_blank" rel="noopener">joshua-d-miller-recipes<span class="path-rest">/OBS/OBS.download.recipe</span></a></div>
+          <div class="recipe-reason">has CodeSignatureVerifier; has EndOfCheckPhase; has architecture input; url source</div>
+          <div class="feature-tags"><span class="ftag ftag-pos">CodeSig</span><span class="ftag ftag-pos">EndOfCheck</span><span class="ftag ftag-pos">Multi-arch</span><span class="ftag ftag-neutral">url</span><span class="ftag ftag-neutral">dmg</span></div>
+        </div>
+        <div class="dep-count" title="Dependent recipes">&#8595;2</div>
+      </div>
+      <div class="recipe-row">
+        <span class="role-tag role-deprecate">Depr</span>
+        <div class="recipe-info">
+          <div class="recipe-path"><a href="https://github.com/autopkg/nstrauss-recipes/blob/HEAD/OBS/OBS.download.recipe" target="_blank" rel="noopener">nstrauss-recipes<span class="path-rest">/OBS/OBS.download.recipe</span></a></div>
+          <div class="recipe-reason">weaker duplicate</div>
+          <div class="feature-tags"><span class="ftag ftag-pos">CodeSig</span><span class="ftag ftag-pos">EndOfCheck</span><span class="ftag ftag-pos">Multi-arch</span><span class="ftag ftag-neutral">url</span><span class="ftag ftag-neutral">dmg</span></div>
+        </div>
+        <div class="dep-count" title="Dependent recipes">&#8595;1</div>
+      </div></div>
+        <div class="set-info"><div class="set-info-row si-shared"><span class="set-info-icon">●</span><span><strong>Duplicate:</strong> same normalized name and code signing authority; same normalized name and source domain; same normalized recipe name; same url source; similar name plus weak identity match</span></div><div class="set-info-row si-artifact"><span class="set-info-icon">◆</span><span><strong>Artifact:</strong> same artifact format: dmg</span></div><div class="set-info-row si-keep"><span class="set-info-icon">✓</span><span><strong>Keeper:</strong> has CodeSignatureVerifier; has EndOfCheckPhase; has architecture input; url source</span></div></div>
         
       </div>
     </details>
@@ -2731,6 +2842,43 @@ a:hover { text-decoration: underline; }
       data-tab="HIGH"
       data-dup="HIGH"
       data-keep="LOW"
+      data-repos="hansen-m-recipes|joshua-d-miller-recipes"
+      data-search="rstudio hansen-m-recipes/rstudio/rstudio.download.recipe joshua-d-miller-recipes/rstudio/rstudio.download.recipe">
+      <summary class="card-hd">
+        <span class="expand-arrow">&#9654;</span>
+        <span class="card-app">RStudio</span>
+        <span class="card-meta"><span class="badge badge-conf-high" title="Duplicate confidence">Dup&nbsp;High</span><span class="badge badge-conf-low" title="Keeper confidence">Keep&nbsp;Low</span></span>
+      </summary>
+      <div class="card-body">
+        <div class="match">Matched by: same normalized name and source domain; same normalized recipe name; same url source; similar name plus weak identity match</div>
+        <div class="members">
+      <div class="recipe-row">
+        <span class="role-tag role-keep">Keep</span>
+        <div class="recipe-info">
+          <div class="recipe-path"><a href="https://github.com/autopkg/hansen-m-recipes/blob/HEAD/RStudio/RStudio.download.recipe" target="_blank" rel="noopener">hansen-m-recipes<span class="path-rest">/RStudio/RStudio.download.recipe</span></a></div>
+          <div class="recipe-reason">has CodeSignatureVerifier; has EndOfCheckPhase; url source; has useful description</div>
+          <div class="feature-tags"><span class="ftag ftag-pos">CodeSig</span><span class="ftag ftag-pos">EndOfCheck</span><span class="ftag ftag-neutral">url</span><span class="ftag ftag-neutral">dmg</span></div>
+        </div>
+        <div class="dep-count" title="Dependent recipes">&#8595;2</div>
+      </div>
+      <div class="recipe-row">
+        <span class="role-tag role-deprecate">Depr</span>
+        <div class="recipe-info">
+          <div class="recipe-path"><a href="https://github.com/autopkg/joshua-d-miller-recipes/blob/HEAD/RStudio/RStudio.download.recipe" target="_blank" rel="noopener">joshua-d-miller-recipes<span class="path-rest">/RStudio/RStudio.download.recipe</span></a></div>
+          <div class="recipe-reason">weaker duplicate</div>
+          <div class="feature-tags"><span class="ftag ftag-pos">CodeSig</span><span class="ftag ftag-pos">EndOfCheck</span><span class="ftag ftag-neutral">url</span><span class="ftag ftag-neutral">dmg</span></div>
+        </div>
+        <div class="dep-count" title="Dependent recipes">&#8595;2</div>
+      </div></div>
+        <div class="set-info"><div class="set-info-row si-shared"><span class="set-info-icon">●</span><span><strong>Duplicate:</strong> same normalized name and source domain; same normalized recipe name; same url source; similar name plus weak identity match</span></div><div class="set-info-row si-artifact"><span class="set-info-icon">◆</span><span><strong>Artifact:</strong> same artifact format: dmg</span></div><div class="set-info-row si-keep"><span class="set-info-icon">✓</span><span><strong>Keeper:</strong> has CodeSignatureVerifier; has EndOfCheckPhase; url source; has useful description</span></div></div>
+        
+      </div>
+    </details>
+
+    <details class="card verdict-recommend dup-high"
+      data-tab="HIGH"
+      data-dup="HIGH"
+      data-keep="LOW"
       data-repos="homebysix-recipes|jaharmi-recipes"
       data-search="sleep aid homebysix-recipes/ohanaware/sleepaid.download.recipe jaharmi-recipes/ohanaware/sleepaid.download.recipe">
       <summary class="card-hd">
@@ -2834,6 +2982,43 @@ a:hover { text-decoration: underline; }
         <div class="dep-count" title="Dependent recipes">&#8595;1</div>
       </div></div>
         <div class="set-info"><div class="set-info-row si-shared"><span class="set-info-icon">●</span><span><strong>Duplicate:</strong> same normalized name and code signing authority; same normalized name and source domain; same normalized recipe name; same url source; similar name plus weak identity match</span></div><div class="set-info-row si-artifact"><span class="set-info-icon">◆</span><span><strong>Artifact:</strong> same artifact format: dmg</span></div><div class="set-info-row si-keep"><span class="set-info-icon">✓</span><span><strong>Keeper:</strong> has CodeSignatureVerifier; has EndOfCheckPhase; url source; has useful description</span></div></div>
+        
+      </div>
+    </details>
+
+    <details class="card verdict-recommend dup-high"
+      data-tab="HIGH"
+      data-dup="HIGH"
+      data-keep="LOW"
+      data-repos="ahousseini-recipes|joshua-d-miller-recipes"
+      data-search="stellarium ahousseini-recipes/stellarium/stellarium.download.recipe joshua-d-miller-recipes/stellarium/stellarium.download.recipe">
+      <summary class="card-hd">
+        <span class="expand-arrow">&#9654;</span>
+        <span class="card-app">Stellarium</span>
+        <span class="card-meta"><span class="badge badge-conf-high" title="Duplicate confidence">Dup&nbsp;High</span><span class="badge badge-conf-low" title="Keeper confidence">Keep&nbsp;Low</span></span>
+      </summary>
+      <div class="card-body">
+        <div class="match">Matched by: same github source; same normalized name and code signing authority; same normalized name and source domain; same normalized recipe name; similar name plus weak identity match</div>
+        <div class="members">
+      <div class="recipe-row">
+        <span class="role-tag role-deprecate">Depr</span>
+        <div class="recipe-info">
+          <div class="recipe-path"><a href="https://github.com/autopkg/ahousseini-recipes/blob/HEAD/Stellarium/Stellarium.download.recipe" target="_blank" rel="noopener">ahousseini-recipes<span class="path-rest">/Stellarium/Stellarium.download.recipe</span></a></div>
+          <div class="recipe-reason">weaker duplicate</div>
+          <div class="feature-tags"><span class="ftag ftag-pos">CodeSig</span><span class="ftag ftag-pos">EndOfCheck</span><span class="ftag ftag-neutral">github</span><span class="ftag ftag-neutral">zip</span></div>
+        </div>
+        <div class="dep-count" title="Dependent recipes">&#8595;2</div>
+      </div>
+      <div class="recipe-row">
+        <span class="role-tag role-keep">Keep</span>
+        <div class="recipe-info">
+          <div class="recipe-path"><a href="https://github.com/autopkg/joshua-d-miller-recipes/blob/HEAD/Stellarium/Stellarium.download.recipe" target="_blank" rel="noopener">joshua-d-miller-recipes<span class="path-rest">/Stellarium/Stellarium.download.recipe</span></a></div>
+          <div class="recipe-reason">has CodeSignatureVerifier; has EndOfCheckPhase; github source; has useful description</div>
+          <div class="feature-tags"><span class="ftag ftag-pos">CodeSig</span><span class="ftag ftag-pos">EndOfCheck</span><span class="ftag ftag-neutral">github</span><span class="ftag ftag-neutral">zip</span></div>
+        </div>
+        <div class="dep-count" title="Dependent recipes">&#8595;2</div>
+      </div></div>
+        <div class="set-info"><div class="set-info-row si-shared"><span class="set-info-icon">●</span><span><strong>Duplicate:</strong> same github source; same normalized name and code signing authority; same normalized name and source domain; same normalized recipe name; similar name plus weak identity match</span></div><div class="set-info-row si-artifact"><span class="set-info-icon">◆</span><span><strong>Artifact:</strong> same artifact format: zip</span></div><div class="set-info-row si-keep"><span class="set-info-icon">✓</span><span><strong>Keeper:</strong> has CodeSignatureVerifier; has EndOfCheckPhase; github source; has useful description</span></div></div>
         
       </div>
     </details>
@@ -2999,8 +3184,8 @@ a:hover { text-decoration: underline; }
       data-tab="HIGH"
       data-dup="HIGH"
       data-keep="LOW"
-      data-repos="MLBZ521-recipes|dataJAR-recipes"
-      data-search="ultimaker cura mlbz521-recipes/ultimaker cura/ultimakercura-universal.download.recipe.yaml datajar-recipes/ultimaker cura/ultimaker cura.download.recipe">
+      data-repos="MLBZ521-recipes|dataJAR-recipes|joshua-d-miller-recipes"
+      data-search="ultimaker cura mlbz521-recipes/ultimaker cura/ultimakercura-universal.download.recipe.yaml datajar-recipes/ultimaker cura/ultimaker cura.download.recipe joshua-d-miller-recipes/ultimaker/ultimakercura.download.recipe">
       <summary class="card-hd">
         <span class="expand-arrow">&#9654;</span>
         <span class="card-app">UltiMaker Cura</span>
@@ -3023,6 +3208,15 @@ a:hover { text-decoration: underline; }
         <div class="recipe-info">
           <div class="recipe-path"><a href="https://github.com/autopkg/dataJAR-recipes/blob/HEAD/Ultimaker Cura/Ultimaker Cura.download.recipe" target="_blank" rel="noopener">dataJAR-recipes<span class="path-rest">/Ultimaker Cura/Ultimaker Cura.download.recipe</span></a></div>
           <div class="recipe-reason">has CodeSignatureVerifier; has EndOfCheckPhase; has architecture input; github source</div>
+          <div class="feature-tags"><span class="ftag ftag-pos">CodeSig</span><span class="ftag ftag-pos">EndOfCheck</span><span class="ftag ftag-pos">Multi-arch</span><span class="ftag ftag-neutral">github</span><span class="ftag ftag-neutral">dmg</span></div>
+        </div>
+        <div class="dep-count" title="Dependent recipes">&#8595;2</div>
+      </div>
+      <div class="recipe-row">
+        <span class="role-tag role-deprecate">Depr</span>
+        <div class="recipe-info">
+          <div class="recipe-path"><a href="https://github.com/autopkg/joshua-d-miller-recipes/blob/HEAD/UltiMaker/UltiMakerCura.download.recipe" target="_blank" rel="noopener">joshua-d-miller-recipes<span class="path-rest">/UltiMaker/UltiMakerCura.download.recipe</span></a></div>
+          <div class="recipe-reason">weaker duplicate</div>
           <div class="feature-tags"><span class="ftag ftag-pos">CodeSig</span><span class="ftag ftag-pos">EndOfCheck</span><span class="ftag ftag-pos">Multi-arch</span><span class="ftag ftag-neutral">github</span><span class="ftag ftag-neutral">dmg</span></div>
         </div>
         <div class="dep-count" title="Dependent recipes">&#8595;2</div>
@@ -3120,6 +3314,43 @@ a:hover { text-decoration: underline; }
         <div class="dep-count" title="Dependent recipes">&#8595;2</div>
       </div></div>
         <div class="set-info"><div class="set-info-row si-shared"><span class="set-info-icon">●</span><span><strong>Duplicate:</strong> same github source; same normalized name and code signing authority; same normalized name and source domain; same normalized recipe name; similar name plus weak identity match</span></div><div class="set-info-row si-artifact"><span class="set-info-icon">◆</span><span><strong>Artifact:</strong> same artifact format: dmg</span></div><div class="set-info-row si-keep"><span class="set-info-icon">✓</span><span><strong>Keeper:</strong> has CodeSignatureVerifier; has EndOfCheckPhase; github source; has useful description</span></div></div>
+        
+      </div>
+    </details>
+
+    <details class="card verdict-recommend dup-high"
+      data-tab="HIGH"
+      data-dup="HIGH"
+      data-keep="LOW"
+      data-repos="homebysix-recipes|joshua-d-miller-recipes"
+      data-search="vivaldi homebysix-recipes/vivaldi/vivaldi.download.recipe joshua-d-miller-recipes/vivaldi/vivaldi.download.recipe">
+      <summary class="card-hd">
+        <span class="expand-arrow">&#9654;</span>
+        <span class="card-app">Vivaldi</span>
+        <span class="card-meta"><span class="badge badge-conf-high" title="Duplicate confidence">Dup&nbsp;High</span><span class="badge badge-conf-low" title="Keeper confidence">Keep&nbsp;Low</span></span>
+      </summary>
+      <div class="card-body">
+        <div class="match">Matched by: same normalized name and code signing authority; same normalized name and source domain; same normalized recipe name; same url source; similar name plus weak identity match</div>
+        <div class="members">
+      <div class="recipe-row">
+        <span class="role-tag role-deprecate">Depr</span>
+        <div class="recipe-info">
+          <div class="recipe-path"><a href="https://github.com/autopkg/homebysix-recipes/blob/HEAD/Vivaldi/Vivaldi.download.recipe" target="_blank" rel="noopener">homebysix-recipes<span class="path-rest">/Vivaldi/Vivaldi.download.recipe</span></a></div>
+          <div class="recipe-reason">weaker duplicate</div>
+          <div class="feature-tags"><span class="ftag ftag-pos">CodeSig</span><span class="ftag ftag-pos">EndOfCheck</span><span class="ftag ftag-neutral">url</span><span class="ftag ftag-neutral">dmg</span></div>
+        </div>
+        <div class="dep-count" title="Dependent recipes">&#8595;3</div>
+      </div>
+      <div class="recipe-row">
+        <span class="role-tag role-keep">Keep</span>
+        <div class="recipe-info">
+          <div class="recipe-path"><a href="https://github.com/autopkg/joshua-d-miller-recipes/blob/HEAD/Vivaldi/Vivaldi.download.recipe" target="_blank" rel="noopener">joshua-d-miller-recipes<span class="path-rest">/Vivaldi/Vivaldi.download.recipe</span></a></div>
+          <div class="recipe-reason">has CodeSignatureVerifier; has EndOfCheckPhase; url source; has useful description</div>
+          <div class="feature-tags"><span class="ftag ftag-pos">CodeSig</span><span class="ftag ftag-pos">EndOfCheck</span><span class="ftag ftag-neutral">url</span><span class="ftag ftag-neutral">dmg</span></div>
+        </div>
+        <div class="dep-count" title="Dependent recipes">&#8595;2</div>
+      </div></div>
+        <div class="set-info"><div class="set-info-row si-shared"><span class="set-info-icon">●</span><span><strong>Duplicate:</strong> same normalized name and code signing authority; same normalized name and source domain; same normalized recipe name; same url source; similar name plus weak identity match</span></div><div class="set-info-row si-artifact"><span class="set-info-icon">◆</span><span><strong>Artifact:</strong> same artifact format: dmg</span></div><div class="set-info-row si-keep"><span class="set-info-icon">✓</span><span><strong>Keeper:</strong> has CodeSignatureVerifier; has EndOfCheckPhase; url source; has useful description</span></div></div>
         
       </div>
     </details>
@@ -3228,7 +3459,7 @@ a:hover { text-decoration: underline; }
           <div class="recipe-reason">weaker duplicate</div>
           <div class="feature-tags"><span class="ftag ftag-pos">CodeSig</span><span class="ftag ftag-pos">EndOfCheck</span><span class="ftag ftag-neutral">url</span><span class="ftag ftag-neutral">pkg</span></div>
         </div>
-        <div class="dep-count" title="Dependent recipes">&#8595;1</div>
+        <div class="dep-count" title="Dependent recipes">&#8595;2</div>
       </div></div>
         <div class="set-info"><div class="set-info-row si-shared"><span class="set-info-icon">●</span><span><strong>Duplicate:</strong> same normalized name and code signing authority; same normalized name and source domain; same normalized recipe name; same url source; similar name plus weak identity match</span></div><div class="set-info-row si-artifact"><span class="set-info-icon">◆</span><span><strong>Artifact:</strong> same artifact format: pkg</span></div><div class="set-info-row si-keep"><span class="set-info-icon">✓</span><span><strong>Keeper:</strong> has CodeSignatureVerifier; has EndOfCheckPhase; url source; has useful description</span></div></div>
         
@@ -3470,8 +3701,8 @@ a:hover { text-decoration: underline; }
       data-tab="SKIP"
       data-dup="HIGH"
       data-keep="NONE"
-      data-repos="Lotusshaney-recipes|rtrouton-recipes"
-      data-search="chatgpt lotusshaney-recipes/openai/chatgpt.download.recipe rtrouton-recipes/chatgpt/chatgpt.download.recipe rtrouton-recipes/chatgptatlas/chatgptatlas.download.recipe">
+      data-repos="Lotusshaney-recipes|MLBZ521-recipes|rtrouton-recipes"
+      data-search="chatgpt lotusshaney-recipes/openai/chatgpt.download.recipe mlbz521-recipes/openai/chatgpt.download.recipe.yaml rtrouton-recipes/chatgpt/chatgpt.download.recipe rtrouton-recipes/chatgptatlas/chatgptatlas.download.recipe">
       <summary class="card-hd">
         <span class="expand-arrow">&#9654;</span>
         <span class="card-app">ChatGPT</span>
@@ -3488,6 +3719,15 @@ a:hover { text-decoration: underline; }
           <div class="feature-tags"><span class="ftag ftag-pos">CodeSig</span><span class="ftag ftag-pos">EndOfCheck</span><span class="ftag ftag-neutral">url</span><span class="ftag ftag-neutral">dmg</span></div>
         </div>
         <div class="dep-count" title="Dependent recipes">&#8595;2</div>
+      </div>
+      <div class="recipe-row">
+        <span class="role-tag role-member">&mdash;</span>
+        <div class="recipe-info">
+          <div class="recipe-path"><a href="https://github.com/autopkg/MLBZ521-recipes/blob/HEAD/OpenAI/ChatGPT.download.recipe.yaml" target="_blank" rel="noopener">MLBZ521-recipes<span class="path-rest">/OpenAI/ChatGPT.download.recipe.yaml</span></a></div>
+          
+          <div class="feature-tags"><span class="ftag ftag-pos">CodeSig</span><span class="ftag ftag-pos">EndOfCheck</span><span class="ftag ftag-neutral">url</span><span class="ftag ftag-neutral">dmg</span></div>
+        </div>
+        <div class="dep-count" title="Dependent recipes">&#8595;1</div>
       </div>
       <div class="recipe-row">
         <span class="role-tag role-member">&mdash;</span>
@@ -3774,6 +4014,52 @@ a:hover { text-decoration: underline; }
       data-tab="SKIP"
       data-dup="HIGH"
       data-keep="NONE"
+      data-repos="grahampugh-recipes|joshua-d-miller-recipes|neilmartin83-recipes"
+      data-search="macoslaps grahampugh-recipes/macoslaps/macoslaps3.download.recipe.yaml joshua-d-miller-recipes/macoslaps/macoslaps.download.recipe neilmartin83-recipes/macoslaps/macoslaps.download.recipe.yaml">
+      <summary class="card-hd">
+        <span class="expand-arrow">&#9654;</span>
+        <span class="card-app">macOSLAPS</span>
+        <span class="card-meta"><span class="badge badge-skip">Skip</span><span class="badge badge-conf-high" title="Duplicate confidence">Dup&nbsp;High</span></span>
+      </summary>
+      <div class="card-body">
+        <div class="match">Matched by: same github source; same normalized name and code signing authority; same normalized name and source domain; same normalized recipe name; similar name plus weak identity match</div>
+        <div class="members">
+      <div class="recipe-row">
+        <span class="role-tag role-member">&mdash;</span>
+        <div class="recipe-info">
+          <div class="recipe-path"><a href="https://github.com/autopkg/grahampugh-recipes/blob/HEAD/macOSLAPS/macOSLAPS3.download.recipe.yaml" target="_blank" rel="noopener">grahampugh-recipes<span class="path-rest">/macOSLAPS/macOSLAPS3.download.recipe.yaml</span></a></div>
+          
+          <div class="feature-tags"><span class="ftag ftag-pos">CodeSig</span><span class="ftag ftag-pos">EndOfCheck</span><span class="ftag ftag-neutral">github</span><span class="ftag ftag-neutral">pkg</span></div>
+        </div>
+        <div class="dep-count" title="Dependent recipes">&#8595;1</div>
+      </div>
+      <div class="recipe-row">
+        <span class="role-tag role-member">&mdash;</span>
+        <div class="recipe-info">
+          <div class="recipe-path"><a href="https://github.com/autopkg/joshua-d-miller-recipes/blob/HEAD/macOSLAPS/macOSLAPS.download.recipe" target="_blank" rel="noopener">joshua-d-miller-recipes<span class="path-rest">/macOSLAPS/macOSLAPS.download.recipe</span></a></div>
+          
+          <div class="feature-tags"><span class="ftag ftag-pos">CodeSig</span><span class="ftag ftag-pos">EndOfCheck</span><span class="ftag ftag-neutral">github</span><span class="ftag ftag-neutral">pkg</span></div>
+        </div>
+        <div class="dep-count" title="Dependent recipes">&#8595;2</div>
+      </div>
+      <div class="recipe-row">
+        <span class="role-tag role-member">&mdash;</span>
+        <div class="recipe-info">
+          <div class="recipe-path"><a href="https://github.com/autopkg/neilmartin83-recipes/blob/HEAD/macOSLAPS/macOSLAPS.download.recipe.yaml" target="_blank" rel="noopener">neilmartin83-recipes<span class="path-rest">/macOSLAPS/macOSLAPS.download.recipe.yaml</span></a></div>
+          
+          <div class="feature-tags"><span class="ftag ftag-pos">CodeSig</span><span class="ftag ftag-pos">EndOfCheck</span><span class="ftag ftag-neutral">github</span><span class="ftag ftag-neutral">pkg</span></div>
+        </div>
+        <div class="dep-count" title="Dependent recipes">&#8595;3</div>
+      </div></div>
+        
+        <div class="banner banner-warn"><strong>Skipped:</strong> joshua-d-miller-recipes description indicates distinct distribution: variant</div>
+      </div>
+    </details>
+
+    <details class="card verdict-skip dup-high"
+      data-tab="SKIP"
+      data-dup="HIGH"
+      data-keep="NONE"
       data-repos="aanklewicz-recipes|erikng-recipes"
       data-search="nudge aanklewicz-recipes/nudgelogger/nudgelogger.download.recipe erikng-recipes/nudge/nudge.download.recipe">
       <summary class="card-hd">
@@ -3804,70 +4090,6 @@ a:hover { text-decoration: underline; }
       </div></div>
         
         <div class="banner banner-warn"><strong>Skipped:</strong> The aanklewicz-recipes NudgeLogger.download.recipe downloads specifically Nudge_Logger (TYPE=&quot;_Logger&quot;), while erikng-recipes Nudge.download.recipe downloads Nudge itself (TYPE=&quot;&quot;). These are distinct products from the same GitHub repo (macadmins/nudge) targeting different assets. The TYPE variable selects different pkg assets (Nudge vs Nudge_Logger vs Nudge_Suite). These are not duplicates but rather recipes for distinct distribution variants.</div>
-      </div>
-    </details>
-
-    <details class="card verdict-skip dup-high"
-      data-tab="SKIP"
-      data-dup="HIGH"
-      data-keep="NONE"
-      data-repos="andrewvalentine-recipes|jazzace-recipes|joshua-d-miller-recipes"
-      data-search="nvivo andrewvalentine-recipes/nvivo/nvivo12.download.recipe jazzace-recipes/qsrinternational/nvivo.download.recipe joshua-d-miller-recipes/nvivo/nvivo.download.recipe joshua-d-miller-recipes/nvivo/nvivo10.download.recipe joshua-d-miller-recipes/nvivo/nvivo11.download.recipe">
-      <summary class="card-hd">
-        <span class="expand-arrow">&#9654;</span>
-        <span class="card-app">NVivo</span>
-        <span class="card-meta"><span class="badge badge-skip">Skip</span><span class="badge badge-conf-high" title="Duplicate confidence">Dup&nbsp;High</span></span>
-      </summary>
-      <div class="card-body">
-        <div class="match">Matched by: same normalized name and source domain; same normalized recipe name; same url source; similar name plus weak identity match</div>
-        <div class="members">
-      <div class="recipe-row">
-        <span class="role-tag role-member">&mdash;</span>
-        <div class="recipe-info">
-          <div class="recipe-path"><a href="https://github.com/autopkg/andrewvalentine-recipes/blob/HEAD/NVivo/NVivo12.download.recipe" target="_blank" rel="noopener">andrewvalentine-recipes<span class="path-rest">/NVivo/NVivo12.download.recipe</span></a></div>
-          
-          <div class="feature-tags"><span class="ftag ftag-pos">EndOfCheck</span><span class="ftag ftag-neutral">url</span><span class="ftag ftag-neutral">dmg</span></div>
-        </div>
-        <div class="dep-count" title="Dependent recipes">&#8595;0</div>
-      </div>
-      <div class="recipe-row">
-        <span class="role-tag role-member">&mdash;</span>
-        <div class="recipe-info">
-          <div class="recipe-path"><a href="https://github.com/autopkg/jazzace-recipes/blob/HEAD/QSRInternational/NVivo.download.recipe" target="_blank" rel="noopener">jazzace-recipes<span class="path-rest">/QSRInternational/NVivo.download.recipe</span></a></div>
-          
-          <div class="feature-tags"><span class="ftag ftag-pos">CodeSig</span><span class="ftag ftag-pos">EndOfCheck</span><span class="ftag ftag-neutral">url</span><span class="ftag ftag-neutral">dmg</span></div>
-        </div>
-        <div class="dep-count" title="Dependent recipes">&#8595;1</div>
-      </div>
-      <div class="recipe-row">
-        <span class="role-tag role-member">&mdash;</span>
-        <div class="recipe-info">
-          <div class="recipe-path"><a href="https://github.com/autopkg/joshua-d-miller-recipes/blob/HEAD/NVivo/NVivo.download.recipe" target="_blank" rel="noopener">joshua-d-miller-recipes<span class="path-rest">/NVivo/NVivo.download.recipe</span></a></div>
-          
-          <div class="feature-tags"><span class="ftag ftag-pos">CodeSig</span><span class="ftag ftag-pos">EndOfCheck</span><span class="ftag ftag-neutral">url</span><span class="ftag ftag-neutral">dmg</span></div>
-        </div>
-        <div class="dep-count" title="Dependent recipes">&#8595;1</div>
-      </div>
-      <div class="recipe-row">
-        <span class="role-tag role-member">&mdash;</span>
-        <div class="recipe-info">
-          <div class="recipe-path"><a href="https://github.com/autopkg/joshua-d-miller-recipes/blob/HEAD/NVivo/NVivo10.download.recipe" target="_blank" rel="noopener">joshua-d-miller-recipes<span class="path-rest">/NVivo/NVivo10.download.recipe</span></a></div>
-          
-          <div class="feature-tags"><span class="ftag ftag-pos">EndOfCheck</span><span class="ftag ftag-neutral">url</span><span class="ftag ftag-neutral">dmg</span></div>
-        </div>
-        <div class="dep-count" title="Dependent recipes">&#8595;1</div>
-      </div>
-      <div class="recipe-row">
-        <span class="role-tag role-member">&mdash;</span>
-        <div class="recipe-info">
-          <div class="recipe-path"><a href="https://github.com/autopkg/joshua-d-miller-recipes/blob/HEAD/NVivo/NVivo11.download.recipe" target="_blank" rel="noopener">joshua-d-miller-recipes<span class="path-rest">/NVivo/NVivo11.download.recipe</span></a></div>
-          
-          <div class="feature-tags"><span class="ftag ftag-pos">EndOfCheck</span><span class="ftag ftag-neutral">url</span><span class="ftag ftag-neutral">dmg</span></div>
-        </div>
-        <div class="dep-count" title="Dependent recipes">&#8595;1</div>
-      </div></div>
-        
-        <div class="banner banner-warn"><strong>Skipped:</strong> These recipes target distinct NVivo versions: andrewvalentine targets NVivo 12 (download URL: NVivo12forMac), joshua-d-miller has separate recipes for NVivo 10, 11, and current, and jazzace targets NVivo 20+ (current with VersionSplitter for major version). They download from version-specific URLs at download.qsrinternational.com. These are distinct version-pinned distributions, not true duplicates.</div>
       </div>
     </details>
 
@@ -4456,6 +4678,43 @@ a:hover { text-decoration: underline; }
       data-tab="MEDIUM"
       data-dup="MEDIUM"
       data-keep="HIGH"
+      data-repos="ahousseini-recipes|joshua-d-miller-recipes"
+      data-search="cryptomator ahousseini-recipes/cryptomator/cryptomator.download.recipe joshua-d-miller-recipes/skymatic/cryptomator.download.recipe">
+      <summary class="card-hd">
+        <span class="expand-arrow">&#9654;</span>
+        <span class="card-app">Cryptomator</span>
+        <span class="card-meta"><span class="badge badge-conf-medium" title="Duplicate confidence">Dup&nbsp;Medium</span><span class="badge badge-conf-high" title="Keeper confidence">Keep&nbsp;High</span></span>
+      </summary>
+      <div class="card-body">
+        <div class="match">Matched by: same normalized name and code signing authority; same normalized recipe name; similar name plus weak identity match</div>
+        <div class="members">
+      <div class="recipe-row">
+        <span class="role-tag role-deprecate">Depr</span>
+        <div class="recipe-info">
+          <div class="recipe-path"><a href="https://github.com/autopkg/ahousseini-recipes/blob/HEAD/Cryptomator/Cryptomator.download.recipe" target="_blank" rel="noopener">ahousseini-recipes<span class="path-rest">/Cryptomator/Cryptomator.download.recipe</span></a></div>
+          <div class="recipe-reason">weaker duplicate</div>
+          <div class="feature-tags"><span class="ftag ftag-pos">CodeSig</span><span class="ftag ftag-pos">EndOfCheck</span><span class="ftag ftag-pos">Multi-arch</span><span class="ftag ftag-neutral">dmg</span></div>
+        </div>
+        <div class="dep-count" title="Dependent recipes">&#8595;1</div>
+      </div>
+      <div class="recipe-row">
+        <span class="role-tag role-keep">Keep</span>
+        <div class="recipe-info">
+          <div class="recipe-path"><a href="https://github.com/autopkg/joshua-d-miller-recipes/blob/HEAD/Skymatic/Cryptomator.download.recipe" target="_blank" rel="noopener">joshua-d-miller-recipes<span class="path-rest">/Skymatic/Cryptomator.download.recipe</span></a></div>
+          <div class="recipe-reason">has CodeSignatureVerifier; has EndOfCheckPhase; has architecture input; github source</div>
+          <div class="feature-tags"><span class="ftag ftag-pos">CodeSig</span><span class="ftag ftag-pos">EndOfCheck</span><span class="ftag ftag-pos">Multi-arch</span><span class="ftag ftag-neutral">github</span><span class="ftag ftag-neutral">dmg</span></div>
+        </div>
+        <div class="dep-count" title="Dependent recipes">&#8595;3</div>
+      </div></div>
+        <div class="set-info"><div class="set-info-row si-shared"><span class="set-info-icon">●</span><span><strong>Duplicate:</strong> same normalized name and code signing authority; same normalized recipe name; similar name plus weak identity match</span></div><div class="set-info-row si-artifact"><span class="set-info-icon">◆</span><span><strong>Artifact:</strong> same artifact format: dmg</span></div><div class="set-info-row si-keep"><span class="set-info-icon">✓</span><span><strong>Keeper:</strong> has CodeSignatureVerifier; has EndOfCheckPhase; has architecture input; github source</span></div></div>
+        
+      </div>
+    </details>
+
+    <details class="card verdict-recommend dup-medium"
+      data-tab="MEDIUM"
+      data-dup="MEDIUM"
+      data-keep="HIGH"
       data-repos="apizz-recipes|haircut-recipes"
       data-search="default-browser apizz-recipes/defaultbrowser/defaultbrowser.download.recipe haircut-recipes/macadmins/default-browser.download.recipe">
       <summary class="card-hd">
@@ -5000,7 +5259,7 @@ a:hover { text-decoration: underline; }
           <div class="recipe-reason">has CodeSignatureVerifier; has EndOfCheckPhase; url source; has useful description</div>
           <div class="feature-tags"><span class="ftag ftag-pos">CodeSig</span><span class="ftag ftag-pos">EndOfCheck</span><span class="ftag ftag-neutral">url</span><span class="ftag ftag-neutral">pkg</span></div>
         </div>
-        <div class="dep-count" title="Dependent recipes">&#8595;2</div>
+        <div class="dep-count" title="Dependent recipes">&#8595;3</div>
       </div></div>
         <div class="set-info"><div class="set-info-row si-shared"><span class="set-info-icon">●</span><span><strong>Duplicate:</strong> same normalized name and code signing authority; same normalized recipe name; similar name plus weak identity match</span></div><div class="set-info-row si-artifact"><span class="set-info-icon">◆</span><span><strong>Artifact:</strong> same artifact format: pkg</span></div><div class="set-info-row si-keep"><span class="set-info-icon">✓</span><span><strong>Keeper:</strong> has CodeSignatureVerifier; has EndOfCheckPhase; url source; has useful description</span></div></div>
         
@@ -5234,6 +5493,43 @@ a:hover { text-decoration: underline; }
         <div class="dep-count" title="Dependent recipes">&#8595;3</div>
       </div></div>
         <div class="set-info"><div class="set-info-row si-shared"><span class="set-info-icon">●</span><span><strong>Duplicate:</strong> same normalized name and code signing authority; same normalized recipe name; similar name plus weak identity match</span></div><div class="set-info-row si-artifact"><span class="set-info-icon">◆</span><span><strong>Artifact:</strong> same artifact format: dmg</span></div><div class="set-info-row si-keep"><span class="set-info-icon">✓</span><span><strong>Keeper:</strong> has CodeSignatureVerifier; has EndOfCheckPhase; sparkle source; has useful description</span></div></div>
+        
+      </div>
+    </details>
+
+    <details class="card verdict-recommend dup-medium"
+      data-tab="MEDIUM"
+      data-dup="MEDIUM"
+      data-keep="MEDIUM"
+      data-repos="davidbpirie-recipes|joshua-d-miller-recipes"
+      data-search="dymo connect davidbpirie-recipes/dymo/dymoconnect.download.recipe.yaml joshua-d-miller-recipes/dymo/dymoconnect.download.recipe">
+      <summary class="card-hd">
+        <span class="expand-arrow">&#9654;</span>
+        <span class="card-app">DYMO Connect</span>
+        <span class="card-meta"><span class="badge badge-conf-medium" title="Duplicate confidence">Dup&nbsp;Medium</span><span class="badge badge-conf-medium" title="Keeper confidence">Keep&nbsp;Medium</span></span>
+      </summary>
+      <div class="card-body">
+        <div class="match">Matched by: same normalized name and code signing authority; same normalized recipe name; similar name plus weak identity match</div>
+        <div class="members">
+      <div class="recipe-row">
+        <span class="role-tag role-deprecate">Depr</span>
+        <div class="recipe-info">
+          <div class="recipe-path"><a href="https://github.com/autopkg/davidbpirie-recipes/blob/HEAD/DYMO/DYMOConnect.download.recipe.yaml" target="_blank" rel="noopener">davidbpirie-recipes<span class="path-rest">/DYMO/DYMOConnect.download.recipe.yaml</span></a></div>
+          <div class="recipe-reason">weaker duplicate</div>
+          <div class="feature-tags"><span class="ftag ftag-pos">CodeSig</span><span class="ftag ftag-pos">EndOfCheck</span><span class="ftag ftag-neutral">url</span><span class="ftag ftag-neutral">pkg</span></div>
+        </div>
+        <div class="dep-count" title="Dependent recipes">&#8595;1</div>
+      </div>
+      <div class="recipe-row">
+        <span class="role-tag role-keep">Keep</span>
+        <div class="recipe-info">
+          <div class="recipe-path"><a href="https://github.com/autopkg/joshua-d-miller-recipes/blob/HEAD/DYMO/DYMOConnect.download.recipe" target="_blank" rel="noopener">joshua-d-miller-recipes<span class="path-rest">/DYMO/DYMOConnect.download.recipe</span></a></div>
+          <div class="recipe-reason">has CodeSignatureVerifier; has EndOfCheckPhase; has architecture input; url source</div>
+          <div class="feature-tags"><span class="ftag ftag-pos">CodeSig</span><span class="ftag ftag-pos">EndOfCheck</span><span class="ftag ftag-pos">Multi-arch</span><span class="ftag ftag-neutral">url</span><span class="ftag ftag-neutral">pkg</span></div>
+        </div>
+        <div class="dep-count" title="Dependent recipes">&#8595;2</div>
+      </div></div>
+        <div class="set-info"><div class="set-info-row si-shared"><span class="set-info-icon">●</span><span><strong>Duplicate:</strong> same normalized name and code signing authority; same normalized recipe name; similar name plus weak identity match</span></div><div class="set-info-row si-artifact"><span class="set-info-icon">◆</span><span><strong>Artifact:</strong> same artifact format: pkg</span></div><div class="set-info-row si-keep"><span class="set-info-icon">✓</span><span><strong>Keeper:</strong> has CodeSignatureVerifier; has EndOfCheckPhase; has architecture input; url source</span></div></div>
         
       </div>
     </details>
@@ -5585,43 +5881,6 @@ a:hover { text-decoration: underline; }
         <div class="dep-count" title="Dependent recipes">&#8595;3</div>
       </div></div>
         <div class="set-info"><div class="set-info-row si-shared"><span class="set-info-icon">●</span><span><strong>Duplicate:</strong> same normalized name and code signing authority; same normalized name and source domain; same normalized recipe name; similar name plus weak identity match</span></div><div class="set-info-row si-artifact"><span class="set-info-icon">◆</span><span><strong>Artifact:</strong> same artifact format: dmg</span></div><div class="set-info-row si-keep"><span class="set-info-icon">✓</span><span><strong>Keeper:</strong> has CodeSignatureVerifier; has EndOfCheckPhase; has architecture input; url source</span></div></div>
-        
-      </div>
-    </details>
-
-    <details class="card verdict-recommend dup-medium"
-      data-tab="MEDIUM"
-      data-dup="MEDIUM"
-      data-keep="MEDIUM"
-      data-repos="ahousseini-recipes|nstrauss-recipes"
-      data-search="obs ahousseini-recipes/obs/obs.download.recipe nstrauss-recipes/obs/obs.download.recipe">
-      <summary class="card-hd">
-        <span class="expand-arrow">&#9654;</span>
-        <span class="card-app">OBS</span>
-        <span class="card-meta"><span class="badge badge-conf-medium" title="Duplicate confidence">Dup&nbsp;Medium</span><span class="badge badge-conf-medium" title="Keeper confidence">Keep&nbsp;Medium</span></span>
-      </summary>
-      <div class="card-body">
-        <div class="match">Matched by: same normalized name and code signing authority; same normalized recipe name; similar name plus weak identity match</div>
-        <div class="members">
-      <div class="recipe-row">
-        <span class="role-tag role-deprecate">Depr</span>
-        <div class="recipe-info">
-          <div class="recipe-path"><a href="https://github.com/autopkg/ahousseini-recipes/blob/HEAD/OBS/OBS.download.recipe" target="_blank" rel="noopener">ahousseini-recipes<span class="path-rest">/OBS/OBS.download.recipe</span></a></div>
-          <div class="recipe-reason">weaker duplicate</div>
-          <div class="feature-tags"><span class="ftag ftag-pos">CodeSig</span><span class="ftag ftag-pos">EndOfCheck</span><span class="ftag ftag-pos">Multi-arch</span><span class="ftag ftag-neutral">dmg</span></div>
-        </div>
-        <div class="dep-count" title="Dependent recipes">&#8595;1</div>
-      </div>
-      <div class="recipe-row">
-        <span class="role-tag role-keep">Keep</span>
-        <div class="recipe-info">
-          <div class="recipe-path"><a href="https://github.com/autopkg/nstrauss-recipes/blob/HEAD/OBS/OBS.download.recipe" target="_blank" rel="noopener">nstrauss-recipes<span class="path-rest">/OBS/OBS.download.recipe</span></a></div>
-          <div class="recipe-reason">has CodeSignatureVerifier; has EndOfCheckPhase; has architecture input; url source</div>
-          <div class="feature-tags"><span class="ftag ftag-pos">CodeSig</span><span class="ftag ftag-pos">EndOfCheck</span><span class="ftag ftag-pos">Multi-arch</span><span class="ftag ftag-neutral">url</span><span class="ftag ftag-neutral">dmg</span></div>
-        </div>
-        <div class="dep-count" title="Dependent recipes">&#8595;2</div>
-      </div></div>
-        <div class="set-info"><div class="set-info-row si-shared"><span class="set-info-icon">●</span><span><strong>Duplicate:</strong> same normalized name and code signing authority; same normalized recipe name; similar name plus weak identity match</span></div><div class="set-info-row si-artifact"><span class="set-info-icon">◆</span><span><strong>Artifact:</strong> same artifact format: dmg</span></div><div class="set-info-row si-keep"><span class="set-info-icon">✓</span><span><strong>Keeper:</strong> has CodeSignatureVerifier; has EndOfCheckPhase; has architecture input; url source</span></div></div>
         
       </div>
     </details>
@@ -6240,43 +6499,6 @@ a:hover { text-decoration: underline; }
       data-tab="MEDIUM"
       data-dup="MEDIUM"
       data-keep="LOW"
-      data-repos="ahousseini-recipes|joshua-d-miller-recipes"
-      data-search="cryptomator ahousseini-recipes/cryptomator/cryptomator.download.recipe joshua-d-miller-recipes/skymatic/cryptomator.download.recipe">
-      <summary class="card-hd">
-        <span class="expand-arrow">&#9654;</span>
-        <span class="card-app">Cryptomator</span>
-        <span class="card-meta"><span class="badge badge-conf-medium" title="Duplicate confidence">Dup&nbsp;Medium</span><span class="badge badge-conf-low" title="Keeper confidence">Keep&nbsp;Low</span></span>
-      </summary>
-      <div class="card-body">
-        <div class="match">Matched by: same normalized name and code signing authority; same normalized recipe name; similar name plus weak identity match</div>
-        <div class="members">
-      <div class="recipe-row">
-        <span class="role-tag role-deprecate">Depr</span>
-        <div class="recipe-info">
-          <div class="recipe-path"><a href="https://github.com/autopkg/ahousseini-recipes/blob/HEAD/Cryptomator/Cryptomator.download.recipe" target="_blank" rel="noopener">ahousseini-recipes<span class="path-rest">/Cryptomator/Cryptomator.download.recipe</span></a></div>
-          <div class="recipe-reason">weaker duplicate</div>
-          <div class="feature-tags"><span class="ftag ftag-pos">CodeSig</span><span class="ftag ftag-pos">EndOfCheck</span><span class="ftag ftag-pos">Multi-arch</span><span class="ftag ftag-neutral">dmg</span></div>
-        </div>
-        <div class="dep-count" title="Dependent recipes">&#8595;1</div>
-      </div>
-      <div class="recipe-row">
-        <span class="role-tag role-keep">Keep</span>
-        <div class="recipe-info">
-          <div class="recipe-path"><a href="https://github.com/autopkg/joshua-d-miller-recipes/blob/HEAD/Skymatic/Cryptomator.download.recipe" target="_blank" rel="noopener">joshua-d-miller-recipes<span class="path-rest">/Skymatic/Cryptomator.download.recipe</span></a></div>
-          <div class="recipe-reason">has CodeSignatureVerifier; has EndOfCheckPhase; url source; has useful description</div>
-          <div class="feature-tags"><span class="ftag ftag-pos">CodeSig</span><span class="ftag ftag-pos">EndOfCheck</span><span class="ftag ftag-neutral">url</span><span class="ftag ftag-neutral">dmg</span></div>
-        </div>
-        <div class="dep-count" title="Dependent recipes">&#8595;2</div>
-      </div></div>
-        <div class="set-info"><div class="set-info-row si-shared"><span class="set-info-icon">●</span><span><strong>Duplicate:</strong> same normalized name and code signing authority; same normalized recipe name; similar name plus weak identity match</span></div><div class="set-info-row si-artifact"><span class="set-info-icon">◆</span><span><strong>Artifact:</strong> same artifact format: dmg</span></div><div class="set-info-row si-keep"><span class="set-info-icon">✓</span><span><strong>Keeper:</strong> has CodeSignatureVerifier; has EndOfCheckPhase; url source; has useful description</span></div></div>
-        
-      </div>
-    </details>
-
-    <details class="card verdict-recommend dup-medium"
-      data-tab="MEDIUM"
-      data-dup="MEDIUM"
-      data-keep="LOW"
       data-repos="andredb90-recipes|macprince-recipes"
       data-search="deepl andredb90-recipes/deepl/deepl.download.recipe macprince-recipes/deepl/deepl.download.recipe">
       <summary class="card-hd">
@@ -6306,43 +6528,6 @@ a:hover { text-decoration: underline; }
         <div class="dep-count" title="Dependent recipes">&#8595;4</div>
       </div></div>
         <div class="set-info"><div class="set-info-row si-shared"><span class="set-info-icon">●</span><span><strong>Duplicate:</strong> same normalized name and code signing authority; same normalized recipe name; similar name plus weak identity match</span></div><div class="set-info-row si-artifact"><span class="set-info-icon">◆</span><span><strong>Artifact:</strong> same artifact format: dmg</span></div><div class="set-info-row si-keep"><span class="set-info-icon">✓</span><span><strong>Keeper:</strong> has CodeSignatureVerifier; has EndOfCheckPhase; sparkle source; has useful description</span></div></div>
-        
-      </div>
-    </details>
-
-    <details class="card verdict-recommend dup-medium"
-      data-tab="MEDIUM"
-      data-dup="MEDIUM"
-      data-keep="LOW"
-      data-repos="ahousseini-recipes|joshua-d-miller-recipes"
-      data-search="dropbox capture ahousseini-recipes/dropbox capture/dropbox capture.download.recipe joshua-d-miller-recipes/dropbox/dropboxcapture.download.recipe">
-      <summary class="card-hd">
-        <span class="expand-arrow">&#9654;</span>
-        <span class="card-app">Dropbox Capture</span>
-        <span class="card-meta"><span class="badge badge-conf-medium" title="Duplicate confidence">Dup&nbsp;Medium</span><span class="badge badge-conf-low" title="Keeper confidence">Keep&nbsp;Low</span></span>
-      </summary>
-      <div class="card-body">
-        <div class="match">Matched by: same normalized name and code signing authority; same normalized recipe name; similar name plus weak identity match</div>
-        <div class="members">
-      <div class="recipe-row">
-        <span class="role-tag role-keep">Keep</span>
-        <div class="recipe-info">
-          <div class="recipe-path"><a href="https://github.com/autopkg/ahousseini-recipes/blob/HEAD/Dropbox Capture/Dropbox Capture.download.recipe" target="_blank" rel="noopener">ahousseini-recipes<span class="path-rest">/Dropbox Capture/Dropbox Capture.download.recipe</span></a></div>
-          <div class="recipe-reason">has CodeSignatureVerifier; has EndOfCheckPhase; has architecture input; url source</div>
-          <div class="feature-tags"><span class="ftag ftag-pos">CodeSig</span><span class="ftag ftag-pos">EndOfCheck</span><span class="ftag ftag-pos">Multi-arch</span><span class="ftag ftag-neutral">url</span><span class="ftag ftag-neutral">dmg</span></div>
-        </div>
-        <div class="dep-count" title="Dependent recipes">&#8595;1</div>
-      </div>
-      <div class="recipe-row">
-        <span class="role-tag role-deprecate">Depr</span>
-        <div class="recipe-info">
-          <div class="recipe-path"><a href="https://github.com/autopkg/joshua-d-miller-recipes/blob/HEAD/Dropbox/DropboxCapture.download.recipe" target="_blank" rel="noopener">joshua-d-miller-recipes<span class="path-rest">/Dropbox/DropboxCapture.download.recipe</span></a></div>
-          <div class="recipe-reason">weaker duplicate</div>
-          <div class="feature-tags"><span class="ftag ftag-pos">CodeSig</span><span class="ftag ftag-pos">EndOfCheck</span><span class="ftag ftag-neutral">url</span><span class="ftag ftag-neutral">dmg</span></div>
-        </div>
-        <div class="dep-count" title="Dependent recipes">&#8595;2</div>
-      </div></div>
-        <div class="set-info"><div class="set-info-row si-shared"><span class="set-info-icon">●</span><span><strong>Duplicate:</strong> same normalized name and code signing authority; same normalized recipe name; similar name plus weak identity match</span></div><div class="set-info-row si-artifact"><span class="set-info-icon">◆</span><span><strong>Artifact:</strong> same artifact format: dmg</span></div><div class="set-info-row si-keep"><span class="set-info-icon">✓</span><span><strong>Keeper:</strong> has CodeSignatureVerifier; has EndOfCheckPhase; has architecture input; url source</span></div></div>
         
       </div>
     </details>
@@ -6682,7 +6867,7 @@ a:hover { text-decoration: underline; }
           <div class="recipe-reason">weaker duplicate</div>
           <div class="feature-tags"><span class="ftag ftag-pos">CodeSig</span><span class="ftag ftag-pos">EndOfCheck</span><span class="ftag ftag-neutral">url</span><span class="ftag ftag-neutral">dmg</span></div>
         </div>
-        <div class="dep-count" title="Dependent recipes">&#8595;1</div>
+        <div class="dep-count" title="Dependent recipes">&#8595;2</div>
       </div></div>
         <div class="set-info"><div class="set-info-row si-shared"><span class="set-info-icon">●</span><span><strong>Duplicate:</strong> same normalized name and code signing authority; same normalized recipe name; similar name plus weak identity match</span></div><div class="set-info-row si-artifact"><span class="set-info-icon">◆</span><span><strong>Artifact:</strong> same artifact format: dmg</span></div><div class="set-info-row si-keep"><span class="set-info-icon">✓</span><span><strong>Keeper:</strong> has CodeSignatureVerifier; has EndOfCheckPhase; url source; has useful description</span></div></div>
         
@@ -6925,6 +7110,43 @@ a:hover { text-decoration: underline; }
         <div class="dep-count" title="Dependent recipes">&#8595;2</div>
       </div></div>
         <div class="set-info"><div class="set-info-row si-shared"><span class="set-info-icon">●</span><span><strong>Duplicate:</strong> same normalized name and code signing authority; same normalized recipe name; similar name plus weak identity match</span></div><div class="set-info-row si-artifact"><span class="set-info-icon">◆</span><span><strong>Artifact:</strong> same artifact format: dmg</span></div><div class="set-info-row si-keep"><span class="set-info-icon">✓</span><span><strong>Keeper:</strong> has CodeSignatureVerifier; has EndOfCheckPhase; url source; has useful description</span></div></div>
+        
+      </div>
+    </details>
+
+    <details class="card verdict-recommend dup-medium"
+      data-tab="MEDIUM"
+      data-dup="MEDIUM"
+      data-keep="LOW"
+      data-repos="MLBZ521-recipes|joshua-d-miller-recipes"
+      data-search="qgis mlbz521-recipes/qgis/qgis.download.recipe joshua-d-miller-recipes/qgis/qgis.download.recipe">
+      <summary class="card-hd">
+        <span class="expand-arrow">&#9654;</span>
+        <span class="card-app">QGIS</span>
+        <span class="card-meta"><span class="badge badge-conf-medium" title="Duplicate confidence">Dup&nbsp;Medium</span><span class="badge badge-conf-low" title="Keeper confidence">Keep&nbsp;Low</span></span>
+      </summary>
+      <div class="card-body">
+        <div class="match">Matched by: same normalized name and code signing authority; same normalized name and source domain; same normalized recipe name; similar name plus weak identity match</div>
+        <div class="members">
+      <div class="recipe-row">
+        <span class="role-tag role-deprecate">Depr</span>
+        <div class="recipe-info">
+          <div class="recipe-path"><a href="https://github.com/autopkg/MLBZ521-recipes/blob/HEAD/QGIS/QGIS.download.recipe" target="_blank" rel="noopener">MLBZ521-recipes<span class="path-rest">/QGIS/QGIS.download.recipe</span></a></div>
+          <div class="recipe-reason">weaker duplicate</div>
+          <div class="feature-tags"><span class="ftag ftag-pos">CodeSig</span><span class="ftag ftag-pos">EndOfCheck</span><span class="ftag ftag-pos">Channel</span><span class="ftag ftag-neutral">url</span><span class="ftag ftag-neutral">dmg</span></div>
+        </div>
+        <div class="dep-count" title="Dependent recipes">&#8595;1</div>
+      </div>
+      <div class="recipe-row">
+        <span class="role-tag role-keep">Keep</span>
+        <div class="recipe-info">
+          <div class="recipe-path"><a href="https://github.com/autopkg/joshua-d-miller-recipes/blob/HEAD/QGIS/QGIS.download.recipe" target="_blank" rel="noopener">joshua-d-miller-recipes<span class="path-rest">/QGIS/QGIS.download.recipe</span></a></div>
+          <div class="recipe-reason">has CodeSignatureVerifier; has EndOfCheckPhase; has release/channel input; url source</div>
+          <div class="feature-tags"><span class="ftag ftag-pos">CodeSig</span><span class="ftag ftag-pos">EndOfCheck</span><span class="ftag ftag-pos">Channel</span><span class="ftag ftag-neutral">url</span><span class="ftag ftag-neutral">dmg</span></div>
+        </div>
+        <div class="dep-count" title="Dependent recipes">&#8595;3</div>
+      </div></div>
+        <div class="set-info"><div class="set-info-row si-shared"><span class="set-info-icon">●</span><span><strong>Duplicate:</strong> same normalized name and code signing authority; same normalized name and source domain; same normalized recipe name; similar name plus weak identity match</span></div><div class="set-info-row si-artifact"><span class="set-info-icon">◆</span><span><strong>Artifact:</strong> same artifact format: dmg</span></div><div class="set-info-row si-keep"><span class="set-info-icon">✓</span><span><strong>Keeper:</strong> has CodeSignatureVerifier; has EndOfCheckPhase; has release/channel input; url source</span></div></div>
         
       </div>
     </details>
@@ -7829,6 +8051,52 @@ a:hover { text-decoration: underline; }
       data-tab="SKIP"
       data-dup="MEDIUM"
       data-keep="NONE"
+      data-repos="andrewvalentine-recipes|jazzace-recipes|joshua-d-miller-recipes"
+      data-search="nvivo andrewvalentine-recipes/nvivo/nvivo12.download.recipe jazzace-recipes/qsrinternational/nvivo.download.recipe joshua-d-miller-recipes/nvivo/nvivo.download.recipe">
+      <summary class="card-hd">
+        <span class="expand-arrow">&#9654;</span>
+        <span class="card-app">NVivo</span>
+        <span class="card-meta"><span class="badge badge-skip">Skip</span><span class="badge badge-conf-medium" title="Duplicate confidence">Dup&nbsp;Medium</span></span>
+      </summary>
+      <div class="card-body">
+        <div class="match">Matched by: same normalized name and source domain; same normalized recipe name; similar name plus weak identity match</div>
+        <div class="members">
+      <div class="recipe-row">
+        <span class="role-tag role-member">&mdash;</span>
+        <div class="recipe-info">
+          <div class="recipe-path"><a href="https://github.com/autopkg/andrewvalentine-recipes/blob/HEAD/NVivo/NVivo12.download.recipe" target="_blank" rel="noopener">andrewvalentine-recipes<span class="path-rest">/NVivo/NVivo12.download.recipe</span></a></div>
+          
+          <div class="feature-tags"><span class="ftag ftag-pos">EndOfCheck</span><span class="ftag ftag-neutral">url</span><span class="ftag ftag-neutral">dmg</span></div>
+        </div>
+        <div class="dep-count" title="Dependent recipes">&#8595;0</div>
+      </div>
+      <div class="recipe-row">
+        <span class="role-tag role-member">&mdash;</span>
+        <div class="recipe-info">
+          <div class="recipe-path"><a href="https://github.com/autopkg/jazzace-recipes/blob/HEAD/QSRInternational/NVivo.download.recipe" target="_blank" rel="noopener">jazzace-recipes<span class="path-rest">/QSRInternational/NVivo.download.recipe</span></a></div>
+          
+          <div class="feature-tags"><span class="ftag ftag-pos">CodeSig</span><span class="ftag ftag-pos">EndOfCheck</span><span class="ftag ftag-neutral">url</span><span class="ftag ftag-neutral">dmg</span></div>
+        </div>
+        <div class="dep-count" title="Dependent recipes">&#8595;1</div>
+      </div>
+      <div class="recipe-row">
+        <span class="role-tag role-member">&mdash;</span>
+        <div class="recipe-info">
+          <div class="recipe-path"><a href="https://github.com/autopkg/joshua-d-miller-recipes/blob/HEAD/NVivo/NVivo.download.recipe" target="_blank" rel="noopener">joshua-d-miller-recipes<span class="path-rest">/NVivo/NVivo.download.recipe</span></a></div>
+          
+          <div class="feature-tags"><span class="ftag ftag-pos">CodeSig</span><span class="ftag ftag-pos">EndOfCheck</span><span class="ftag ftag-pos">Channel</span><span class="ftag ftag-neutral">url</span><span class="ftag ftag-neutral">dmg</span></div>
+        </div>
+        <div class="dep-count" title="Dependent recipes">&#8595;2</div>
+      </div></div>
+        
+        <div class="banner banner-warn"><strong>Skipped:</strong> These recipes target distinct NVivo versions: andrewvalentine targets NVivo 12 (download URL: NVivo12forMac), joshua-d-miller has separate recipes for NVivo 10, 11, and current, and jazzace targets NVivo 20+ (current with VersionSplitter for major version). They download from version-specific URLs at download.qsrinternational.com. These are distinct version-pinned distributions, not true duplicates.</div>
+      </div>
+    </details>
+
+    <details class="card verdict-skip dup-medium"
+      data-tab="SKIP"
+      data-dup="MEDIUM"
+      data-keep="NONE"
       data-repos="bnpl-recipes|dataJAR-recipes|n8felton-recipes|smithjw-recipes"
       data-search="postman bnpl-recipes/postman/postman.download.recipe datajar-recipes/postman/postman.download.recipe n8felton-recipes/postman/postman.download.recipe smithjw-recipes/postman/postman-universal.download.recipe.yaml">
       <summary class="card-hd">
@@ -8197,6 +8465,43 @@ a:hover { text-decoration: underline; }
           <div class="feature-tags"><span class="ftag ftag-pos">EndOfCheck</span><span class="ftag ftag-pos">Channel</span><span class="ftag ftag-neutral">url</span><span class="ftag ftag-neutral">dmg</span></div>
         </div>
         <div class="dep-count" title="Dependent recipes">&#8595;1</div>
+      </div></div>
+        
+        <div class="banner banner-warn"><strong>Needs review:</strong> different artifact formats: dmg, pkg</div>
+      </div>
+    </details>
+
+    <details class="card verdict-review dup-low"
+      data-tab="REVIEW"
+      data-dup="LOW"
+      data-keep="LOW"
+      data-repos="hansen-m-recipes|joshua-d-miller-recipes"
+      data-search="adobe digital editions hansen-m-recipes/adobe/adobedigitaleditions.download.recipe joshua-d-miller-recipes/adobe/adobedigitaleditions.download.recipe">
+      <summary class="card-hd">
+        <span class="expand-arrow">&#9654;</span>
+        <span class="card-app">Adobe Digital Editions</span>
+        <span class="card-meta"><span class="badge badge-review">Review</span><span class="badge badge-conf-low" title="Duplicate confidence">Dup&nbsp;Low</span><span class="badge badge-conf-low" title="Keeper confidence">Keep&nbsp;Low</span></span>
+      </summary>
+      <div class="card-body">
+        <div class="match">Matched by: same normalized name and code signing authority; same normalized name and source domain; same normalized recipe name; same url source; similar name plus weak identity match</div>
+        <div class="members">
+      <div class="recipe-row">
+        <span class="role-tag role-member">&mdash;</span>
+        <div class="recipe-info">
+          <div class="recipe-path"><a href="https://github.com/autopkg/hansen-m-recipes/blob/HEAD/Adobe/AdobeDigitalEditions.download.recipe" target="_blank" rel="noopener">hansen-m-recipes<span class="path-rest">/Adobe/AdobeDigitalEditions.download.recipe</span></a></div>
+          
+          <div class="feature-tags"><span class="ftag ftag-pos">CodeSig</span><span class="ftag ftag-pos">EndOfCheck</span><span class="ftag ftag-neutral">url</span><span class="ftag ftag-neutral">dmg</span><span class="ftag ftag-neutral">pkg</span></div>
+        </div>
+        <div class="dep-count" title="Dependent recipes">&#8595;2</div>
+      </div>
+      <div class="recipe-row">
+        <span class="role-tag role-member">&mdash;</span>
+        <div class="recipe-info">
+          <div class="recipe-path"><a href="https://github.com/autopkg/joshua-d-miller-recipes/blob/HEAD/Adobe/AdobeDigitalEditions.download.recipe" target="_blank" rel="noopener">joshua-d-miller-recipes<span class="path-rest">/Adobe/AdobeDigitalEditions.download.recipe</span></a></div>
+          
+          <div class="feature-tags"><span class="ftag ftag-pos">CodeSig</span><span class="ftag ftag-pos">EndOfCheck</span><span class="ftag ftag-neutral">url</span><span class="ftag ftag-neutral">dmg</span><span class="ftag ftag-neutral">pkg</span></div>
+        </div>
+        <div class="dep-count" title="Dependent recipes">&#8595;2</div>
       </div></div>
         
         <div class="banner banner-warn"><strong>Needs review:</strong> different artifact formats: dmg, pkg</div>
@@ -9507,43 +9812,6 @@ a:hover { text-decoration: underline; }
       data-tab="REVIEW"
       data-dup="LOW"
       data-keep="LOW"
-      data-repos="dataJAR-recipes|joshua-d-miller-recipes"
-      data-search="fathom datajar-recipes/fathom/fathom.download.recipe joshua-d-miller-recipes/fathom/fathom.download.recipe">
-      <summary class="card-hd">
-        <span class="expand-arrow">&#9654;</span>
-        <span class="card-app">Fathom</span>
-        <span class="card-meta"><span class="badge badge-review">Review</span><span class="badge badge-conf-low" title="Duplicate confidence">Dup&nbsp;Low</span><span class="badge badge-conf-low" title="Keeper confidence">Keep&nbsp;Low</span></span>
-      </summary>
-      <div class="card-body">
-        <div class="match">Matched by: same normalized recipe name</div>
-        <div class="members">
-      <div class="recipe-row">
-        <span class="role-tag role-member">&mdash;</span>
-        <div class="recipe-info">
-          <div class="recipe-path"><a href="https://github.com/autopkg/dataJAR-recipes/blob/HEAD/Fathom/Fathom.download.recipe" target="_blank" rel="noopener">dataJAR-recipes<span class="path-rest">/Fathom/Fathom.download.recipe</span></a></div>
-          
-          <div class="feature-tags"><span class="ftag ftag-pos">CodeSig</span><span class="ftag ftag-pos">EndOfCheck</span><span class="ftag ftag-pos">Multi-arch</span><span class="ftag ftag-neutral">url</span><span class="ftag ftag-neutral">dmg</span></div>
-        </div>
-        <div class="dep-count" title="Dependent recipes">&#8595;2</div>
-      </div>
-      <div class="recipe-row">
-        <span class="role-tag role-member">&mdash;</span>
-        <div class="recipe-info">
-          <div class="recipe-path"><a href="https://github.com/autopkg/joshua-d-miller-recipes/blob/HEAD/Fathom/Fathom.download.recipe" target="_blank" rel="noopener">joshua-d-miller-recipes<span class="path-rest">/Fathom/Fathom.download.recipe</span></a></div>
-          
-          <div class="feature-tags"><span class="ftag ftag-pos">CodeSig</span><span class="ftag ftag-pos">EndOfCheck</span><span class="ftag ftag-neutral">url</span><span class="ftag ftag-neutral">dmg</span><span class="ftag ftag-neutral">zip</span></div>
-        </div>
-        <div class="dep-count" title="Dependent recipes">&#8595;1</div>
-      </div></div>
-        
-        <div class="banner banner-warn"><strong>Needs review:</strong> different artifact formats: dmg, zip</div>
-      </div>
-    </details>
-
-    <details class="card verdict-review dup-low"
-      data-tab="REVIEW"
-      data-dup="LOW"
-      data-keep="LOW"
       data-repos="hansen-m-recipes|jleggat-recipes"
       data-search="fetch hansen-m-recipes/fetch/fetch.download.recipe jleggat-recipes/fetch/fetch.download.recipe">
       <summary class="card-hd">
@@ -10421,6 +10689,43 @@ a:hover { text-decoration: underline; }
       data-tab="REVIEW"
       data-dup="LOW"
       data-keep="LOW"
+      data-repos="joshua-d-miller-recipes|smithjw-recipes"
+      data-search="logi options+ joshua-d-miller-recipes/logitech/logioptionsplus.download.recipe smithjw-recipes/logitech/logi_options_plus.download.recipe.yaml">
+      <summary class="card-hd">
+        <span class="expand-arrow">&#9654;</span>
+        <span class="card-app">Logi Options+</span>
+        <span class="card-meta"><span class="badge badge-review">Review</span><span class="badge badge-conf-low" title="Duplicate confidence">Dup&nbsp;Low</span><span class="badge badge-conf-low" title="Keeper confidence">Keep&nbsp;Low</span></span>
+      </summary>
+      <div class="card-body">
+        <div class="match">Matched by: same normalized recipe name</div>
+        <div class="members">
+      <div class="recipe-row">
+        <span class="role-tag role-member">&mdash;</span>
+        <div class="recipe-info">
+          <div class="recipe-path"><a href="https://github.com/autopkg/joshua-d-miller-recipes/blob/HEAD/Logitech/LogiOptionsPlus.download.recipe" target="_blank" rel="noopener">joshua-d-miller-recipes<span class="path-rest">/Logitech/LogiOptionsPlus.download.recipe</span></a></div>
+          
+          <div class="feature-tags"><span class="ftag ftag-pos">CodeSig</span><span class="ftag ftag-pos">EndOfCheck</span><span class="ftag ftag-neutral">url</span><span class="ftag ftag-neutral">zip</span></div>
+        </div>
+        <div class="dep-count" title="Dependent recipes">&#8595;1</div>
+      </div>
+      <div class="recipe-row">
+        <span class="role-tag role-member">&mdash;</span>
+        <div class="recipe-info">
+          <div class="recipe-path"><a href="https://github.com/autopkg/smithjw-recipes/blob/HEAD/Logitech/Logi_Options_Plus.download.recipe.yaml" target="_blank" rel="noopener">smithjw-recipes<span class="path-rest">/Logitech/Logi_Options_Plus.download.recipe.yaml</span></a></div>
+          
+          <div class="feature-tags"><span class="ftag ftag-pos">CodeSig</span><span class="ftag ftag-pos">EndOfCheck</span><span class="ftag ftag-neutral">zip</span></div>
+        </div>
+        <div class="dep-count" title="Dependent recipes">&#8595;1</div>
+      </div></div>
+        
+        <div class="banner banner-warn"><strong>Needs review:</strong> low duplicate confidence; needs qualitative review</div>
+      </div>
+    </details>
+
+    <details class="card verdict-review dup-low"
+      data-tab="REVIEW"
+      data-dup="LOW"
+      data-keep="LOW"
       data-repos="gmarnin-recipes|neilmartin83-recipes"
       data-search="logitech control center gmarnin-recipes/logitech/logitechcontrolcenter.download.recipe neilmartin83-recipes/logitech/logitech camera settings.download.recipe.yaml">
       <summary class="card-hd">
@@ -10451,6 +10756,43 @@ a:hover { text-decoration: underline; }
       </div></div>
         
         <div class="banner banner-warn"><strong>Needs review:</strong> possible mis-grouped recipe: Logitech/Logitech Camera Settings.download.recipe.yaml name does not match its NAME</div>
+      </div>
+    </details>
+
+    <details class="card verdict-review dup-low"
+      data-tab="REVIEW"
+      data-dup="LOW"
+      data-keep="LOW"
+      data-repos="andrewvalentine-recipes|davidbpirie-recipes"
+      data-search="loopdown andrewvalentine-recipes/loopdown/loopdown.download.recipe.yaml davidbpirie-recipes/carl ashley/loopdown.download.recipe.yaml">
+      <summary class="card-hd">
+        <span class="expand-arrow">&#9654;</span>
+        <span class="card-app">Loopdown</span>
+        <span class="card-meta"><span class="badge badge-review">Review</span><span class="badge badge-conf-low" title="Duplicate confidence">Dup&nbsp;Low</span><span class="badge badge-conf-low" title="Keeper confidence">Keep&nbsp;Low</span></span>
+      </summary>
+      <div class="card-body">
+        <div class="match">Matched by: same normalized recipe name</div>
+        <div class="members">
+      <div class="recipe-row">
+        <span class="role-tag role-member">&mdash;</span>
+        <div class="recipe-info">
+          <div class="recipe-path"><a href="https://github.com/autopkg/andrewvalentine-recipes/blob/HEAD/loopdown/loopdown.download.recipe.yaml" target="_blank" rel="noopener">andrewvalentine-recipes<span class="path-rest">/loopdown/loopdown.download.recipe.yaml</span></a></div>
+          
+          <div class="feature-tags"><span class="ftag ftag-pos">EndOfCheck</span><span class="ftag ftag-neutral">url</span><span class="ftag ftag-neutral">zip</span></div>
+        </div>
+        <div class="dep-count" title="Dependent recipes">&#8595;1</div>
+      </div>
+      <div class="recipe-row">
+        <span class="role-tag role-member">&mdash;</span>
+        <div class="recipe-info">
+          <div class="recipe-path"><a href="https://github.com/autopkg/davidbpirie-recipes/blob/HEAD/Carl Ashley/Loopdown.download.recipe.yaml" target="_blank" rel="noopener">davidbpirie-recipes<span class="path-rest">/Carl Ashley/Loopdown.download.recipe.yaml</span></a></div>
+          
+          <div class="feature-tags"><span class="ftag ftag-pos">EndOfCheck</span><span class="ftag ftag-neutral">github</span><span class="ftag ftag-neutral">zip</span></div>
+        </div>
+        <div class="dep-count" title="Dependent recipes">&#8595;1</div>
+      </div></div>
+        
+        <div class="banner banner-warn"><strong>Needs review:</strong> low duplicate confidence; needs qualitative review</div>
       </div>
     </details>
 
@@ -10521,7 +10863,7 @@ a:hover { text-decoration: underline; }
           
           <div class="feature-tags"><span class="ftag ftag-pos">CodeSig</span><span class="ftag ftag-pos">EndOfCheck</span><span class="ftag ftag-neutral">url</span><span class="ftag ftag-neutral">dmg</span></div>
         </div>
-        <div class="dep-count" title="Dependent recipes">&#8595;1</div>
+        <div class="dep-count" title="Dependent recipes">&#8595;2</div>
       </div></div>
         
         <div class="banner banner-warn"><strong>Needs review:</strong> low duplicate confidence; needs qualitative review</div>
@@ -10562,43 +10904,6 @@ a:hover { text-decoration: underline; }
       </div></div>
         
         <div class="banner banner-warn"><strong>Needs review:</strong> different artifact formats: tbz2, zip</div>
-      </div>
-    </details>
-
-    <details class="card verdict-review dup-low"
-      data-tab="REVIEW"
-      data-dup="LOW"
-      data-keep="LOW"
-      data-repos="ahousseini-recipes|joshua-d-miller-recipes"
-      data-search="mblock ahousseini-recipes/mblock/mblock.download.recipe joshua-d-miller-recipes/makeblock/mblock.download.recipe">
-      <summary class="card-hd">
-        <span class="expand-arrow">&#9654;</span>
-        <span class="card-app">mBlock</span>
-        <span class="card-meta"><span class="badge badge-review">Review</span><span class="badge badge-conf-low" title="Duplicate confidence">Dup&nbsp;Low</span><span class="badge badge-conf-low" title="Keeper confidence">Keep&nbsp;Low</span></span>
-      </summary>
-      <div class="card-body">
-        <div class="match">Matched by: same normalized name and source domain; same normalized recipe name; similar name plus weak identity match</div>
-        <div class="members">
-      <div class="recipe-row">
-        <span class="role-tag role-member">&mdash;</span>
-        <div class="recipe-info">
-          <div class="recipe-path"><a href="https://github.com/autopkg/ahousseini-recipes/blob/HEAD/mBlock/mBlock.download.recipe" target="_blank" rel="noopener">ahousseini-recipes<span class="path-rest">/mBlock/mBlock.download.recipe</span></a></div>
-          
-          <div class="feature-tags"><span class="ftag ftag-pos">CodeSig</span><span class="ftag ftag-pos">EndOfCheck</span><span class="ftag ftag-pos">Multi-arch</span><span class="ftag ftag-neutral">url</span><span class="ftag ftag-neutral">dmg</span></div>
-        </div>
-        <div class="dep-count" title="Dependent recipes">&#8595;1</div>
-      </div>
-      <div class="recipe-row">
-        <span class="role-tag role-member">&mdash;</span>
-        <div class="recipe-info">
-          <div class="recipe-path"><a href="https://github.com/autopkg/joshua-d-miller-recipes/blob/HEAD/makeblock/mBlock.download.recipe" target="_blank" rel="noopener">joshua-d-miller-recipes<span class="path-rest">/makeblock/mBlock.download.recipe</span></a></div>
-          
-          <div class="feature-tags"><span class="ftag ftag-pos">CodeSig</span><span class="ftag ftag-pos">EndOfCheck</span><span class="ftag ftag-neutral">url</span><span class="ftag ftag-neutral">pkg</span></div>
-        </div>
-        <div class="dep-count" title="Dependent recipes">&#8595;1</div>
-      </div></div>
-        
-        <div class="banner banner-warn"><strong>Needs review:</strong> different artifact formats: dmg, pkg</div>
       </div>
     </details>
 
@@ -11114,6 +11419,43 @@ a:hover { text-decoration: underline; }
       data-tab="REVIEW"
       data-dup="LOW"
       data-keep="LOW"
+      data-repos="aanklewicz-recipes|joshua-d-miller-recipes"
+      data-search="prezi video aanklewicz-recipes/prezivideo/prezi video.download.recipe joshua-d-miller-recipes/prezi/prezi.download.recipe">
+      <summary class="card-hd">
+        <span class="expand-arrow">&#9654;</span>
+        <span class="card-app">Prezi Video</span>
+        <span class="card-meta"><span class="badge badge-review">Review</span><span class="badge badge-conf-low" title="Duplicate confidence">Dup&nbsp;Low</span><span class="badge badge-conf-low" title="Keeper confidence">Keep&nbsp;Low</span></span>
+      </summary>
+      <div class="card-body">
+        <div class="match">Matched by: same normalized name and code signing authority; same normalized name and source domain; same normalized recipe name; same sparkle source; similar name plus weak identity match</div>
+        <div class="members">
+      <div class="recipe-row">
+        <span class="role-tag role-member">&mdash;</span>
+        <div class="recipe-info">
+          <div class="recipe-path"><a href="https://github.com/autopkg/aanklewicz-recipes/blob/HEAD/PreziVideo/Prezi Video.download.recipe" target="_blank" rel="noopener">aanklewicz-recipes<span class="path-rest">/PreziVideo/Prezi Video.download.recipe</span></a></div>
+          
+          <div class="feature-tags"><span class="ftag ftag-pos">CodeSig</span><span class="ftag ftag-pos">EndOfCheck</span><span class="ftag ftag-neutral">sparkle</span><span class="ftag ftag-neutral">dmg</span><span class="ftag ftag-neutral">pkg</span></div>
+        </div>
+        <div class="dep-count" title="Dependent recipes">&#8595;1</div>
+      </div>
+      <div class="recipe-row">
+        <span class="role-tag role-member">&mdash;</span>
+        <div class="recipe-info">
+          <div class="recipe-path"><a href="https://github.com/autopkg/joshua-d-miller-recipes/blob/HEAD/Prezi/Prezi.download.recipe" target="_blank" rel="noopener">joshua-d-miller-recipes<span class="path-rest">/Prezi/Prezi.download.recipe</span></a></div>
+          
+          <div class="feature-tags"><span class="ftag ftag-pos">CodeSig</span><span class="ftag ftag-pos">EndOfCheck</span><span class="ftag ftag-neutral">sparkle</span><span class="ftag ftag-neutral">pkg</span><span class="ftag ftag-neutral">zip</span></div>
+        </div>
+        <div class="dep-count" title="Dependent recipes">&#8595;3</div>
+      </div></div>
+        
+        <div class="banner banner-warn"><strong>Needs review:</strong> different artifact formats: dmg, pkg, zip</div>
+      </div>
+    </details>
+
+    <details class="card verdict-review dup-low"
+      data-tab="REVIEW"
+      data-dup="LOW"
+      data-keep="LOW"
       data-repos="dataJAR-recipes|erikng-recipes|patgmac-recipes"
       data-search="prismaaccessbrowser datajar-recipes/prisma access browser/prisma access browser.download.recipe erikng-recipes/paloaltonetworks/prismaaccessbrowser.download.recipe patgmac-recipes/paloaltonetworks/prismaaccessbrowserpkg.download.recipe">
       <summary class="card-hd">
@@ -11338,43 +11680,6 @@ a:hover { text-decoration: underline; }
       </div></div>
         
         <div class="banner banner-warn"><strong>Needs review:</strong> different artifact formats: dmg, zip</div>
-      </div>
-    </details>
-
-    <details class="card verdict-review dup-low"
-      data-tab="REVIEW"
-      data-dup="LOW"
-      data-keep="LOW"
-      data-repos="dataJAR-recipes|peshay-recipes"
-      data-search="reikey datajar-recipes/reikey/reikey.download.recipe peshay-recipes/objective-see/reikey.download.recipe">
-      <summary class="card-hd">
-        <span class="expand-arrow">&#9654;</span>
-        <span class="card-app">ReiKey</span>
-        <span class="card-meta"><span class="badge badge-review">Review</span><span class="badge badge-conf-low" title="Duplicate confidence">Dup&nbsp;Low</span><span class="badge badge-conf-low" title="Keeper confidence">Keep&nbsp;Low</span></span>
-      </summary>
-      <div class="card-body">
-        <div class="match">Matched by: same normalized recipe name</div>
-        <div class="members">
-      <div class="recipe-row">
-        <span class="role-tag role-member">&mdash;</span>
-        <div class="recipe-info">
-          <div class="recipe-path"><a href="https://github.com/autopkg/dataJAR-recipes/blob/HEAD/ReiKey/ReiKey.download.recipe" target="_blank" rel="noopener">dataJAR-recipes<span class="path-rest">/ReiKey/ReiKey.download.recipe</span></a></div>
-          
-          <div class="feature-tags"><span class="ftag ftag-pos">CodeSig</span><span class="ftag ftag-pos">EndOfCheck</span><span class="ftag ftag-neutral">url</span><span class="ftag ftag-neutral">zip</span></div>
-        </div>
-        <div class="dep-count" title="Dependent recipes">&#8595;2</div>
-      </div>
-      <div class="recipe-row">
-        <span class="role-tag role-member">&mdash;</span>
-        <div class="recipe-info">
-          <div class="recipe-path"><a href="https://github.com/autopkg/peshay-recipes/blob/HEAD/Objective-See/ReiKey.download.recipe" target="_blank" rel="noopener">peshay-recipes<span class="path-rest">/Objective-See/ReiKey.download.recipe</span></a></div>
-          
-          <div class="feature-tags"><span class="ftag ftag-pos">CodeSig</span><span class="ftag ftag-pos">EndOfCheck</span><span class="ftag ftag-neutral">url</span><span class="ftag ftag-neutral">zip</span></div>
-        </div>
-        <div class="dep-count" title="Dependent recipes">&#8595;2</div>
-      </div></div>
-        
-        <div class="banner banner-warn"><strong>Needs review:</strong> low duplicate confidence; needs qualitative review</div>
       </div>
     </details>
 
@@ -11652,6 +11957,43 @@ a:hover { text-decoration: underline; }
       </div></div>
         
         <div class="banner banner-warn"><strong>Needs review:</strong> different artifact formats: pkg, zip</div>
+      </div>
+    </details>
+
+    <details class="card verdict-review dup-low"
+      data-tab="REVIEW"
+      data-dup="LOW"
+      data-keep="LOW"
+      data-repos="ahousseini-recipes|joshua-d-miller-recipes"
+      data-search="silhouette studio ahousseini-recipes/silhouettestudio/silhouettestudio.download.recipe joshua-d-miller-recipes/silhouette/silhouettestudio.download.recipe">
+      <summary class="card-hd">
+        <span class="expand-arrow">&#9654;</span>
+        <span class="card-app">Silhouette Studio</span>
+        <span class="card-meta"><span class="badge badge-review">Review</span><span class="badge badge-conf-low" title="Duplicate confidence">Dup&nbsp;Low</span><span class="badge badge-conf-low" title="Keeper confidence">Keep&nbsp;Low</span></span>
+      </summary>
+      <div class="card-body">
+        <div class="match">Matched by: same normalized recipe name</div>
+        <div class="members">
+      <div class="recipe-row">
+        <span class="role-tag role-member">&mdash;</span>
+        <div class="recipe-info">
+          <div class="recipe-path"><a href="https://github.com/autopkg/ahousseini-recipes/blob/HEAD/SilhouetteStudio/SilhouetteStudio.download.recipe" target="_blank" rel="noopener">ahousseini-recipes<span class="path-rest">/SilhouetteStudio/SilhouetteStudio.download.recipe</span></a></div>
+          
+          <div class="feature-tags"><span class="ftag ftag-pos">CodeSig</span><span class="ftag ftag-pos">EndOfCheck</span><span class="ftag ftag-neutral">dmg</span></div>
+        </div>
+        <div class="dep-count" title="Dependent recipes">&#8595;1</div>
+      </div>
+      <div class="recipe-row">
+        <span class="role-tag role-member">&mdash;</span>
+        <div class="recipe-info">
+          <div class="recipe-path"><a href="https://github.com/autopkg/joshua-d-miller-recipes/blob/HEAD/Silhouette/SilhouetteStudio.download.recipe" target="_blank" rel="noopener">joshua-d-miller-recipes<span class="path-rest">/Silhouette/SilhouetteStudio.download.recipe</span></a></div>
+          
+          <div class="feature-tags"><span class="ftag ftag-pos">CodeSig</span><span class="ftag ftag-pos">EndOfCheck</span><span class="ftag ftag-neutral">url</span><span class="ftag ftag-neutral">dmg</span></div>
+        </div>
+        <div class="dep-count" title="Dependent recipes">&#8595;2</div>
+      </div></div>
+        
+        <div class="banner banner-warn"><strong>Needs review:</strong> low duplicate confidence; needs qualitative review</div>
       </div>
     </details>
 
@@ -11965,6 +12307,43 @@ a:hover { text-decoration: underline; }
       </div></div>
         
         <div class="banner banner-warn"><strong>Needs review:</strong> low duplicate confidence; needs qualitative review</div>
+      </div>
+    </details>
+
+    <details class="card verdict-review dup-low"
+      data-tab="REVIEW"
+      data-dup="LOW"
+      data-keep="LOW"
+      data-repos="joshua-d-miller-recipes|peetinc-recipes"
+      data-search="splashtop streamer joshua-d-miller-recipes/splashtop/splashtopstreamer.download.recipe peetinc-recipes/splashtopstreamer/splashtopstreamer.download.recipe">
+      <summary class="card-hd">
+        <span class="expand-arrow">&#9654;</span>
+        <span class="card-app">Splashtop Streamer</span>
+        <span class="card-meta"><span class="badge badge-review">Review</span><span class="badge badge-conf-low" title="Duplicate confidence">Dup&nbsp;Low</span><span class="badge badge-conf-low" title="Keeper confidence">Keep&nbsp;Low</span></span>
+      </summary>
+      <div class="card-body">
+        <div class="match">Matched by: same normalized name and code signing authority; same normalized name and source domain; same normalized recipe name; same url source; similar name plus weak identity match</div>
+        <div class="members">
+      <div class="recipe-row">
+        <span class="role-tag role-member">&mdash;</span>
+        <div class="recipe-info">
+          <div class="recipe-path"><a href="https://github.com/autopkg/joshua-d-miller-recipes/blob/HEAD/Splashtop/SplashtopStreamer.download.recipe" target="_blank" rel="noopener">joshua-d-miller-recipes<span class="path-rest">/Splashtop/SplashtopStreamer.download.recipe</span></a></div>
+          
+          <div class="feature-tags"><span class="ftag ftag-pos">CodeSig</span><span class="ftag ftag-pos">EndOfCheck</span><span class="ftag ftag-neutral">url</span><span class="ftag ftag-neutral">dmg</span><span class="ftag ftag-neutral">pkg</span></div>
+        </div>
+        <div class="dep-count" title="Dependent recipes">&#8595;2</div>
+      </div>
+      <div class="recipe-row">
+        <span class="role-tag role-member">&mdash;</span>
+        <div class="recipe-info">
+          <div class="recipe-path"><a href="https://github.com/autopkg/peetinc-recipes/blob/HEAD/SplashtopStreamer/SplashtopStreamer.download.recipe" target="_blank" rel="noopener">peetinc-recipes<span class="path-rest">/SplashtopStreamer/SplashtopStreamer.download.recipe</span></a></div>
+          
+          <div class="feature-tags"><span class="ftag ftag-pos">CodeSig</span><span class="ftag ftag-pos">EndOfCheck</span><span class="ftag ftag-neutral">url</span><span class="ftag ftag-neutral">dmg</span><span class="ftag ftag-neutral">pkg</span></div>
+        </div>
+        <div class="dep-count" title="Dependent recipes">&#8595;2</div>
+      </div></div>
+        
+        <div class="banner banner-warn"><strong>Needs review:</strong> different artifact formats: dmg, pkg</div>
       </div>
     </details>
 
@@ -12698,9 +13077,9 @@ a:hover { text-decoration: underline; }
         <div class="recipe-info">
           <div class="recipe-path"><a href="https://github.com/autopkg/joshua-d-miller-recipes/blob/HEAD/Viber/Viber.download.recipe" target="_blank" rel="noopener">joshua-d-miller-recipes<span class="path-rest">/Viber/Viber.download.recipe</span></a></div>
           
-          <div class="feature-tags"><span class="ftag ftag-pos">EndOfCheck</span><span class="ftag ftag-neutral">url</span><span class="ftag ftag-neutral">dmg</span></div>
+          <div class="feature-tags"><span class="ftag ftag-pos">CodeSig</span><span class="ftag ftag-pos">EndOfCheck</span><span class="ftag ftag-neutral">url</span><span class="ftag ftag-neutral">dmg</span></div>
         </div>
-        <div class="dep-count" title="Dependent recipes">&#8595;1</div>
+        <div class="dep-count" title="Dependent recipes">&#8595;2</div>
       </div>
       <div class="recipe-row">
         <span class="role-tag role-member">&mdash;</span>
@@ -14294,7 +14673,7 @@ a:hover { text-decoration: underline; }
 </div>
 
 <div class="footer">
-  Scanned 4750 download recipes out of 19518 recipe files.
+  Scanned 4762 download recipes out of 19591 recipe files.
   Recommendations are AI-free and deterministic, intended as a basis for human review.
   Always read the actual recipes before acting on any recommendation.
 </div>

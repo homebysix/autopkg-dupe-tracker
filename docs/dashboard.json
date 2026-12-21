@@ -647,6 +647,165 @@
       "verdict": "recommend"
     },
     {
+      "app_name": "Audacity",
+      "criteria": [
+        {
+          "key": "codesig",
+          "label": "CodeSignatureVerifier"
+        },
+        {
+          "key": "endofcheck",
+          "label": "EndOfCheckPhase"
+        },
+        {
+          "key": "source",
+          "label": "Source resilience"
+        },
+        {
+          "key": "arch",
+          "label": "Architecture support"
+        },
+        {
+          "key": "release",
+          "label": "Release/channel support"
+        },
+        {
+          "key": "history",
+          "label": "First commit tiebreaker"
+        }
+      ],
+      "deprecate": [
+        {
+          "dependent_count": 2,
+          "reason": "weaker duplicate",
+          "rel_path": "Audacity/Audacity.download.recipe",
+          "repo": "joshua-d-miller-recipes",
+          "score": 9.1
+        }
+      ],
+      "deprecation_message": "Consider switching to Audacity recipes in the dataJAR-recipes repo. This recipe is deprecated and will be removed in the future.",
+      "duplicate_confidence": "HIGH",
+      "id": "c63322b1a2c5",
+      "keep": [
+        {
+          "reason": "has CodeSignatureVerifier; has EndOfCheckPhase; has architecture input; github source",
+          "rel_path": "Audacity/Audacity.download.recipe",
+          "repo": "dataJAR-recipes",
+          "score": 10.85
+        }
+      ],
+      "keeper_confidence": "MEDIUM",
+      "match_reasons": [
+        "same github source",
+        "same normalized name and source domain",
+        "same normalized recipe name",
+        "similar name plus weak identity match"
+      ],
+      "member_count": 2,
+      "members": [
+        {
+          "artifact_formats": [
+            "dmg"
+          ],
+          "codesig_authorities": [
+            "identifier \"org.audacityteam.audacity\" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = \"6EPAF2X3PR\""
+          ],
+          "dependent_count": 3,
+          "dependent_repos": [
+            "ahousseini-recipes",
+            "almenscorner-recipes",
+            "dataJAR-recipes"
+          ],
+          "description": "Downloads the latest version of Audacity.\n\nSet the ARCHITECTURE variable to \"x86_64\" for Intel\n\nSet the ARCHITECTURE variable to \"arm64\" for Apple Silicone\n\nSet the ARCHITECTURE variable to \"universal\" for universal\n\nSet PRERELEASE to a non-empty string to download prereleases, either\nvia Input in an override or via the -k option,\ni.e.: `-k PRERELEASE=yes`",
+          "display_name": "Audacity",
+          "first_commit": "2019-03-17T22:18:56Z",
+          "has_arch_var": true,
+          "has_codesig": true,
+          "has_endofcheck": true,
+          "has_release_var": false,
+          "identifier": "com.github.dataJAR-recipes.download.Audacity",
+          "input_vars": [
+            "ARCHITECTURE",
+            "NAME",
+            "PRERELEASE"
+          ],
+          "name_key": "audacity",
+          "parent_recipe": "",
+          "processors": [
+            "GitHubReleasesInfoProvider",
+            "URLDownloader",
+            "EndOfCheckPhase",
+            "CodeSignatureVerifier"
+          ],
+          "rel_path": "Audacity/Audacity.download.recipe",
+          "repo": "dataJAR-recipes",
+          "skip_reason": null,
+          "source_domain": "github.com",
+          "source_key": "audacity/audacity",
+          "source_type": "github"
+        },
+        {
+          "artifact_formats": [
+            "dmg"
+          ],
+          "codesig_authorities": [
+            "identifier \"org.audacityteam.audacity4\" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = \"6EPAF2X3PR\""
+          ],
+          "dependent_count": 2,
+          "dependent_repos": [
+            "joshua-d-miller-recipes"
+          ],
+          "description": "Downloads the latest universal Audacity from GitHub.",
+          "display_name": "Audacity",
+          "first_commit": "2021-05-26T08:25:42-04:00",
+          "has_arch_var": false,
+          "has_codesig": true,
+          "has_endofcheck": true,
+          "has_release_var": false,
+          "identifier": "com.github.joshua-d-miller.autopkg.download.audacity",
+          "input_vars": [
+            "NAME"
+          ],
+          "name_key": "audacity",
+          "parent_recipe": "",
+          "processors": [
+            "GitHubReleasesInfoProvider",
+            "URLDownloader",
+            "EndOfCheckPhase",
+            "CodeSignatureVerifier"
+          ],
+          "rel_path": "Audacity/Audacity.download.recipe",
+          "repo": "joshua-d-miller-recipes",
+          "skip_reason": null,
+          "source_domain": "github.com",
+          "source_key": "audacity/audacity",
+          "source_type": "github"
+        }
+      ],
+      "rationale": [
+        {
+          "category": "duplicate",
+          "text": "same github source; same normalized name and source domain; same normalized recipe name; similar name plus weak identity match"
+        },
+        {
+          "category": "artifact",
+          "text": "same artifact format: dmg"
+        },
+        {
+          "category": "keeper",
+          "text": "has CodeSignatureVerifier; has EndOfCheckPhase; has architecture input; github source"
+        }
+      ],
+      "substitutability": {
+        "compatible_artifact": true,
+        "notes": [
+          "same artifact format: dmg"
+        ],
+        "same_product": true
+      },
+      "verdict": "recommend"
+    },
+    {
       "app_name": "Bruno",
       "criteria": [
         {
@@ -1832,6 +1991,170 @@
         {
           "category": "keeper",
           "text": "has CodeSignatureVerifier; has EndOfCheckPhase; has architecture input; github source"
+        }
+      ],
+      "substitutability": {
+        "compatible_artifact": true,
+        "notes": [
+          "same artifact format: dmg"
+        ],
+        "same_product": true
+      },
+      "verdict": "recommend"
+    },
+    {
+      "app_name": "MySQLWorkbench",
+      "criteria": [
+        {
+          "key": "codesig",
+          "label": "CodeSignatureVerifier"
+        },
+        {
+          "key": "endofcheck",
+          "label": "EndOfCheckPhase"
+        },
+        {
+          "key": "source",
+          "label": "Source resilience"
+        },
+        {
+          "key": "arch",
+          "label": "Architecture support"
+        },
+        {
+          "key": "release",
+          "label": "Release/channel support"
+        },
+        {
+          "key": "history",
+          "label": "First commit tiebreaker"
+        }
+      ],
+      "deprecate": [
+        {
+          "dependent_count": 1,
+          "reason": "weaker duplicate",
+          "rel_path": "MySQL/MySQLWorkbench.download.recipe.yaml",
+          "repo": "smithjw-recipes",
+          "score": 7.25
+        }
+      ],
+      "deprecation_message": "Consider switching to MySQLWorkbench recipes in the homebysix-recipes repo. This recipe is deprecated and will be removed in the future.",
+      "duplicate_confidence": "HIGH",
+      "id": "93fdba024ae8",
+      "keep": [
+        {
+          "reason": "has CodeSignatureVerifier; has EndOfCheckPhase; has architecture input; url source",
+          "rel_path": "MySQLWorkbench/MySQLWorkbench.download.recipe",
+          "repo": "homebysix-recipes",
+          "score": 9.6
+        }
+      ],
+      "keeper_confidence": "MEDIUM",
+      "match_reasons": [
+        "same normalized name and source domain",
+        "same normalized recipe name",
+        "same url source",
+        "similar name plus weak identity match"
+      ],
+      "member_count": 2,
+      "members": [
+        {
+          "artifact_formats": [
+            "dmg"
+          ],
+          "codesig_authorities": [
+            "identifier \"com.oracle.mysqlworkbench\" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = VB5E2TV963"
+          ],
+          "dependent_count": 4,
+          "dependent_repos": [
+            "almenscorner-recipes",
+            "homebysix-recipes",
+            "peshay-recipes"
+          ],
+          "description": "Downloads the latest version of MySQLWorkbench.\n\nStarting with version 26.7.0, MySQL Workbench is only available for Apple Silicon (arm64). Intel (x86_64) downloads are no longer offered.\n",
+          "display_name": "MySQLWorkbench",
+          "first_commit": "2021-04-18T17:25:05-07:00",
+          "has_arch_var": true,
+          "has_codesig": true,
+          "has_endofcheck": true,
+          "has_release_var": false,
+          "identifier": "com.github.homebysix.download.MySQLWorkbench",
+          "input_vars": [
+            "ARCH",
+            "NAME"
+          ],
+          "name_key": "mysqlworkbench",
+          "parent_recipe": "",
+          "processors": [
+            "URLTextSearcher",
+            "URLDownloader",
+            "EndOfCheckPhase",
+            "CodeSignatureVerifier"
+          ],
+          "rel_path": "MySQLWorkbench/MySQLWorkbench.download.recipe",
+          "repo": "homebysix-recipes",
+          "skip_reason": null,
+          "source_domain": "dev.mysql.com",
+          "source_key": "dev.mysql.com/downloads/workbench",
+          "source_type": "url"
+        },
+        {
+          "artifact_formats": [
+            "dmg"
+          ],
+          "codesig_authorities": [
+            "identifier \"com.oracle.workbench.MySQLWorkbench\" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = VB5E2TV963"
+          ],
+          "dependent_count": 1,
+          "dependent_repos": [
+            "smithjw-recipes"
+          ],
+          "description": "Downloads the latest version of MySQL Workbench for macOS. Downloads both the ARM and Intel builds.",
+          "display_name": "MySQLWorkbench",
+          "first_commit": "2026-06-05T17:05:34+10:00",
+          "has_arch_var": false,
+          "has_codesig": true,
+          "has_endofcheck": true,
+          "has_release_var": false,
+          "identifier": "com.github.smithjw.download.MySQLWorkbench",
+          "input_vars": [
+            "BYPASS_STOP_PROCESSING_IF_DOWNLOAD_UNCHANGED",
+            "DOWNLOAD_MISSING_FILE",
+            "NAME",
+            "SOFTWARE_TITLE"
+          ],
+          "name_key": "mysqlworkbench",
+          "parent_recipe": "",
+          "processors": [
+            "URLTextSearcher",
+            "URLDownloaderPython",
+            "URLDownloaderPython",
+            "EndOfCheckPhase",
+            "StopProcessingIf",
+            "CodeSignatureVerifier",
+            "CodeSignatureVerifier"
+          ],
+          "rel_path": "MySQL/MySQLWorkbench.download.recipe.yaml",
+          "repo": "smithjw-recipes",
+          "skip_reason": null,
+          "source_domain": "dev.mysql.com",
+          "source_key": "dev.mysql.com/downloads/workbench",
+          "source_type": "url"
+        }
+      ],
+      "rationale": [
+        {
+          "category": "duplicate",
+          "text": "same normalized name and source domain; same normalized recipe name; same url source; similar name plus weak identity match"
+        },
+        {
+          "category": "artifact",
+          "text": "same artifact format: dmg"
+        },
+        {
+          "category": "keeper",
+          "text": "has CodeSignatureVerifier; has EndOfCheckPhase; has architecture input; url source"
         }
       ],
       "substitutability": {
@@ -4152,6 +4475,159 @@
       "verdict": "recommend"
     },
     {
+      "app_name": "Box Edit",
+      "criteria": [
+        {
+          "key": "codesig",
+          "label": "CodeSignatureVerifier"
+        },
+        {
+          "key": "endofcheck",
+          "label": "EndOfCheckPhase"
+        },
+        {
+          "key": "source",
+          "label": "Source resilience"
+        },
+        {
+          "key": "arch",
+          "label": "Architecture support"
+        },
+        {
+          "key": "release",
+          "label": "Release/channel support"
+        },
+        {
+          "key": "history",
+          "label": "First commit tiebreaker"
+        }
+      ],
+      "deprecate": [
+        {
+          "dependent_count": 1,
+          "reason": "weaker duplicate",
+          "rel_path": "Box/BoxEdit.download.recipe",
+          "repo": "joshua-d-miller-recipes",
+          "score": 7.35
+        }
+      ],
+      "deprecation_message": "Consider switching to Box Edit recipes in the hansen-m-recipes repo. This recipe is deprecated and will be removed in the future.",
+      "duplicate_confidence": "HIGH",
+      "id": "1261e1c3a71c",
+      "keep": [
+        {
+          "reason": "has CodeSignatureVerifier; has EndOfCheckPhase; url source; has useful description",
+          "rel_path": "Box/BoxEdit.download.recipe",
+          "repo": "hansen-m-recipes",
+          "score": 7.1
+        }
+      ],
+      "keeper_confidence": "LOW",
+      "match_reasons": [
+        "same normalized name and source domain",
+        "same normalized recipe name",
+        "same url source",
+        "similar name plus weak identity match"
+      ],
+      "member_count": 2,
+      "members": [
+        {
+          "artifact_formats": [
+            "dmg"
+          ],
+          "codesig_authorities": [
+            "identifier \"com.box.Box-Edit-Installer\" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = M683GB7CPW"
+          ],
+          "dependent_count": 0,
+          "dependent_repos": [],
+          "description": "Downloads the latest version of Box Edit.",
+          "display_name": "Box Edit",
+          "first_commit": "2013-12-03T11:09:39-05:00",
+          "has_arch_var": false,
+          "has_codesig": true,
+          "has_endofcheck": true,
+          "has_release_var": false,
+          "identifier": "com.github.hansen-m.download.boxedit",
+          "input_vars": [
+            "DOWNLOAD_URL",
+            "NAME",
+            "USER_AGENT"
+          ],
+          "name_key": "boxedit",
+          "parent_recipe": "",
+          "processors": [
+            "URLDownloader",
+            "EndOfCheckPhase",
+            "CodeSignatureVerifier"
+          ],
+          "rel_path": "Box/BoxEdit.download.recipe",
+          "repo": "hansen-m-recipes",
+          "skip_reason": null,
+          "source_domain": "e3.boxcdn.net",
+          "source_key": "e3.boxcdn.net/box-installers/boxedit/mac/currentrelease/boxtoolsinstaller.dmg",
+          "source_type": "url"
+        },
+        {
+          "artifact_formats": [
+            "dmg"
+          ],
+          "codesig_authorities": [
+            "identifier \"com.box.Box-Edit-Installer\" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = \"M683GB7CPW\""
+          ],
+          "dependent_count": 1,
+          "dependent_repos": [
+            "joshua-d-miller-recipes"
+          ],
+          "description": "Downloads the latest Box Tools (Box Edit) installer.",
+          "display_name": "Box Edit",
+          "first_commit": "2026-12-16T01:18:49-05:00",
+          "has_arch_var": false,
+          "has_codesig": true,
+          "has_endofcheck": true,
+          "has_release_var": false,
+          "identifier": "com.github.joshua-d-miller.download.boxedit",
+          "input_vars": [
+            "NAME"
+          ],
+          "name_key": "boxedit",
+          "parent_recipe": "",
+          "processors": [
+            "URLDownloader",
+            "EndOfCheckPhase",
+            "CodeSignatureVerifier"
+          ],
+          "rel_path": "Box/BoxEdit.download.recipe",
+          "repo": "joshua-d-miller-recipes",
+          "skip_reason": null,
+          "source_domain": "e3.boxcdn.net",
+          "source_key": "e3.boxcdn.net/box-installers/boxedit/mac/currentrelease/boxtoolsinstaller.dmg",
+          "source_type": "url"
+        }
+      ],
+      "rationale": [
+        {
+          "category": "duplicate",
+          "text": "same normalized name and source domain; same normalized recipe name; same url source; similar name plus weak identity match"
+        },
+        {
+          "category": "artifact",
+          "text": "same artifact format: dmg"
+        },
+        {
+          "category": "keeper",
+          "text": "has CodeSignatureVerifier; has EndOfCheckPhase; url source; has useful description"
+        }
+      ],
+      "substitutability": {
+        "compatible_artifact": true,
+        "notes": [
+          "same artifact format: dmg"
+        ],
+        "same_product": true
+      },
+      "verdict": "recommend"
+    },
+    {
       "app_name": "Brave",
       "criteria": [
         {
@@ -6239,6 +6715,163 @@
       "verdict": "recommend"
     },
     {
+      "app_name": "Evernote",
+      "criteria": [
+        {
+          "key": "codesig",
+          "label": "CodeSignatureVerifier"
+        },
+        {
+          "key": "endofcheck",
+          "label": "EndOfCheckPhase"
+        },
+        {
+          "key": "source",
+          "label": "Source resilience"
+        },
+        {
+          "key": "arch",
+          "label": "Architecture support"
+        },
+        {
+          "key": "release",
+          "label": "Release/channel support"
+        },
+        {
+          "key": "history",
+          "label": "First commit tiebreaker"
+        }
+      ],
+      "deprecate": [
+        {
+          "dependent_count": 2,
+          "reason": "weaker duplicate",
+          "rel_path": "Evernote/Evernote.download.recipe",
+          "repo": "joshua-d-miller-recipes",
+          "score": 7.6
+        }
+      ],
+      "deprecation_message": "Consider switching to Evernote recipes in the recipes repo. This recipe is deprecated and will be removed in the future.",
+      "duplicate_confidence": "HIGH",
+      "id": "791ea7e29659",
+      "keep": [
+        {
+          "reason": "has CodeSignatureVerifier; has EndOfCheckPhase; url source; has useful description",
+          "rel_path": "Evernote/Evernote.download.recipe",
+          "repo": "recipes",
+          "score": 8.35
+        }
+      ],
+      "keeper_confidence": "LOW",
+      "match_reasons": [
+        "same normalized name and source domain",
+        "same normalized recipe name",
+        "same url source",
+        "similar name plus weak identity match"
+      ],
+      "member_count": 2,
+      "members": [
+        {
+          "artifact_formats": [
+            "dmg"
+          ],
+          "codesig_authorities": [
+            "identifier \"com.evernote.Evernote\" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = \"Q79WDW8YH9\""
+          ],
+          "dependent_count": 2,
+          "dependent_repos": [
+            "joshua-d-miller-recipes"
+          ],
+          "description": "Downloads the latest Evernote.",
+          "display_name": "Evernote",
+          "first_commit": "2020-11-13T16:09:39-05:00",
+          "has_arch_var": false,
+          "has_codesig": true,
+          "has_endofcheck": true,
+          "has_release_var": false,
+          "identifier": "com.github.joshua-d-miller.download.evernote",
+          "input_vars": [
+            "NAME"
+          ],
+          "name_key": "evernote",
+          "parent_recipe": "",
+          "processors": [
+            "URLDownloader",
+            "EndOfCheckPhase",
+            "CodeSignatureVerifier"
+          ],
+          "rel_path": "Evernote/Evernote.download.recipe",
+          "repo": "joshua-d-miller-recipes",
+          "skip_reason": null,
+          "source_domain": "mac.desktop.evernote.com",
+          "source_key": "mac.desktop.evernote.com/builds/evernote-latest.dmg",
+          "source_type": "url"
+        },
+        {
+          "artifact_formats": [
+            "dmg"
+          ],
+          "codesig_authorities": [
+            "(anchor apple generic and certificate leaf[field.1.2.840.113635.100.6.1.9] /* exists */ or anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = Q79WDW8YH9) and identifier \"com.evernote.Evernote\""
+          ],
+          "dependent_count": 5,
+          "dependent_repos": [
+            "almenscorner-recipes",
+            "filewave",
+            "peshay-recipes",
+            "recipes"
+          ],
+          "description": "Downloads the current release version of Evernote.",
+          "display_name": "Evernote",
+          "first_commit": "2013-12-03T15:33:44-05:00",
+          "has_arch_var": false,
+          "has_codesig": true,
+          "has_endofcheck": true,
+          "has_release_var": false,
+          "identifier": "com.github.autopkg.download.Evernote",
+          "input_vars": [
+            "NAME"
+          ],
+          "name_key": "evernote",
+          "parent_recipe": "",
+          "processors": [
+            "URLDownloader",
+            "EndOfCheckPhase",
+            "CodeSignatureVerifier",
+            "AppDmgVersioner"
+          ],
+          "rel_path": "Evernote/Evernote.download.recipe",
+          "repo": "recipes",
+          "skip_reason": null,
+          "source_domain": "mac.desktop.evernote.com",
+          "source_key": "mac.desktop.evernote.com/builds/evernote-latest.dmg",
+          "source_type": "url"
+        }
+      ],
+      "rationale": [
+        {
+          "category": "duplicate",
+          "text": "same normalized name and source domain; same normalized recipe name; same url source; similar name plus weak identity match"
+        },
+        {
+          "category": "artifact",
+          "text": "same artifact format: dmg"
+        },
+        {
+          "category": "keeper",
+          "text": "has CodeSignatureVerifier; has EndOfCheckPhase; url source; has useful description"
+        }
+      ],
+      "substitutability": {
+        "compatible_artifact": true,
+        "notes": [
+          "same artifact format: dmg"
+        ],
+        "same_product": true
+      },
+      "verdict": "recommend"
+    },
+    {
       "app_name": "FCS Express 7 Research",
       "criteria": [
         {
@@ -8045,172 +8678,6 @@
       "verdict": "recommend"
     },
     {
-      "app_name": "macOSLAPS",
-      "criteria": [
-        {
-          "key": "codesig",
-          "label": "CodeSignatureVerifier"
-        },
-        {
-          "key": "endofcheck",
-          "label": "EndOfCheckPhase"
-        },
-        {
-          "key": "source",
-          "label": "Source resilience"
-        },
-        {
-          "key": "arch",
-          "label": "Architecture support"
-        },
-        {
-          "key": "release",
-          "label": "Release/channel support"
-        },
-        {
-          "key": "history",
-          "label": "First commit tiebreaker"
-        }
-      ],
-      "deprecate": [
-        {
-          "dependent_count": 1,
-          "reason": "weaker duplicate",
-          "rel_path": "macOSLAPS/macOSLAPS3.download.recipe.yaml",
-          "repo": "grahampugh-recipes",
-          "score": 8.75
-        }
-      ],
-      "deprecation_message": "Consider switching to macOSLAPS recipes in the neilmartin83-recipes repo. This recipe is deprecated and will be removed in the future.",
-      "duplicate_confidence": "HIGH",
-      "id": "57977624d114",
-      "keep": [
-        {
-          "reason": "has CodeSignatureVerifier; has EndOfCheckPhase; github source; has useful description",
-          "rel_path": "macOSLAPS/macOSLAPS.download.recipe.yaml",
-          "repo": "neilmartin83-recipes",
-          "score": 9.25
-        }
-      ],
-      "keeper_confidence": "LOW",
-      "match_reasons": [
-        "same github source",
-        "same normalized name and code signing authority",
-        "same normalized name and source domain",
-        "same normalized recipe name",
-        "similar name plus weak identity match"
-      ],
-      "member_count": 2,
-      "members": [
-        {
-          "artifact_formats": [
-            "pkg"
-          ],
-          "codesig_authorities": [
-            "Apple Root CA",
-            "Developer ID Certification Authority",
-            "Developer ID Installer: Joshua Miller (9UYK4F9BSM)"
-          ],
-          "dependent_count": 1,
-          "dependent_repos": [
-            "grahampugh-recipes"
-          ],
-          "description": "Downloads the latest version of macOSLAPS.",
-          "display_name": "macOSLAPS",
-          "first_commit": "2022-07-18T15:51:57+02:00",
-          "has_arch_var": false,
-          "has_codesig": true,
-          "has_endofcheck": true,
-          "has_release_var": false,
-          "identifier": "com.github.grahampugh.recipes.download.macOSLAPS",
-          "input_vars": [
-            "GITHUB_REPO",
-            "INCLUDE_PRERELEASES",
-            "NAME"
-          ],
-          "name_key": "macoslaps",
-          "parent_recipe": "",
-          "processors": [
-            "GitHubReleasesInfoProvider",
-            "URLDownloader",
-            "EndOfCheckPhase",
-            "CodeSignatureVerifier"
-          ],
-          "rel_path": "macOSLAPS/macOSLAPS3.download.recipe.yaml",
-          "repo": "grahampugh-recipes",
-          "skip_reason": null,
-          "source_domain": "github.com",
-          "source_key": "joshua-d-miller/macoslaps",
-          "source_type": "github"
-        },
-        {
-          "artifact_formats": [
-            "pkg"
-          ],
-          "codesig_authorities": [
-            "Apple Root CA",
-            "Developer ID Certification Authority",
-            "Developer ID Installer: Joshua Miller (9UYK4F9BSM)"
-          ],
-          "dependent_count": 3,
-          "dependent_repos": [
-            "dataJAR-recipes",
-            "davidbpirie-recipes",
-            "moofit-recipes"
-          ],
-          "description": "Downloads the latest version of macOSLAPS.",
-          "display_name": "macOSLAPS",
-          "first_commit": "2025-01-31T11:09:03Z",
-          "has_arch_var": false,
-          "has_codesig": true,
-          "has_endofcheck": true,
-          "has_release_var": false,
-          "identifier": "com.github.neilmartin83.download.macOSLAPS",
-          "input_vars": [
-            "GITHUB_REPO",
-            "INCLUDE_PRERELEASES",
-            "NAME"
-          ],
-          "name_key": "macoslaps",
-          "parent_recipe": "",
-          "processors": [
-            "GitHubReleasesInfoProvider",
-            "URLDownloader",
-            "EndOfCheckPhase",
-            "CodeSignatureVerifier"
-          ],
-          "rel_path": "macOSLAPS/macOSLAPS.download.recipe.yaml",
-          "repo": "neilmartin83-recipes",
-          "skip_reason": null,
-          "source_domain": "github.com",
-          "source_key": "joshua-d-miller/macoslaps",
-          "source_type": "github"
-        }
-      ],
-      "rationale": [
-        {
-          "category": "duplicate",
-          "text": "same github source; same normalized name and code signing authority; same normalized name and source domain; same normalized recipe name; similar name plus weak identity match"
-        },
-        {
-          "category": "artifact",
-          "text": "same artifact format: pkg"
-        },
-        {
-          "category": "keeper",
-          "text": "has CodeSignatureVerifier; has EndOfCheckPhase; github source; has useful description"
-        }
-      ],
-      "substitutability": {
-        "compatible_artifact": true,
-        "notes": [
-          "same artifact format: pkg"
-        ],
-        "same_product": true
-      },
-      "verdict": "recommend"
-    },
-    {
       "app_name": "MacPass",
       "criteria": [
         {
@@ -9323,223 +9790,6 @@
       "verdict": "recommend"
     },
     {
-      "app_name": "MySQLWorkbench",
-      "criteria": [
-        {
-          "key": "codesig",
-          "label": "CodeSignatureVerifier"
-        },
-        {
-          "key": "endofcheck",
-          "label": "EndOfCheckPhase"
-        },
-        {
-          "key": "source",
-          "label": "Source resilience"
-        },
-        {
-          "key": "arch",
-          "label": "Architecture support"
-        },
-        {
-          "key": "release",
-          "label": "Release/channel support"
-        },
-        {
-          "key": "history",
-          "label": "First commit tiebreaker"
-        }
-      ],
-      "deprecate": [
-        {
-          "dependent_count": 1,
-          "reason": "weaker duplicate",
-          "rel_path": "MySQL/MySQLWorkbench-Universal.download.recipe.yaml",
-          "repo": "MLBZ521-recipes",
-          "score": 8.75
-        },
-        {
-          "dependent_count": 1,
-          "reason": "weaker duplicate",
-          "rel_path": "MySQL/MySQLWorkbench.download.recipe.yaml",
-          "repo": "smithjw-recipes",
-          "score": 7.25
-        }
-      ],
-      "deprecation_message": "Consider switching to MySQLWorkbench recipes in the homebysix-recipes repo. This recipe is deprecated and will be removed in the future.",
-      "duplicate_confidence": "HIGH",
-      "id": "976b2ed3476c",
-      "keep": [
-        {
-          "reason": "has CodeSignatureVerifier; has EndOfCheckPhase; has architecture input; url source",
-          "rel_path": "MySQLWorkbench/MySQLWorkbench.download.recipe",
-          "repo": "homebysix-recipes",
-          "score": 9.6
-        }
-      ],
-      "keeper_confidence": "LOW",
-      "match_reasons": [
-        "same normalized name and code signing authority",
-        "same normalized name and source domain",
-        "same normalized recipe name",
-        "same url source",
-        "similar name plus weak identity match"
-      ],
-      "member_count": 3,
-      "members": [
-        {
-          "artifact_formats": [
-            "dmg"
-          ],
-          "codesig_authorities": [
-            "identifier \"com.oracle.workbench.MySQLWorkbench\" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = VB5E2TV963"
-          ],
-          "dependent_count": 1,
-          "dependent_repos": [
-            "MLBZ521-recipes"
-          ],
-          "description": "Downloads the latest version of MySQL Workbench for macOS.\nDownloads both the ARM and Intel builds.\nBased on Elliot Jordan's `homebysix-recipes` recipes.",
-          "display_name": "MySQL Workbench",
-          "first_commit": "2023-06-23T17:05:05-07:00",
-          "has_arch_var": true,
-          "has_codesig": true,
-          "has_endofcheck": true,
-          "has_release_var": false,
-          "identifier": "com.github.mlbz521.download.MySQLWorkbench-Universal",
-          "input_vars": [
-            "ARM_ARCHITECTURE",
-            "INTEL_ARCHITECTURE",
-            "NAME",
-            "PKG_NAME",
-            "SEARCH_URL"
-          ],
-          "name_key": "mysqlworkbench",
-          "parent_recipe": "",
-          "processors": [
-            "URLTextSearcher",
-            "URLDownloader",
-            "EndOfCheckPhase",
-            "URLTextSearcher",
-            "URLDownloader",
-            "EndOfCheckPhase",
-            "CodeSignatureVerifier",
-            "CodeSignatureVerifier"
-          ],
-          "rel_path": "MySQL/MySQLWorkbench-Universal.download.recipe.yaml",
-          "repo": "MLBZ521-recipes",
-          "skip_reason": null,
-          "source_domain": "dev.mysql.com",
-          "source_key": "dev.mysql.com/downloads/workbench",
-          "source_type": "url"
-        },
-        {
-          "artifact_formats": [
-            "dmg"
-          ],
-          "codesig_authorities": [
-            "identifier \"com.oracle.mysqlworkbench\" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = VB5E2TV963"
-          ],
-          "dependent_count": 4,
-          "dependent_repos": [
-            "almenscorner-recipes",
-            "homebysix-recipes",
-            "peshay-recipes"
-          ],
-          "description": "Downloads the latest version of MySQLWorkbench.\n\nStarting with version 26.7.0, MySQL Workbench is only available for Apple Silicon (arm64). Intel (x86_64) downloads are no longer offered.\n",
-          "display_name": "MySQLWorkbench",
-          "first_commit": "2021-04-18T17:25:05-07:00",
-          "has_arch_var": true,
-          "has_codesig": true,
-          "has_endofcheck": true,
-          "has_release_var": false,
-          "identifier": "com.github.homebysix.download.MySQLWorkbench",
-          "input_vars": [
-            "ARCH",
-            "NAME"
-          ],
-          "name_key": "mysqlworkbench",
-          "parent_recipe": "",
-          "processors": [
-            "URLTextSearcher",
-            "URLDownloader",
-            "EndOfCheckPhase",
-            "CodeSignatureVerifier"
-          ],
-          "rel_path": "MySQLWorkbench/MySQLWorkbench.download.recipe",
-          "repo": "homebysix-recipes",
-          "skip_reason": null,
-          "source_domain": "dev.mysql.com",
-          "source_key": "dev.mysql.com/downloads/workbench",
-          "source_type": "url"
-        },
-        {
-          "artifact_formats": [
-            "dmg"
-          ],
-          "codesig_authorities": [
-            "identifier \"com.oracle.workbench.MySQLWorkbench\" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = VB5E2TV963"
-          ],
-          "dependent_count": 1,
-          "dependent_repos": [
-            "smithjw-recipes"
-          ],
-          "description": "Downloads the latest version of MySQL Workbench for macOS. Downloads both the ARM and Intel builds.",
-          "display_name": "MySQLWorkbench",
-          "first_commit": "2026-06-05T17:05:34+10:00",
-          "has_arch_var": false,
-          "has_codesig": true,
-          "has_endofcheck": true,
-          "has_release_var": false,
-          "identifier": "com.github.smithjw.download.MySQLWorkbench",
-          "input_vars": [
-            "BYPASS_STOP_PROCESSING_IF_DOWNLOAD_UNCHANGED",
-            "DOWNLOAD_MISSING_FILE",
-            "NAME",
-            "SOFTWARE_TITLE"
-          ],
-          "name_key": "mysqlworkbench",
-          "parent_recipe": "",
-          "processors": [
-            "URLTextSearcher",
-            "URLDownloaderPython",
-            "URLDownloaderPython",
-            "EndOfCheckPhase",
-            "StopProcessingIf",
-            "CodeSignatureVerifier",
-            "CodeSignatureVerifier"
-          ],
-          "rel_path": "MySQL/MySQLWorkbench.download.recipe.yaml",
-          "repo": "smithjw-recipes",
-          "skip_reason": null,
-          "source_domain": "dev.mysql.com",
-          "source_key": "dev.mysql.com/downloads/workbench",
-          "source_type": "url"
-        }
-      ],
-      "rationale": [
-        {
-          "category": "duplicate",
-          "text": "same normalized name and code signing authority; same normalized name and source domain; same normalized recipe name; same url source; similar name plus weak identity match"
-        },
-        {
-          "category": "artifact",
-          "text": "same artifact format: dmg"
-        },
-        {
-          "category": "keeper",
-          "text": "has CodeSignatureVerifier; has EndOfCheckPhase; has architecture input; url source"
-        }
-      ],
-      "substitutability": {
-        "compatible_artifact": true,
-        "notes": [
-          "same artifact format: dmg"
-        ],
-        "same_product": true
-      },
-      "verdict": "recommend"
-    },
-    {
       "app_name": "Neo4j Desktop 2",
       "criteria": [
         {
@@ -9889,6 +10139,212 @@
         {
           "category": "keeper",
           "text": "has CodeSignatureVerifier; has EndOfCheckPhase; url source; has useful description"
+        }
+      ],
+      "substitutability": {
+        "compatible_artifact": true,
+        "notes": [
+          "same artifact format: dmg"
+        ],
+        "same_product": true
+      },
+      "verdict": "recommend"
+    },
+    {
+      "app_name": "OBS",
+      "criteria": [
+        {
+          "key": "codesig",
+          "label": "CodeSignatureVerifier"
+        },
+        {
+          "key": "endofcheck",
+          "label": "EndOfCheckPhase"
+        },
+        {
+          "key": "source",
+          "label": "Source resilience"
+        },
+        {
+          "key": "arch",
+          "label": "Architecture support"
+        },
+        {
+          "key": "release",
+          "label": "Release/channel support"
+        },
+        {
+          "key": "history",
+          "label": "First commit tiebreaker"
+        }
+      ],
+      "deprecate": [
+        {
+          "dependent_count": 1,
+          "reason": "weaker duplicate",
+          "rel_path": "OBS/OBS.download.recipe",
+          "repo": "nstrauss-recipes",
+          "score": 8.85
+        },
+        {
+          "dependent_count": 1,
+          "reason": "weaker duplicate",
+          "rel_path": "OBS/OBS.download.recipe",
+          "repo": "ahousseini-recipes",
+          "score": 7.35
+        }
+      ],
+      "deprecation_message": "Consider switching to OBS recipes in the joshua-d-miller-recipes repo. This recipe is deprecated and will be removed in the future.",
+      "duplicate_confidence": "HIGH",
+      "id": "83c434557d45",
+      "keep": [
+        {
+          "reason": "has CodeSignatureVerifier; has EndOfCheckPhase; has architecture input; url source",
+          "rel_path": "OBS/OBS.download.recipe",
+          "repo": "joshua-d-miller-recipes",
+          "score": 9.1
+        }
+      ],
+      "keeper_confidence": "LOW",
+      "match_reasons": [
+        "same normalized name and code signing authority",
+        "same normalized name and source domain",
+        "same normalized recipe name",
+        "same url source",
+        "similar name plus weak identity match"
+      ],
+      "member_count": 3,
+      "members": [
+        {
+          "artifact_formats": [
+            "dmg"
+          ],
+          "codesig_authorities": [
+            "identifier \"com.obsproject.obs-studio\" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = \"2MMRE5MTB8\""
+          ],
+          "dependent_count": 1,
+          "dependent_repos": [
+            "ahousseini-recipes"
+          ],
+          "description": "",
+          "display_name": "OBS",
+          "first_commit": "2020-09-11T16:38:04+02:00",
+          "has_arch_var": true,
+          "has_codesig": true,
+          "has_endofcheck": true,
+          "has_release_var": false,
+          "identifier": "com.github.ahousseini-recipes.download.OBS",
+          "input_vars": [
+            "ARCH",
+            "NAME"
+          ],
+          "name_key": "obs",
+          "parent_recipe": "",
+          "processors": [
+            "HomebrewCaskURL",
+            "FindAndReplace",
+            "URLDownloader",
+            "EndOfCheckPhase",
+            "CodeSignatureVerifier"
+          ],
+          "rel_path": "OBS/OBS.download.recipe",
+          "repo": "ahousseini-recipes",
+          "skip_reason": null,
+          "source_domain": null,
+          "source_key": "processor:HomebrewCaskURL",
+          "source_type": "unknown"
+        },
+        {
+          "artifact_formats": [
+            "dmg"
+          ],
+          "codesig_authorities": [
+            "identifier \"com.obsproject.obs-studio\" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = \"2MMRE5MTB8\""
+          ],
+          "dependent_count": 2,
+          "dependent_repos": [
+            "joshua-d-miller-recipes"
+          ],
+          "description": "Downloads the latest OBS Studio. Set ARCH to apple (Apple silicon) or intel.",
+          "display_name": "OBS",
+          "first_commit": "2017-04-14T15:01:53-04:00",
+          "has_arch_var": true,
+          "has_codesig": true,
+          "has_endofcheck": true,
+          "has_release_var": false,
+          "identifier": "com.github.joshua-d-miller.download.OBS",
+          "input_vars": [
+            "ARCH",
+            "NAME"
+          ],
+          "name_key": "obs",
+          "parent_recipe": "",
+          "processors": [
+            "URLTextSearcher",
+            "URLDownloader",
+            "EndOfCheckPhase",
+            "CodeSignatureVerifier"
+          ],
+          "rel_path": "OBS/OBS.download.recipe",
+          "repo": "joshua-d-miller-recipes",
+          "skip_reason": null,
+          "source_domain": "obsproject.com",
+          "source_key": "obsproject.com/download",
+          "source_type": "url"
+        },
+        {
+          "artifact_formats": [
+            "dmg"
+          ],
+          "codesig_authorities": [
+            "identifier \"com.obsproject.obs-studio\" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = \"2MMRE5MTB8\""
+          ],
+          "dependent_count": 1,
+          "dependent_repos": [
+            "nstrauss-recipes"
+          ],
+          "description": "Download the latest OBS disk image.\n    For ARCH use \"intel\" for Intel/x86_64 or \"apple\" for ARM/arm64",
+          "display_name": "OBS",
+          "first_commit": "2020-01-17T15:41:01-06:00",
+          "has_arch_var": true,
+          "has_codesig": true,
+          "has_endofcheck": true,
+          "has_release_var": false,
+          "identifier": "com.github.nstrauss.download.OBS",
+          "input_vars": [
+            "ARCH",
+            "NAME",
+            "RE_PATTERN",
+            "SEARCH_URL"
+          ],
+          "name_key": "obs",
+          "parent_recipe": "",
+          "processors": [
+            "URLTextSearcher",
+            "URLDownloader",
+            "EndOfCheckPhase",
+            "CodeSignatureVerifier"
+          ],
+          "rel_path": "OBS/OBS.download.recipe",
+          "repo": "nstrauss-recipes",
+          "skip_reason": null,
+          "source_domain": "obsproject.com",
+          "source_key": "obsproject.com/download",
+          "source_type": "url"
+        }
+      ],
+      "rationale": [
+        {
+          "category": "duplicate",
+          "text": "same normalized name and code signing authority; same normalized name and source domain; same normalized recipe name; same url source; similar name plus weak identity match"
+        },
+        {
+          "category": "artifact",
+          "text": "same artifact format: dmg"
+        },
+        {
+          "category": "keeper",
+          "text": "has CodeSignatureVerifier; has EndOfCheckPhase; has architecture input; url source"
         }
       ],
       "substitutability": {
@@ -11008,6 +11464,165 @@
       "verdict": "recommend"
     },
     {
+      "app_name": "RStudio",
+      "criteria": [
+        {
+          "key": "codesig",
+          "label": "CodeSignatureVerifier"
+        },
+        {
+          "key": "endofcheck",
+          "label": "EndOfCheckPhase"
+        },
+        {
+          "key": "source",
+          "label": "Source resilience"
+        },
+        {
+          "key": "arch",
+          "label": "Architecture support"
+        },
+        {
+          "key": "release",
+          "label": "Release/channel support"
+        },
+        {
+          "key": "history",
+          "label": "First commit tiebreaker"
+        }
+      ],
+      "deprecate": [
+        {
+          "dependent_count": 2,
+          "reason": "weaker duplicate",
+          "rel_path": "RStudio/RStudio.download.recipe",
+          "repo": "joshua-d-miller-recipes",
+          "score": 7.6
+        }
+      ],
+      "deprecation_message": "Consider switching to RStudio recipes in the hansen-m-recipes repo. This recipe is deprecated and will be removed in the future.",
+      "duplicate_confidence": "HIGH",
+      "id": "355043b0f4f8",
+      "keep": [
+        {
+          "reason": "has CodeSignatureVerifier; has EndOfCheckPhase; url source; has useful description",
+          "rel_path": "RStudio/RStudio.download.recipe",
+          "repo": "hansen-m-recipes",
+          "score": 7.6
+        }
+      ],
+      "keeper_confidence": "LOW",
+      "match_reasons": [
+        "same normalized name and source domain",
+        "same normalized recipe name",
+        "same url source",
+        "similar name plus weak identity match"
+      ],
+      "member_count": 2,
+      "members": [
+        {
+          "artifact_formats": [
+            "dmg"
+          ],
+          "codesig_authorities": [
+            "identifier \"com.rstudio.desktop\" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = FYF2F5GFX4"
+          ],
+          "dependent_count": 2,
+          "dependent_repos": [
+            "andrewvalentine-recipes",
+            "rtrouton-recipes"
+          ],
+          "description": "Downloads the latest RStudio installer package.",
+          "display_name": "RStudio",
+          "first_commit": "2013-11-21T11:28:03-05:00",
+          "has_arch_var": false,
+          "has_codesig": true,
+          "has_endofcheck": true,
+          "has_release_var": false,
+          "identifier": "com.github.hansen-m.download.RStudio",
+          "input_vars": [
+            "DOWNLOAD_MIRROR",
+            "NAME",
+            "SEARCH_PATTERN",
+            "SEARCH_URL"
+          ],
+          "name_key": "rstudio",
+          "parent_recipe": "",
+          "processors": [
+            "URLTextSearcher",
+            "URLDownloader",
+            "EndOfCheckPhase",
+            "CodeSignatureVerifier"
+          ],
+          "rel_path": "RStudio/RStudio.download.recipe",
+          "repo": "hansen-m-recipes",
+          "skip_reason": null,
+          "source_domain": "docs.posit.co",
+          "source_key": "docs.posit.co/ide/user/download.html",
+          "source_type": "url"
+        },
+        {
+          "artifact_formats": [
+            "dmg"
+          ],
+          "codesig_authorities": [
+            "identifier \"com.rstudio.desktop\" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = \"FYF2F5GFX4\""
+          ],
+          "dependent_count": 2,
+          "dependent_repos": [
+            "joshua-d-miller-recipes"
+          ],
+          "description": "Downloads the latest RStudio Desktop.",
+          "display_name": "RStudio",
+          "first_commit": "2021-11-10T18:43:12-05:00",
+          "has_arch_var": false,
+          "has_codesig": true,
+          "has_endofcheck": true,
+          "has_release_var": false,
+          "identifier": "com.github.joshua-d-miller.download.RStudio",
+          "input_vars": [
+            "NAME"
+          ],
+          "name_key": "rstudio",
+          "parent_recipe": "",
+          "processors": [
+            "URLTextSearcher",
+            "URLDownloader",
+            "EndOfCheckPhase",
+            "CodeSignatureVerifier"
+          ],
+          "rel_path": "RStudio/RStudio.download.recipe",
+          "repo": "joshua-d-miller-recipes",
+          "skip_reason": null,
+          "source_domain": "docs.posit.co",
+          "source_key": "docs.posit.co/ide/user/download.html",
+          "source_type": "url"
+        }
+      ],
+      "rationale": [
+        {
+          "category": "duplicate",
+          "text": "same normalized name and source domain; same normalized recipe name; same url source; similar name plus weak identity match"
+        },
+        {
+          "category": "artifact",
+          "text": "same artifact format: dmg"
+        },
+        {
+          "category": "keeper",
+          "text": "has CodeSignatureVerifier; has EndOfCheckPhase; url source; has useful description"
+        }
+      ],
+      "substitutability": {
+        "compatible_artifact": true,
+        "notes": [
+          "same artifact format: dmg"
+        ],
+        "same_product": true
+      },
+      "verdict": "recommend"
+    },
+    {
       "app_name": "Sleep Aid",
       "criteria": [
         {
@@ -11470,6 +12085,165 @@
         "compatible_artifact": true,
         "notes": [
           "same artifact format: dmg"
+        ],
+        "same_product": true
+      },
+      "verdict": "recommend"
+    },
+    {
+      "app_name": "Stellarium",
+      "criteria": [
+        {
+          "key": "codesig",
+          "label": "CodeSignatureVerifier"
+        },
+        {
+          "key": "endofcheck",
+          "label": "EndOfCheckPhase"
+        },
+        {
+          "key": "source",
+          "label": "Source resilience"
+        },
+        {
+          "key": "arch",
+          "label": "Architecture support"
+        },
+        {
+          "key": "release",
+          "label": "Release/channel support"
+        },
+        {
+          "key": "history",
+          "label": "First commit tiebreaker"
+        }
+      ],
+      "deprecate": [
+        {
+          "dependent_count": 2,
+          "reason": "weaker duplicate",
+          "rel_path": "Stellarium/Stellarium.download.recipe",
+          "repo": "ahousseini-recipes",
+          "score": 9.1
+        }
+      ],
+      "deprecation_message": "Consider switching to Stellarium recipes in the joshua-d-miller-recipes repo. This recipe is deprecated and will be removed in the future.",
+      "duplicate_confidence": "HIGH",
+      "id": "93ef92ea75a5",
+      "keep": [
+        {
+          "reason": "has CodeSignatureVerifier; has EndOfCheckPhase; github source; has useful description",
+          "rel_path": "Stellarium/Stellarium.download.recipe",
+          "repo": "joshua-d-miller-recipes",
+          "score": 9.1
+        }
+      ],
+      "keeper_confidence": "LOW",
+      "match_reasons": [
+        "same github source",
+        "same normalized name and code signing authority",
+        "same normalized name and source domain",
+        "same normalized recipe name",
+        "similar name plus weak identity match"
+      ],
+      "member_count": 2,
+      "members": [
+        {
+          "artifact_formats": [
+            "zip"
+          ],
+          "codesig_authorities": [
+            "identifier \"org.stellarium.Stellarium\" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = \"3WW8XR23DF\""
+          ],
+          "dependent_count": 2,
+          "dependent_repos": [
+            "ahousseini-recipes",
+            "almenscorner-recipes"
+          ],
+          "description": "Downloads the latest version of Stellarium.",
+          "display_name": "Stellarium",
+          "first_commit": "2020-06-20T12:13:33+02:00",
+          "has_arch_var": false,
+          "has_codesig": true,
+          "has_endofcheck": true,
+          "has_release_var": false,
+          "identifier": "com.github.ahousseini-recipes.download.Stellarium",
+          "input_vars": [
+            "NAME"
+          ],
+          "name_key": "stellarium",
+          "parent_recipe": "",
+          "processors": [
+            "GitHubReleasesInfoProvider",
+            "URLDownloader",
+            "EndOfCheckPhase",
+            "Unarchiver",
+            "CodeSignatureVerifier"
+          ],
+          "rel_path": "Stellarium/Stellarium.download.recipe",
+          "repo": "ahousseini-recipes",
+          "skip_reason": null,
+          "source_domain": "github.com",
+          "source_key": "stellarium/stellarium",
+          "source_type": "github"
+        },
+        {
+          "artifact_formats": [
+            "zip"
+          ],
+          "codesig_authorities": [
+            "identifier \"org.stellarium.Stellarium\" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = \"3WW8XR23DF\""
+          ],
+          "dependent_count": 2,
+          "dependent_repos": [
+            "joshua-d-miller-recipes"
+          ],
+          "description": "Downloads the latest Stellarium from GitHub.",
+          "display_name": "Stellarium",
+          "first_commit": "2019-06-21T08:28:09-04:00",
+          "has_arch_var": false,
+          "has_codesig": true,
+          "has_endofcheck": true,
+          "has_release_var": false,
+          "identifier": "com.github.joshua-d-miller.download.Stellarium",
+          "input_vars": [
+            "NAME"
+          ],
+          "name_key": "stellarium",
+          "parent_recipe": "",
+          "processors": [
+            "GitHubReleasesInfoProvider",
+            "URLDownloader",
+            "EndOfCheckPhase",
+            "Unarchiver",
+            "CodeSignatureVerifier"
+          ],
+          "rel_path": "Stellarium/Stellarium.download.recipe",
+          "repo": "joshua-d-miller-recipes",
+          "skip_reason": null,
+          "source_domain": "github.com",
+          "source_key": "stellarium/stellarium",
+          "source_type": "github"
+        }
+      ],
+      "rationale": [
+        {
+          "category": "duplicate",
+          "text": "same github source; same normalized name and code signing authority; same normalized name and source domain; same normalized recipe name; similar name plus weak identity match"
+        },
+        {
+          "category": "artifact",
+          "text": "same artifact format: zip"
+        },
+        {
+          "category": "keeper",
+          "text": "has CodeSignatureVerifier; has EndOfCheckPhase; github source; has useful description"
+        }
+      ],
+      "substitutability": {
+        "compatible_artifact": true,
+        "notes": [
+          "same artifact format: zip"
         ],
         "same_product": true
       },
@@ -12191,6 +12965,13 @@
       ],
       "deprecate": [
         {
+          "dependent_count": 2,
+          "reason": "weaker duplicate",
+          "rel_path": "UltiMaker/UltiMakerCura.download.recipe",
+          "repo": "joshua-d-miller-recipes",
+          "score": 10.6
+        },
+        {
           "dependent_count": 1,
           "reason": "weaker duplicate",
           "rel_path": "Ultimaker Cura/UltimakerCura-Universal.download.recipe.yaml",
@@ -12200,7 +12981,7 @@
       ],
       "deprecation_message": "Consider switching to UltiMaker Cura recipes in the dataJAR-recipes repo. This recipe is deprecated and will be removed in the future.",
       "duplicate_confidence": "HIGH",
-      "id": "c93663f2d189",
+      "id": "db527df47ba9",
       "keep": [
         {
           "reason": "has CodeSignatureVerifier; has EndOfCheckPhase; has architecture input; github source",
@@ -12217,7 +12998,7 @@
         "same normalized recipe name",
         "similar name plus weak identity match"
       ],
-      "member_count": 2,
+      "member_count": 3,
       "members": [
         {
           "artifact_formats": [
@@ -12302,6 +13083,44 @@
           ],
           "rel_path": "Ultimaker Cura/Ultimaker Cura.download.recipe",
           "repo": "dataJAR-recipes",
+          "skip_reason": null,
+          "source_domain": "github.com",
+          "source_key": "ultimaker/cura",
+          "source_type": "github"
+        },
+        {
+          "artifact_formats": [
+            "dmg"
+          ],
+          "codesig_authorities": [
+            "identifier \"nl.ultimaker.cura_UltiMaker_Cura\" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = V4B3JXRRQS"
+          ],
+          "dependent_count": 2,
+          "dependent_repos": [
+            "joshua-d-miller-recipes"
+          ],
+          "description": "Downloads the latest UltiMaker Cura from GitHub. Cura replaces MakerBot Print for slicing (MakerBot is now part of UltiMaker). Set ARCH to X64 for the Intel build.",
+          "display_name": "UltiMaker Cura",
+          "first_commit": "2026-12-16T06:31:27Z",
+          "has_arch_var": true,
+          "has_codesig": true,
+          "has_endofcheck": true,
+          "has_release_var": false,
+          "identifier": "com.github.joshua-d-miller.download.UltiMakerCura",
+          "input_vars": [
+            "ARCH",
+            "NAME"
+          ],
+          "name_key": "ultimakercura",
+          "parent_recipe": "",
+          "processors": [
+            "GitHubReleasesInfoProvider",
+            "URLDownloader",
+            "EndOfCheckPhase",
+            "CodeSignatureVerifier"
+          ],
+          "rel_path": "UltiMaker/UltiMakerCura.download.recipe",
+          "repo": "joshua-d-miller-recipes",
           "skip_reason": null,
           "source_domain": "github.com",
           "source_key": "ultimaker/cura",
@@ -12735,6 +13554,163 @@
       "verdict": "recommend"
     },
     {
+      "app_name": "Vivaldi",
+      "criteria": [
+        {
+          "key": "codesig",
+          "label": "CodeSignatureVerifier"
+        },
+        {
+          "key": "endofcheck",
+          "label": "EndOfCheckPhase"
+        },
+        {
+          "key": "source",
+          "label": "Source resilience"
+        },
+        {
+          "key": "arch",
+          "label": "Architecture support"
+        },
+        {
+          "key": "release",
+          "label": "Release/channel support"
+        },
+        {
+          "key": "history",
+          "label": "First commit tiebreaker"
+        }
+      ],
+      "deprecate": [
+        {
+          "dependent_count": 3,
+          "reason": "weaker duplicate",
+          "rel_path": "Vivaldi/Vivaldi.download.recipe",
+          "repo": "homebysix-recipes",
+          "score": 7.85
+        }
+      ],
+      "deprecation_message": "Consider switching to Vivaldi recipes in the joshua-d-miller-recipes repo. This recipe is deprecated and will be removed in the future.",
+      "duplicate_confidence": "HIGH",
+      "id": "9c1c97a4248c",
+      "keep": [
+        {
+          "reason": "has CodeSignatureVerifier; has EndOfCheckPhase; url source; has useful description",
+          "rel_path": "Vivaldi/Vivaldi.download.recipe",
+          "repo": "joshua-d-miller-recipes",
+          "score": 7.6
+        }
+      ],
+      "keeper_confidence": "LOW",
+      "match_reasons": [
+        "same normalized name and code signing authority",
+        "same normalized name and source domain",
+        "same normalized recipe name",
+        "same url source",
+        "similar name plus weak identity match"
+      ],
+      "member_count": 2,
+      "members": [
+        {
+          "artifact_formats": [
+            "dmg"
+          ],
+          "codesig_authorities": [
+            "identifier \"com.vivaldi.Vivaldi\" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = \"4XF3XNRN6Y\""
+          ],
+          "dependent_count": 3,
+          "dependent_repos": [
+            "almenscorner-recipes",
+            "homebysix-recipes"
+          ],
+          "description": "Downloads the current release version of Vivaldi.",
+          "display_name": "Vivaldi",
+          "first_commit": "2021-05-08T17:54:43-07:00",
+          "has_arch_var": false,
+          "has_codesig": true,
+          "has_endofcheck": true,
+          "has_release_var": false,
+          "identifier": "com.github.homebysix.download.Vivaldi",
+          "input_vars": [
+            "NAME"
+          ],
+          "name_key": "vivaldi",
+          "parent_recipe": "",
+          "processors": [
+            "URLTextSearcher",
+            "URLDownloader",
+            "EndOfCheckPhase",
+            "CodeSignatureVerifier"
+          ],
+          "rel_path": "Vivaldi/Vivaldi.download.recipe",
+          "repo": "homebysix-recipes",
+          "skip_reason": null,
+          "source_domain": "vivaldi.com",
+          "source_key": "vivaldi.com/download",
+          "source_type": "url"
+        },
+        {
+          "artifact_formats": [
+            "dmg"
+          ],
+          "codesig_authorities": [
+            "identifier \"com.vivaldi.Vivaldi\" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = \"4XF3XNRN6Y\""
+          ],
+          "dependent_count": 2,
+          "dependent_repos": [
+            "joshua-d-miller-recipes"
+          ],
+          "description": "Downloads the latest universal Vivaldi.",
+          "display_name": "Vivaldi",
+          "first_commit": "2021-04-30T13:41:55-04:00",
+          "has_arch_var": false,
+          "has_codesig": true,
+          "has_endofcheck": true,
+          "has_release_var": false,
+          "identifier": "com.github.joshua-d-miller.download.vivaldi",
+          "input_vars": [
+            "NAME"
+          ],
+          "name_key": "vivaldi",
+          "parent_recipe": "",
+          "processors": [
+            "URLTextSearcher",
+            "URLDownloader",
+            "EndOfCheckPhase",
+            "CodeSignatureVerifier"
+          ],
+          "rel_path": "Vivaldi/Vivaldi.download.recipe",
+          "repo": "joshua-d-miller-recipes",
+          "skip_reason": null,
+          "source_domain": "vivaldi.com",
+          "source_key": "vivaldi.com/download",
+          "source_type": "url"
+        }
+      ],
+      "rationale": [
+        {
+          "category": "duplicate",
+          "text": "same normalized name and code signing authority; same normalized name and source domain; same normalized recipe name; same url source; similar name plus weak identity match"
+        },
+        {
+          "category": "artifact",
+          "text": "same artifact format: dmg"
+        },
+        {
+          "category": "keeper",
+          "text": "has CodeSignatureVerifier; has EndOfCheckPhase; url source; has useful description"
+        }
+      ],
+      "substitutability": {
+        "compatible_artifact": true,
+        "notes": [
+          "same artifact format: dmg"
+        ],
+        "same_product": true
+      },
+      "verdict": "recommend"
+    },
+    {
       "app_name": "Warp",
       "criteria": [
         {
@@ -13079,11 +14055,11 @@
       ],
       "deprecate": [
         {
-          "dependent_count": 1,
+          "dependent_count": 2,
           "reason": "weaker duplicate",
           "rel_path": "Zoom/ZoomOutlookPlugin.download.recipe",
           "repo": "joshua-d-miller-recipes",
-          "score": 7.35
+          "score": 7.6
         }
       ],
       "deprecation_message": "Consider switching to Zoom Outlook Plugin recipes in the MLBZ521-recipes repo. This recipe is deprecated and will be removed in the future.",
@@ -13155,7 +14131,7 @@
             "Developer ID Certification Authority",
             "Developer ID Installer: Zoom Video Communications, Inc. (BJ4HAAB9B3)"
           ],
-          "dependent_count": 1,
+          "dependent_count": 2,
           "dependent_repos": [
             "joshua-d-miller-recipes"
           ],
@@ -13953,7 +14929,7 @@
     {
       "app_name": "ChatGPT",
       "duplicate_confidence": "HIGH",
-      "id": "61eae045eaa9",
+      "id": "bf7121c88dd2",
       "keeper_confidence": "NONE",
       "match_reasons": [
         "same normalized name and code signing authority",
@@ -13962,7 +14938,7 @@
         "same url source",
         "similar name plus weak identity match"
       ],
-      "member_count": 3,
+      "member_count": 4,
       "members": [
         {
           "artifact_formats": [
@@ -13999,6 +14975,49 @@
           "skip_reason": null,
           "source_domain": "persistent.oaistatic.com",
           "source_key": "persistent.oaistatic.com/codex-app-prod/chatgpt.dmg",
+          "source_type": "url"
+        },
+        {
+          "artifact_formats": [
+            "dmg"
+          ],
+          "codesig_authorities": [
+            "identifier \"com.openai.codex\" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = \"2DC432GLL2\""
+          ],
+          "dependent_count": 1,
+          "dependent_repos": [
+            "MLBZ521-recipes"
+          ],
+          "description": "Downloads both the ARM and Intel builds for latest ChatGPT disk image.",
+          "display_name": "ChatGPT",
+          "first_commit": "2026-12-15T13:44:37-07:00",
+          "has_arch_var": false,
+          "has_codesig": true,
+          "has_endofcheck": true,
+          "has_release_var": false,
+          "identifier": "com.github.mlbz521.download.ChatGPT-Universal",
+          "input_vars": [
+            "APP_NAME",
+            "ARM_URL",
+            "INTEL_URL",
+            "NAME"
+          ],
+          "name_key": "chatgpt",
+          "parent_recipe": "",
+          "processors": [
+            "URLDownloader",
+            "URLDownloader",
+            "EndOfCheckPhase",
+            "PlistReader",
+            "PlistReader",
+            "CodeSignatureVerifier",
+            "CodeSignatureVerifier"
+          ],
+          "rel_path": "OpenAI/ChatGPT.download.recipe.yaml",
+          "repo": "MLBZ521-recipes",
+          "skip_reason": null,
+          "source_domain": "persistent.oaistatic.com",
+          "source_key": "persistent.oaistatic.com/codex-app-prod/codex.dmg",
           "source_type": "url"
         },
         {
@@ -14898,6 +15917,157 @@
       "verdict": "skip"
     },
     {
+      "app_name": "macOSLAPS",
+      "duplicate_confidence": "HIGH",
+      "id": "0aaa212e6605",
+      "keeper_confidence": "NONE",
+      "match_reasons": [
+        "same github source",
+        "same normalized name and code signing authority",
+        "same normalized name and source domain",
+        "same normalized recipe name",
+        "similar name plus weak identity match"
+      ],
+      "member_count": 3,
+      "members": [
+        {
+          "artifact_formats": [
+            "pkg"
+          ],
+          "codesig_authorities": [
+            "Apple Root CA",
+            "Developer ID Certification Authority",
+            "Developer ID Installer: Joshua Miller (9UYK4F9BSM)"
+          ],
+          "dependent_count": 1,
+          "dependent_repos": [
+            "grahampugh-recipes"
+          ],
+          "description": "Downloads the latest version of macOSLAPS.",
+          "display_name": "macOSLAPS",
+          "first_commit": "2022-07-18T15:51:57+02:00",
+          "has_arch_var": false,
+          "has_codesig": true,
+          "has_endofcheck": true,
+          "has_release_var": false,
+          "identifier": "com.github.grahampugh.recipes.download.macOSLAPS",
+          "input_vars": [
+            "GITHUB_REPO",
+            "INCLUDE_PRERELEASES",
+            "NAME"
+          ],
+          "name_key": "macoslaps",
+          "parent_recipe": "",
+          "processors": [
+            "GitHubReleasesInfoProvider",
+            "URLDownloader",
+            "EndOfCheckPhase",
+            "CodeSignatureVerifier"
+          ],
+          "rel_path": "macOSLAPS/macOSLAPS3.download.recipe.yaml",
+          "repo": "grahampugh-recipes",
+          "skip_reason": null,
+          "source_domain": "github.com",
+          "source_key": "joshua-d-miller/macoslaps",
+          "source_type": "github"
+        },
+        {
+          "artifact_formats": [
+            "pkg"
+          ],
+          "codesig_authorities": [
+            "Apple Root CA",
+            "Developer ID Certification Authority",
+            "Developer ID Installer: Joshua Miller (9UYK4F9BSM)"
+          ],
+          "dependent_count": 2,
+          "dependent_repos": [
+            "joshua-d-miller-recipes"
+          ],
+          "description": "Downloads the latest macOSLAPS installer package from GitHub.\n\nPKG_VARIANT picks the package: empty for the full package, \"-Binary\" for the app only, \"-LD\" for the LaunchDaemons only. Set INCLUDE_PRERELEASES to a non-empty value to follow prereleases (4.0 is in prerelease; 3.0.4 is the latest stable release).",
+          "display_name": "macOSLAPS",
+          "first_commit": "2026-12-16T01:18:51-05:00",
+          "has_arch_var": false,
+          "has_codesig": true,
+          "has_endofcheck": true,
+          "has_release_var": false,
+          "identifier": "com.github.joshua-d-miller.download.macOSLAPS",
+          "input_vars": [
+            "INCLUDE_PRERELEASES",
+            "NAME",
+            "PKG_VARIANT"
+          ],
+          "name_key": "macoslaps",
+          "parent_recipe": "",
+          "processors": [
+            "GitHubReleasesInfoProvider",
+            "URLDownloader",
+            "EndOfCheckPhase",
+            "CodeSignatureVerifier"
+          ],
+          "rel_path": "macOSLAPS/macOSLAPS.download.recipe",
+          "repo": "joshua-d-miller-recipes",
+          "skip_reason": null,
+          "source_domain": "github.com",
+          "source_key": "joshua-d-miller/macoslaps",
+          "source_type": "github"
+        },
+        {
+          "artifact_formats": [
+            "pkg"
+          ],
+          "codesig_authorities": [
+            "Apple Root CA",
+            "Developer ID Certification Authority",
+            "Developer ID Installer: Joshua Miller (9UYK4F9BSM)"
+          ],
+          "dependent_count": 3,
+          "dependent_repos": [
+            "dataJAR-recipes",
+            "davidbpirie-recipes",
+            "moofit-recipes"
+          ],
+          "description": "Downloads the latest version of macOSLAPS.",
+          "display_name": "macOSLAPS",
+          "first_commit": "2025-01-31T11:09:03Z",
+          "has_arch_var": false,
+          "has_codesig": true,
+          "has_endofcheck": true,
+          "has_release_var": false,
+          "identifier": "com.github.neilmartin83.download.macOSLAPS",
+          "input_vars": [
+            "GITHUB_REPO",
+            "INCLUDE_PRERELEASES",
+            "NAME"
+          ],
+          "name_key": "macoslaps",
+          "parent_recipe": "",
+          "processors": [
+            "GitHubReleasesInfoProvider",
+            "URLDownloader",
+            "EndOfCheckPhase",
+            "CodeSignatureVerifier"
+          ],
+          "rel_path": "macOSLAPS/macOSLAPS.download.recipe.yaml",
+          "repo": "neilmartin83-recipes",
+          "skip_reason": null,
+          "source_domain": "github.com",
+          "source_key": "joshua-d-miller/macoslaps",
+          "source_type": "github"
+        }
+      ],
+      "skip_reason": "joshua-d-miller-recipes description indicates distinct distribution: variant",
+      "substitutability": {
+        "compatible_artifact": true,
+        "notes": [
+          "same artifact format: pkg",
+          "joshua-d-miller-recipes description indicates distinct distribution: variant"
+        ],
+        "same_product": false
+      },
+      "verdict": "skip"
+    },
+    {
       "app_name": "Nudge",
       "duplicate_confidence": "HIGH",
       "id": "3e46442038f0",
@@ -14997,201 +16167,6 @@
         "compatible_artifact": true,
         "notes": [
           "same artifact format: pkg"
-        ],
-        "same_product": true
-      },
-      "verdict": "skip"
-    },
-    {
-      "app_name": "NVivo",
-      "duplicate_confidence": "HIGH",
-      "id": "3925e444856f",
-      "keeper_confidence": "NONE",
-      "match_reasons": [
-        "same normalized name and source domain",
-        "same normalized recipe name",
-        "same url source",
-        "similar name plus weak identity match"
-      ],
-      "member_count": 5,
-      "members": [
-        {
-          "artifact_formats": [
-            "dmg"
-          ],
-          "codesig_authorities": [],
-          "dependent_count": 0,
-          "dependent_repos": [],
-          "description": "Downloads the latest verison of NVivo 12",
-          "display_name": "NVivo",
-          "first_commit": "2018-10-16T15:21:11+01:00",
-          "has_arch_var": false,
-          "has_codesig": false,
-          "has_endofcheck": true,
-          "has_release_var": false,
-          "identifier": "com.github.andrewvalentine.download.NVivo12",
-          "input_vars": [
-            "NAME"
-          ],
-          "name_key": "nvivo",
-          "parent_recipe": "",
-          "processors": [
-            "URLDownloader",
-            "EndOfCheckPhase"
-          ],
-          "rel_path": "NVivo/NVivo12.download.recipe",
-          "repo": "andrewvalentine-recipes",
-          "skip_reason": null,
-          "source_domain": "download.qsrinternational.com",
-          "source_key": "download.qsrinternational.com/software/nvivo12formac/nvivo%2012.dmg",
-          "source_type": "url"
-        },
-        {
-          "artifact_formats": [
-            "dmg"
-          ],
-          "codesig_authorities": [
-            "identifier \"com.qsrinternational.NVivo-%version%\" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = A66L57342X"
-          ],
-          "dependent_count": 1,
-          "dependent_repos": [
-            "jazzace-recipes"
-          ],
-          "description": "Downloads the latest release of NVivo (Version 20 or later).\nThis recipe requires that you have Elliot Jordan's recipes (homebysix-recipes) in your RecipeRepos,\nas his VersionSplitter processor is used.\nNote that if your child recipe requires the current version number, the variable \"version\" will\nbe set to the major version (e.g., 20). Use the variable \"full_version\" or re-fetch the value\nusing a processor like AppDmgVersioner.\n",
-          "display_name": "NVivo",
-          "first_commit": "2018-06-15T14:15:10-06:00",
-          "has_arch_var": false,
-          "has_codesig": true,
-          "has_endofcheck": true,
-          "has_release_var": false,
-          "identifier": "com.github.jazzace.download.NVivo",
-          "input_vars": [
-            "NAME"
-          ],
-          "name_key": "nvivo",
-          "parent_recipe": "",
-          "processors": [
-            "URLDownloader",
-            "EndOfCheckPhase",
-            "AppDmgVersioner",
-            "VersionSplitter",
-            "CodeSignatureVerifier"
-          ],
-          "rel_path": "QSRInternational/NVivo.download.recipe",
-          "repo": "jazzace-recipes",
-          "skip_reason": null,
-          "source_domain": "download.qsrinternational.com",
-          "source_key": "download.qsrinternational.com/software/nvivoformac/nvivo.dmg",
-          "source_type": "url"
-        },
-        {
-          "artifact_formats": [
-            "dmg"
-          ],
-          "codesig_authorities": [
-            "anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = A66L57342X"
-          ],
-          "dependent_count": 1,
-          "dependent_repos": [
-            "joshua-d-miller-recipes"
-          ],
-          "description": "Downloads the latest version of NVivo.",
-          "display_name": "NVivo",
-          "first_commit": "2015-05-06T09:41:38-04:00",
-          "has_arch_var": false,
-          "has_codesig": true,
-          "has_endofcheck": true,
-          "has_release_var": false,
-          "identifier": "com.github.joshua-d-miller.download.nvivo",
-          "input_vars": [
-            "NAME"
-          ],
-          "name_key": "nvivo",
-          "parent_recipe": "",
-          "processors": [
-            "URLDownloader",
-            "EndOfCheckPhase",
-            "CodeSignatureVerifier"
-          ],
-          "rel_path": "NVivo/NVivo.download.recipe",
-          "repo": "joshua-d-miller-recipes",
-          "skip_reason": null,
-          "source_domain": "download.qsrinternational.com",
-          "source_key": "download.qsrinternational.com/software/nvivoformac/nvivo.dmg",
-          "source_type": "url"
-        },
-        {
-          "artifact_formats": [
-            "dmg"
-          ],
-          "codesig_authorities": [],
-          "dependent_count": 1,
-          "dependent_repos": [
-            "joshua-d-miller-recipes"
-          ],
-          "description": "Downloads the latest verison of NVivo 10",
-          "display_name": "NVivo",
-          "first_commit": "2015-10-19T17:11:52-04:00",
-          "has_arch_var": false,
-          "has_codesig": false,
-          "has_endofcheck": true,
-          "has_release_var": false,
-          "identifier": "com.github.joshua-d-miller.download.nvivo10",
-          "input_vars": [
-            "NAME"
-          ],
-          "name_key": "nvivo",
-          "parent_recipe": "",
-          "processors": [
-            "URLDownloader",
-            "EndOfCheckPhase"
-          ],
-          "rel_path": "NVivo/NVivo10.download.recipe",
-          "repo": "joshua-d-miller-recipes",
-          "skip_reason": null,
-          "source_domain": "download.qsrinternational.com",
-          "source_key": "download.qsrinternational.com/software/nvivo10formac/nvivo.dmg",
-          "source_type": "url"
-        },
-        {
-          "artifact_formats": [
-            "dmg"
-          ],
-          "codesig_authorities": [],
-          "dependent_count": 1,
-          "dependent_repos": [
-            "joshua-d-miller-recipes"
-          ],
-          "description": "Downloads the latest verison of NVivo 11",
-          "display_name": "NVivo",
-          "first_commit": "2015-10-19T17:11:52-04:00",
-          "has_arch_var": false,
-          "has_codesig": false,
-          "has_endofcheck": true,
-          "has_release_var": false,
-          "identifier": "com.github.joshua-d-miller.download.nvivo11",
-          "input_vars": [
-            "NAME"
-          ],
-          "name_key": "nvivo",
-          "parent_recipe": "",
-          "processors": [
-            "URLDownloader",
-            "EndOfCheckPhase"
-          ],
-          "rel_path": "NVivo/NVivo11.download.recipe",
-          "repo": "joshua-d-miller-recipes",
-          "skip_reason": null,
-          "source_domain": "download.qsrinternational.com",
-          "source_key": "download.qsrinternational.com/software/nvivo11formac/nvivo.dmg",
-          "source_type": "url"
-        }
-      ],
-      "skip_reason": "These recipes target distinct NVivo versions: andrewvalentine targets NVivo 12 (download URL: NVivo12forMac), joshua-d-miller has separate recipes for NVivo 10, 11, and current, and jazzace targets NVivo 20+ (current with VersionSplitter for major version). They download from version-specific URLs at download.qsrinternational.com. These are distinct version-pinned distributions, not true duplicates.",
-      "substitutability": {
-        "compatible_artifact": true,
-        "notes": [
-          "same artifact format: dmg"
         ],
         "same_product": true
       },
@@ -17049,6 +18024,164 @@
         {
           "category": "keeper",
           "text": "has CodeSignatureVerifier; has EndOfCheckPhase; has architecture input; url source"
+        }
+      ],
+      "substitutability": {
+        "compatible_artifact": true,
+        "notes": [
+          "same artifact format: dmg"
+        ],
+        "same_product": true
+      },
+      "verdict": "recommend"
+    },
+    {
+      "app_name": "Cryptomator",
+      "criteria": [
+        {
+          "key": "codesig",
+          "label": "CodeSignatureVerifier"
+        },
+        {
+          "key": "endofcheck",
+          "label": "EndOfCheckPhase"
+        },
+        {
+          "key": "source",
+          "label": "Source resilience"
+        },
+        {
+          "key": "arch",
+          "label": "Architecture support"
+        },
+        {
+          "key": "release",
+          "label": "Release/channel support"
+        },
+        {
+          "key": "history",
+          "label": "First commit tiebreaker"
+        }
+      ],
+      "deprecate": [
+        {
+          "dependent_count": 1,
+          "reason": "weaker duplicate",
+          "rel_path": "Cryptomator/Cryptomator.download.recipe",
+          "repo": "ahousseini-recipes",
+          "score": 7.85
+        }
+      ],
+      "deprecation_message": "Consider switching to Cryptomator recipes in the joshua-d-miller-recipes repo. This recipe is deprecated and will be removed in the future.",
+      "duplicate_confidence": "MEDIUM",
+      "id": "f59f9692643b",
+      "keep": [
+        {
+          "reason": "has CodeSignatureVerifier; has EndOfCheckPhase; has architecture input; github source",
+          "rel_path": "Skymatic/Cryptomator.download.recipe",
+          "repo": "joshua-d-miller-recipes",
+          "score": 10.85
+        }
+      ],
+      "keeper_confidence": "HIGH",
+      "match_reasons": [
+        "same normalized name and code signing authority",
+        "same normalized recipe name",
+        "similar name plus weak identity match"
+      ],
+      "member_count": 2,
+      "members": [
+        {
+          "artifact_formats": [
+            "dmg"
+          ],
+          "codesig_authorities": [
+            "identifier \"org.cryptomator\" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = YZQJQUHA3L"
+          ],
+          "dependent_count": 1,
+          "dependent_repos": [
+            "ahousseini-recipes"
+          ],
+          "description": "Downloads the latest version of Cryptomator.",
+          "display_name": "Cryptomator",
+          "first_commit": "2020-06-23T10:22:00+02:00",
+          "has_arch_var": true,
+          "has_codesig": true,
+          "has_endofcheck": true,
+          "has_release_var": false,
+          "identifier": "com.github.ahousseini-recipes.download.Cryptomator",
+          "input_vars": [
+            "ARCH",
+            "NAME"
+          ],
+          "name_key": "cryptomator",
+          "parent_recipe": "",
+          "processors": [
+            "HomebrewCaskURL",
+            "FindAndReplace",
+            "URLDownloader",
+            "EndOfCheckPhase",
+            "CodeSignatureVerifier"
+          ],
+          "rel_path": "Cryptomator/Cryptomator.download.recipe",
+          "repo": "ahousseini-recipes",
+          "skip_reason": null,
+          "source_domain": null,
+          "source_key": "processor:HomebrewCaskURL",
+          "source_type": "unknown"
+        },
+        {
+          "artifact_formats": [
+            "dmg"
+          ],
+          "codesig_authorities": [
+            "identifier \"org.cryptomator\" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = YZQJQUHA3L"
+          ],
+          "dependent_count": 3,
+          "dependent_repos": [
+            "almenscorner-recipes",
+            "joshua-d-miller-recipes"
+          ],
+          "description": "Downloads the latest Cryptomator from GitHub. ARCH is arm64 (Apple silicon) or x64 (Intel).",
+          "display_name": "Cryptomator",
+          "first_commit": "2019-07-23T08:01:46-04:00",
+          "has_arch_var": true,
+          "has_codesig": true,
+          "has_endofcheck": true,
+          "has_release_var": false,
+          "identifier": "com.github.joshua-d-miller.download.cryptomator",
+          "input_vars": [
+            "ARCH",
+            "NAME"
+          ],
+          "name_key": "cryptomator",
+          "parent_recipe": "",
+          "processors": [
+            "GitHubReleasesInfoProvider",
+            "URLDownloader",
+            "EndOfCheckPhase",
+            "CodeSignatureVerifier"
+          ],
+          "rel_path": "Skymatic/Cryptomator.download.recipe",
+          "repo": "joshua-d-miller-recipes",
+          "skip_reason": null,
+          "source_domain": "github.com",
+          "source_key": "cryptomator/cryptomator",
+          "source_type": "github"
+        }
+      ],
+      "rationale": [
+        {
+          "category": "duplicate",
+          "text": "same normalized name and code signing authority; same normalized recipe name; similar name plus weak identity match"
+        },
+        {
+          "category": "artifact",
+          "text": "same artifact format: dmg"
+        },
+        {
+          "category": "keeper",
+          "text": "has CodeSignatureVerifier; has EndOfCheckPhase; has architecture input; github source"
         }
       ],
       "substitutability": {
@@ -19316,7 +20449,7 @@
           "reason": "has CodeSignatureVerifier; has EndOfCheckPhase; url source; has useful description",
           "rel_path": "Cisco/CiscoJabber.download.recipe",
           "repo": "joshua-d-miller-recipes",
-          "score": 7.6
+          "score": 7.85
         }
       ],
       "keeper_confidence": "MEDIUM",
@@ -19375,7 +20508,7 @@
             "Developer ID Certification Authority",
             "Developer ID Installer: Cisco (DE8Y96K9QP)"
           ],
-          "dependent_count": 2,
+          "dependent_count": 3,
           "dependent_repos": [
             "joshua-d-miller-recipes",
             "peshay-recipes"
@@ -19390,7 +20523,8 @@
           "identifier": "com.github.joshua-d-miller.download.ciscojabber",
           "input_vars": [
             "NAME",
-            "SEARCH_URL"
+            "SEARCH_URL",
+            "USER_AGENT"
           ],
           "name_key": "ciscojabber",
           "parent_recipe": "",
@@ -19403,8 +20537,8 @@
           "rel_path": "Cisco/CiscoJabber.download.recipe",
           "repo": "joshua-d-miller-recipes",
           "skip_reason": null,
-          "source_domain": "www.webex.com",
-          "source_key": "www.webex.com/downloads/jabber.html",
+          "source_domain": "formulae.brew.sh",
+          "source_key": "formulae.brew.sh/api/cask/cisco-jabber.json",
           "source_type": "url"
         }
       ],
@@ -20413,6 +21547,168 @@
         "compatible_artifact": true,
         "notes": [
           "same artifact format: dmg"
+        ],
+        "same_product": true
+      },
+      "verdict": "recommend"
+    },
+    {
+      "app_name": "DYMO Connect",
+      "criteria": [
+        {
+          "key": "codesig",
+          "label": "CodeSignatureVerifier"
+        },
+        {
+          "key": "endofcheck",
+          "label": "EndOfCheckPhase"
+        },
+        {
+          "key": "source",
+          "label": "Source resilience"
+        },
+        {
+          "key": "arch",
+          "label": "Architecture support"
+        },
+        {
+          "key": "release",
+          "label": "Release/channel support"
+        },
+        {
+          "key": "history",
+          "label": "First commit tiebreaker"
+        }
+      ],
+      "deprecate": [
+        {
+          "dependent_count": 1,
+          "reason": "weaker duplicate",
+          "rel_path": "DYMO/DYMOConnect.download.recipe.yaml",
+          "repo": "davidbpirie-recipes",
+          "score": 7.25
+        }
+      ],
+      "deprecation_message": "Consider switching to DYMO Connect recipes in the joshua-d-miller-recipes repo. This recipe is deprecated and will be removed in the future.",
+      "duplicate_confidence": "MEDIUM",
+      "id": "ebdb176f7725",
+      "keep": [
+        {
+          "reason": "has CodeSignatureVerifier; has EndOfCheckPhase; has architecture input; url source",
+          "rel_path": "DYMO/DYMOConnect.download.recipe",
+          "repo": "joshua-d-miller-recipes",
+          "score": 9.1
+        }
+      ],
+      "keeper_confidence": "MEDIUM",
+      "match_reasons": [
+        "same normalized name and code signing authority",
+        "same normalized recipe name",
+        "similar name plus weak identity match"
+      ],
+      "member_count": 2,
+      "members": [
+        {
+          "artifact_formats": [
+            "pkg"
+          ],
+          "codesig_authorities": [
+            "Apple Root CA",
+            "Developer ID Certification Authority",
+            "Developer ID Installer: Sanford, L.P. (N3S6676K3E)"
+          ],
+          "dependent_count": 1,
+          "dependent_repos": [
+            "davidbpirie-recipes"
+          ],
+          "description": "Downloads latest DYMO Connect package.",
+          "display_name": "DYMOConnect",
+          "first_commit": "2023-07-20T12:17:38+10:00",
+          "has_arch_var": false,
+          "has_codesig": true,
+          "has_endofcheck": true,
+          "has_release_var": false,
+          "identifier": "com.github.davidbpirie.download.DYMOConnect",
+          "input_vars": [
+            "BASE_URL",
+            "NAME",
+            "RE_PATTERN",
+            "request_headers"
+          ],
+          "name_key": "dymoconnect",
+          "parent_recipe": "",
+          "processors": [
+            "URLTextSearcher",
+            "URLDownloader",
+            "EndOfCheckPhase",
+            "CodeSignatureVerifier"
+          ],
+          "rel_path": "DYMO/DYMOConnect.download.recipe.yaml",
+          "repo": "davidbpirie-recipes",
+          "skip_reason": null,
+          "source_domain": "www.dymo.com",
+          "source_key": "www.dymo.com/support",
+          "source_type": "url"
+        },
+        {
+          "artifact_formats": [
+            "pkg"
+          ],
+          "codesig_authorities": [
+            "Apple Root CA",
+            "Developer ID Certification Authority",
+            "Developer ID Installer: Sanford, L.P. (N3S6676K3E)"
+          ],
+          "dependent_count": 2,
+          "dependent_repos": [
+            "joshua-d-miller-recipes"
+          ],
+          "description": "Downloads the latest DYMO Connect for Desktop. ARCH is Arm64 or X64 (today both are the same universal package).",
+          "display_name": "DYMO Connect",
+          "first_commit": "2026-12-16T01:18:49-05:00",
+          "has_arch_var": true,
+          "has_codesig": true,
+          "has_endofcheck": true,
+          "has_release_var": false,
+          "identifier": "com.github.joshua-d-miller.download.DYMOConnect",
+          "input_vars": [
+            "ARCH",
+            "NAME"
+          ],
+          "name_key": "dymoconnect",
+          "parent_recipe": "",
+          "processors": [
+            "URLTextSearcher",
+            "URLDownloader",
+            "EndOfCheckPhase",
+            "CodeSignatureVerifier"
+          ],
+          "rel_path": "DYMO/DYMOConnect.download.recipe",
+          "repo": "joshua-d-miller-recipes",
+          "skip_reason": null,
+          "source_domain": "download.dymo.com",
+          "source_key": "download.dymo.com/software/dymoconnect/updates/mac/updates.xml",
+          "source_type": "url"
+        }
+      ],
+      "rationale": [
+        {
+          "category": "duplicate",
+          "text": "same normalized name and code signing authority; same normalized recipe name; similar name plus weak identity match"
+        },
+        {
+          "category": "artifact",
+          "text": "same artifact format: pkg"
+        },
+        {
+          "category": "keeper",
+          "text": "has CodeSignatureVerifier; has EndOfCheckPhase; has architecture input; url source"
+        }
+      ],
+      "substitutability": {
+        "compatible_artifact": true,
+        "notes": [
+          "same artifact format: pkg"
         ],
         "same_product": true
       },
@@ -21945,166 +23241,6 @@
         {
           "category": "duplicate",
           "text": "same normalized name and code signing authority; same normalized name and source domain; same normalized recipe name; similar name plus weak identity match"
-        },
-        {
-          "category": "artifact",
-          "text": "same artifact format: dmg"
-        },
-        {
-          "category": "keeper",
-          "text": "has CodeSignatureVerifier; has EndOfCheckPhase; has architecture input; url source"
-        }
-      ],
-      "substitutability": {
-        "compatible_artifact": true,
-        "notes": [
-          "same artifact format: dmg"
-        ],
-        "same_product": true
-      },
-      "verdict": "recommend"
-    },
-    {
-      "app_name": "OBS",
-      "criteria": [
-        {
-          "key": "codesig",
-          "label": "CodeSignatureVerifier"
-        },
-        {
-          "key": "endofcheck",
-          "label": "EndOfCheckPhase"
-        },
-        {
-          "key": "source",
-          "label": "Source resilience"
-        },
-        {
-          "key": "arch",
-          "label": "Architecture support"
-        },
-        {
-          "key": "release",
-          "label": "Release/channel support"
-        },
-        {
-          "key": "history",
-          "label": "First commit tiebreaker"
-        }
-      ],
-      "deprecate": [
-        {
-          "dependent_count": 1,
-          "reason": "weaker duplicate",
-          "rel_path": "OBS/OBS.download.recipe",
-          "repo": "ahousseini-recipes",
-          "score": 7.35
-        }
-      ],
-      "deprecation_message": "Consider switching to OBS recipes in the nstrauss-recipes repo. This recipe is deprecated and will be removed in the future.",
-      "duplicate_confidence": "MEDIUM",
-      "id": "6e49231153c2",
-      "keep": [
-        {
-          "reason": "has CodeSignatureVerifier; has EndOfCheckPhase; has architecture input; url source",
-          "rel_path": "OBS/OBS.download.recipe",
-          "repo": "nstrauss-recipes",
-          "score": 9.1
-        }
-      ],
-      "keeper_confidence": "MEDIUM",
-      "match_reasons": [
-        "same normalized name and code signing authority",
-        "same normalized recipe name",
-        "similar name plus weak identity match"
-      ],
-      "member_count": 2,
-      "members": [
-        {
-          "artifact_formats": [
-            "dmg"
-          ],
-          "codesig_authorities": [
-            "identifier \"com.obsproject.obs-studio\" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = \"2MMRE5MTB8\""
-          ],
-          "dependent_count": 1,
-          "dependent_repos": [
-            "ahousseini-recipes"
-          ],
-          "description": "",
-          "display_name": "OBS",
-          "first_commit": "2020-09-11T16:38:04+02:00",
-          "has_arch_var": true,
-          "has_codesig": true,
-          "has_endofcheck": true,
-          "has_release_var": false,
-          "identifier": "com.github.ahousseini-recipes.download.OBS",
-          "input_vars": [
-            "ARCH",
-            "NAME"
-          ],
-          "name_key": "obs",
-          "parent_recipe": "",
-          "processors": [
-            "HomebrewCaskURL",
-            "FindAndReplace",
-            "URLDownloader",
-            "EndOfCheckPhase",
-            "CodeSignatureVerifier"
-          ],
-          "rel_path": "OBS/OBS.download.recipe",
-          "repo": "ahousseini-recipes",
-          "skip_reason": null,
-          "source_domain": null,
-          "source_key": "processor:HomebrewCaskURL",
-          "source_type": "unknown"
-        },
-        {
-          "artifact_formats": [
-            "dmg"
-          ],
-          "codesig_authorities": [
-            "identifier \"com.obsproject.obs-studio\" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = \"2MMRE5MTB8\""
-          ],
-          "dependent_count": 2,
-          "dependent_repos": [
-            "joshua-d-miller-recipes",
-            "nstrauss-recipes"
-          ],
-          "description": "Download the latest OBS disk image.\n    For ARCH use \"intel\" for Intel/x86_64 or \"apple\" for ARM/arm64",
-          "display_name": "OBS",
-          "first_commit": "2020-01-17T15:41:01-06:00",
-          "has_arch_var": true,
-          "has_codesig": true,
-          "has_endofcheck": true,
-          "has_release_var": false,
-          "identifier": "com.github.nstrauss.download.OBS",
-          "input_vars": [
-            "ARCH",
-            "NAME",
-            "RE_PATTERN",
-            "SEARCH_URL"
-          ],
-          "name_key": "obs",
-          "parent_recipe": "",
-          "processors": [
-            "URLTextSearcher",
-            "URLDownloader",
-            "EndOfCheckPhase",
-            "CodeSignatureVerifier"
-          ],
-          "rel_path": "OBS/OBS.download.recipe",
-          "repo": "nstrauss-recipes",
-          "skip_reason": null,
-          "source_domain": "obsproject.com",
-          "source_key": "obsproject.com/download",
-          "source_type": "url"
-        }
-      ],
-      "rationale": [
-        {
-          "category": "duplicate",
-          "text": "same normalized name and code signing authority; same normalized recipe name; similar name plus weak identity match"
         },
         {
           "category": "artifact",
@@ -24772,164 +25908,6 @@
       "verdict": "recommend"
     },
     {
-      "app_name": "Cryptomator",
-      "criteria": [
-        {
-          "key": "codesig",
-          "label": "CodeSignatureVerifier"
-        },
-        {
-          "key": "endofcheck",
-          "label": "EndOfCheckPhase"
-        },
-        {
-          "key": "source",
-          "label": "Source resilience"
-        },
-        {
-          "key": "arch",
-          "label": "Architecture support"
-        },
-        {
-          "key": "release",
-          "label": "Release/channel support"
-        },
-        {
-          "key": "history",
-          "label": "First commit tiebreaker"
-        }
-      ],
-      "deprecate": [
-        {
-          "dependent_count": 1,
-          "reason": "weaker duplicate",
-          "rel_path": "Cryptomator/Cryptomator.download.recipe",
-          "repo": "ahousseini-recipes",
-          "score": 7.85
-        }
-      ],
-      "deprecation_message": "Consider switching to Cryptomator recipes in the joshua-d-miller-recipes repo. This recipe is deprecated and will be removed in the future.",
-      "duplicate_confidence": "MEDIUM",
-      "id": "f59f9692643b",
-      "keep": [
-        {
-          "reason": "has CodeSignatureVerifier; has EndOfCheckPhase; url source; has useful description",
-          "rel_path": "Skymatic/Cryptomator.download.recipe",
-          "repo": "joshua-d-miller-recipes",
-          "score": 7.6
-        }
-      ],
-      "keeper_confidence": "LOW",
-      "match_reasons": [
-        "same normalized name and code signing authority",
-        "same normalized recipe name",
-        "similar name plus weak identity match"
-      ],
-      "member_count": 2,
-      "members": [
-        {
-          "artifact_formats": [
-            "dmg"
-          ],
-          "codesig_authorities": [
-            "identifier \"org.cryptomator\" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = YZQJQUHA3L"
-          ],
-          "dependent_count": 1,
-          "dependent_repos": [
-            "ahousseini-recipes"
-          ],
-          "description": "Downloads the latest version of Cryptomator.",
-          "display_name": "Cryptomator",
-          "first_commit": "2020-06-23T10:22:00+02:00",
-          "has_arch_var": true,
-          "has_codesig": true,
-          "has_endofcheck": true,
-          "has_release_var": false,
-          "identifier": "com.github.ahousseini-recipes.download.Cryptomator",
-          "input_vars": [
-            "ARCH",
-            "NAME"
-          ],
-          "name_key": "cryptomator",
-          "parent_recipe": "",
-          "processors": [
-            "HomebrewCaskURL",
-            "FindAndReplace",
-            "URLDownloader",
-            "EndOfCheckPhase",
-            "CodeSignatureVerifier"
-          ],
-          "rel_path": "Cryptomator/Cryptomator.download.recipe",
-          "repo": "ahousseini-recipes",
-          "skip_reason": null,
-          "source_domain": null,
-          "source_key": "processor:HomebrewCaskURL",
-          "source_type": "unknown"
-        },
-        {
-          "artifact_formats": [
-            "dmg"
-          ],
-          "codesig_authorities": [
-            "identifier \"org.cryptomator\" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = YZQJQUHA3L"
-          ],
-          "dependent_count": 2,
-          "dependent_repos": [
-            "almenscorner-recipes",
-            "joshua-d-miller-recipes"
-          ],
-          "description": "Downloads the latest verison of Cryptomator",
-          "display_name": "Cryptomator",
-          "first_commit": "2019-07-23T08:01:46-04:00",
-          "has_arch_var": false,
-          "has_codesig": true,
-          "has_endofcheck": true,
-          "has_release_var": false,
-          "identifier": "com.github.joshua-d-miller.download.cryptomator",
-          "input_vars": [
-            "NAME",
-            "SEARCH_URL"
-          ],
-          "name_key": "cryptomator",
-          "parent_recipe": "",
-          "processors": [
-            "URLTextSearcher",
-            "URLDownloader",
-            "EndOfCheckPhase",
-            "CodeSignatureVerifier"
-          ],
-          "rel_path": "Skymatic/Cryptomator.download.recipe",
-          "repo": "joshua-d-miller-recipes",
-          "skip_reason": null,
-          "source_domain": "cryptomator.org",
-          "source_key": "cryptomator.org/downloads/mac/thanks",
-          "source_type": "url"
-        }
-      ],
-      "rationale": [
-        {
-          "category": "duplicate",
-          "text": "same normalized name and code signing authority; same normalized recipe name; similar name plus weak identity match"
-        },
-        {
-          "category": "artifact",
-          "text": "same artifact format: dmg"
-        },
-        {
-          "category": "keeper",
-          "text": "has CodeSignatureVerifier; has EndOfCheckPhase; url source; has useful description"
-        }
-      ],
-      "substitutability": {
-        "compatible_artifact": true,
-        "notes": [
-          "same artifact format: dmg"
-        ],
-        "same_product": true
-      },
-      "verdict": "recommend"
-    },
-    {
       "app_name": "DeepL",
       "criteria": [
         {
@@ -25076,161 +26054,6 @@
         {
           "category": "keeper",
           "text": "has CodeSignatureVerifier; has EndOfCheckPhase; sparkle source; has useful description"
-        }
-      ],
-      "substitutability": {
-        "compatible_artifact": true,
-        "notes": [
-          "same artifact format: dmg"
-        ],
-        "same_product": true
-      },
-      "verdict": "recommend"
-    },
-    {
-      "app_name": "Dropbox Capture",
-      "criteria": [
-        {
-          "key": "codesig",
-          "label": "CodeSignatureVerifier"
-        },
-        {
-          "key": "endofcheck",
-          "label": "EndOfCheckPhase"
-        },
-        {
-          "key": "source",
-          "label": "Source resilience"
-        },
-        {
-          "key": "arch",
-          "label": "Architecture support"
-        },
-        {
-          "key": "release",
-          "label": "Release/channel support"
-        },
-        {
-          "key": "history",
-          "label": "First commit tiebreaker"
-        }
-      ],
-      "deprecate": [
-        {
-          "dependent_count": 2,
-          "reason": "weaker duplicate",
-          "rel_path": "Dropbox/DropboxCapture.download.recipe",
-          "repo": "joshua-d-miller-recipes",
-          "score": 7.6
-        }
-      ],
-      "deprecation_message": "Consider switching to Dropbox Capture recipes in the ahousseini-recipes repo. This recipe is deprecated and will be removed in the future.",
-      "duplicate_confidence": "MEDIUM",
-      "id": "c019d6ff69d3",
-      "keep": [
-        {
-          "reason": "has CodeSignatureVerifier; has EndOfCheckPhase; has architecture input; url source",
-          "rel_path": "Dropbox Capture/Dropbox Capture.download.recipe",
-          "repo": "ahousseini-recipes",
-          "score": 8.35
-        }
-      ],
-      "keeper_confidence": "LOW",
-      "match_reasons": [
-        "same normalized name and code signing authority",
-        "same normalized recipe name",
-        "similar name plus weak identity match"
-      ],
-      "member_count": 2,
-      "members": [
-        {
-          "artifact_formats": [
-            "dmg"
-          ],
-          "codesig_authorities": [
-            "identifier \"com.electron.dropbox-capture\" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = G7HH3F8CAK"
-          ],
-          "dependent_count": 1,
-          "dependent_repos": [
-            "ahousseini-recipes"
-          ],
-          "description": "",
-          "display_name": "Dropbox Capture",
-          "first_commit": "2021-09-26T22:30:04+02:00",
-          "has_arch_var": true,
-          "has_codesig": true,
-          "has_endofcheck": true,
-          "has_release_var": false,
-          "identifier": "com.github.ahousseini-recipes.download.DropboxCapture",
-          "input_vars": [
-            "ARCH",
-            "NAME"
-          ],
-          "name_key": "dropboxcapture",
-          "parent_recipe": "",
-          "processors": [
-            "URLTextSearcher",
-            "URLDownloader",
-            "EndOfCheckPhase",
-            "CodeSignatureVerifier",
-            "Versioner"
-          ],
-          "rel_path": "Dropbox Capture/Dropbox Capture.download.recipe",
-          "repo": "ahousseini-recipes",
-          "skip_reason": null,
-          "source_domain": "www.dropbox.com",
-          "source_key": "www.dropbox.com/capture/download",
-          "source_type": "url"
-        },
-        {
-          "artifact_formats": [
-            "dmg"
-          ],
-          "codesig_authorities": [
-            "identifier \"com.electron.dropbox-capture\" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = G7HH3F8CAK"
-          ],
-          "dependent_count": 2,
-          "dependent_repos": [
-            "joshua-d-miller-recipes"
-          ],
-          "description": "Downloads the latest verison of Dropbox Capture",
-          "display_name": "Dropbox Capture",
-          "first_commit": "2021-10-15T10:48:45-04:00",
-          "has_arch_var": false,
-          "has_codesig": true,
-          "has_endofcheck": true,
-          "has_release_var": false,
-          "identifier": "com.github.joshua-d-miller.download.DropboxCapture",
-          "input_vars": [
-            "NAME"
-          ],
-          "name_key": "dropboxcapture",
-          "parent_recipe": "",
-          "processors": [
-            "URLDownloader",
-            "EndOfCheckPhase",
-            "CodeSignatureVerifier"
-          ],
-          "rel_path": "Dropbox/DropboxCapture.download.recipe",
-          "repo": "joshua-d-miller-recipes",
-          "skip_reason": null,
-          "source_domain": "clientupdates.dropboxstatic.com",
-          "source_key": "clientupdates.dropboxstatic.com/dbx-releng/dropbox_capture/mac/dropbox_capture.dmg",
-          "source_type": "url"
-        }
-      ],
-      "rationale": [
-        {
-          "category": "duplicate",
-          "text": "same normalized name and code signing authority; same normalized recipe name; similar name plus weak identity match"
-        },
-        {
-          "category": "artifact",
-          "text": "same artifact format: dmg"
-        },
-        {
-          "category": "keeper",
-          "text": "has CodeSignatureVerifier; has EndOfCheckPhase; has architecture input; url source"
         }
       ],
       "substitutability": {
@@ -26599,11 +27422,11 @@
       ],
       "deprecate": [
         {
-          "dependent_count": 1,
+          "dependent_count": 2,
           "reason": "weaker duplicate",
           "rel_path": "Mendeley/MendeleyReferenceManager.download.recipe",
           "repo": "joshua-d-miller-recipes",
-          "score": 7.35
+          "score": 7.6
         }
       ],
       "deprecation_message": "Consider switching to Mendeley Reference Manager recipes in the grahampugh-recipes repo. This recipe is deprecated and will be removed in the future.",
@@ -26672,7 +27495,7 @@
           "codesig_authorities": [
             "identifier \"com.elsevier.mendeley\" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = \"45K89Y5X9B\""
           ],
-          "dependent_count": 1,
+          "dependent_count": 2,
           "dependent_repos": [
             "joshua-d-miller-recipes"
           ],
@@ -27773,6 +28596,163 @@
         {
           "category": "keeper",
           "text": "has CodeSignatureVerifier; has EndOfCheckPhase; url source; has useful description"
+        }
+      ],
+      "substitutability": {
+        "compatible_artifact": true,
+        "notes": [
+          "same artifact format: dmg"
+        ],
+        "same_product": true
+      },
+      "verdict": "recommend"
+    },
+    {
+      "app_name": "QGIS",
+      "criteria": [
+        {
+          "key": "codesig",
+          "label": "CodeSignatureVerifier"
+        },
+        {
+          "key": "endofcheck",
+          "label": "EndOfCheckPhase"
+        },
+        {
+          "key": "source",
+          "label": "Source resilience"
+        },
+        {
+          "key": "arch",
+          "label": "Architecture support"
+        },
+        {
+          "key": "release",
+          "label": "Release/channel support"
+        },
+        {
+          "key": "history",
+          "label": "First commit tiebreaker"
+        }
+      ],
+      "deprecate": [
+        {
+          "dependent_count": 1,
+          "reason": "weaker duplicate",
+          "rel_path": "QGIS/QGIS.download.recipe",
+          "repo": "MLBZ521-recipes",
+          "score": 8.35
+        }
+      ],
+      "deprecation_message": "Consider switching to QGIS recipes in the joshua-d-miller-recipes repo. This recipe is deprecated and will be removed in the future.",
+      "duplicate_confidence": "MEDIUM",
+      "id": "2f0af04081b2",
+      "keep": [
+        {
+          "reason": "has CodeSignatureVerifier; has EndOfCheckPhase; has release/channel input; url source",
+          "rel_path": "QGIS/QGIS.download.recipe",
+          "repo": "joshua-d-miller-recipes",
+          "score": 8.85
+        }
+      ],
+      "keeper_confidence": "LOW",
+      "match_reasons": [
+        "same normalized name and code signing authority",
+        "same normalized name and source domain",
+        "same normalized recipe name",
+        "similar name plus weak identity match"
+      ],
+      "member_count": 2,
+      "members": [
+        {
+          "artifact_formats": [
+            "dmg"
+          ],
+          "codesig_authorities": [
+            "identifier \"org.qgis.qgis3\" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = \"4F7N4UDA22\""
+          ],
+          "dependent_count": 1,
+          "dependent_repos": [
+            "MLBZ521-recipes"
+          ],
+          "description": "Downloads the latest version of QGIS.  Requires python.org Python 3 to be pre-installed - other distributions are not supported.\n\nSupports either the latest release or Long Term (support) Release.  Override the key \"RELEASE_TYPE\" to specify which you need:\nLatest Release = \"pr\"\nLong Term (support) Release = \"ltr\"",
+          "display_name": "QGIS",
+          "first_commit": "2018-05-09T13:18:07-07:00",
+          "has_arch_var": false,
+          "has_codesig": true,
+          "has_endofcheck": true,
+          "has_release_var": true,
+          "identifier": "com.github.mlbz521.download.QGIS",
+          "input_vars": [
+            "NAME",
+            "RELEASE_TYPE",
+            "URL"
+          ],
+          "name_key": "qgis",
+          "parent_recipe": "",
+          "processors": [
+            "URLDownloader",
+            "EndOfCheckPhase",
+            "CodeSignatureVerifier"
+          ],
+          "rel_path": "QGIS/QGIS.download.recipe",
+          "repo": "MLBZ521-recipes",
+          "skip_reason": null,
+          "source_domain": "download.qgis.org",
+          "source_key": "download.qgis.org/downloads/macos/qgis-macos-{var}.dmg",
+          "source_type": "url"
+        },
+        {
+          "artifact_formats": [
+            "dmg"
+          ],
+          "codesig_authorities": [
+            "identifier \"org.qgis.qgis3\" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = \"4F7N4UDA22\""
+          ],
+          "dependent_count": 3,
+          "dependent_repos": [
+            "almenscorner-recipes",
+            "joshua-d-miller-recipes"
+          ],
+          "description": "Downloads the latest QGIS. RELEASE_TYPE is pr (latest release) or ltr (long-term release).",
+          "display_name": "QGIS",
+          "first_commit": "2021-04-30T13:41:55-04:00",
+          "has_arch_var": false,
+          "has_codesig": true,
+          "has_endofcheck": true,
+          "has_release_var": true,
+          "identifier": "com.github.joshua-d-miller.download.qgis",
+          "input_vars": [
+            "NAME",
+            "RELEASE_TYPE"
+          ],
+          "name_key": "qgis",
+          "parent_recipe": "",
+          "processors": [
+            "URLDownloader",
+            "EndOfCheckPhase",
+            "CodeSignatureVerifier"
+          ],
+          "rel_path": "QGIS/QGIS.download.recipe",
+          "repo": "joshua-d-miller-recipes",
+          "skip_reason": null,
+          "source_domain": "download.qgis.org",
+          "source_key": "download.qgis.org/downloads/macos/qgis-macos-pr.dmg",
+          "source_type": "url"
+        }
+      ],
+      "rationale": [
+        {
+          "category": "duplicate",
+          "text": "same normalized name and code signing authority; same normalized name and source domain; same normalized recipe name; similar name plus weak identity match"
+        },
+        {
+          "category": "artifact",
+          "text": "same artifact format: dmg"
+        },
+        {
+          "category": "keeper",
+          "text": "has CodeSignatureVerifier; has EndOfCheckPhase; has release/channel input; url source"
         }
       ],
       "substitutability": {
@@ -30823,6 +31803,136 @@
       "verdict": "skip"
     },
     {
+      "app_name": "NVivo",
+      "duplicate_confidence": "MEDIUM",
+      "id": "a64ba0ca2c82",
+      "keeper_confidence": "NONE",
+      "match_reasons": [
+        "same normalized name and source domain",
+        "same normalized recipe name",
+        "similar name plus weak identity match"
+      ],
+      "member_count": 3,
+      "members": [
+        {
+          "artifact_formats": [
+            "dmg"
+          ],
+          "codesig_authorities": [],
+          "dependent_count": 0,
+          "dependent_repos": [],
+          "description": "Downloads the latest verison of NVivo 12",
+          "display_name": "NVivo",
+          "first_commit": "2018-10-16T15:21:11+01:00",
+          "has_arch_var": false,
+          "has_codesig": false,
+          "has_endofcheck": true,
+          "has_release_var": false,
+          "identifier": "com.github.andrewvalentine.download.NVivo12",
+          "input_vars": [
+            "NAME"
+          ],
+          "name_key": "nvivo",
+          "parent_recipe": "",
+          "processors": [
+            "URLDownloader",
+            "EndOfCheckPhase"
+          ],
+          "rel_path": "NVivo/NVivo12.download.recipe",
+          "repo": "andrewvalentine-recipes",
+          "skip_reason": null,
+          "source_domain": "download.qsrinternational.com",
+          "source_key": "download.qsrinternational.com/software/nvivo12formac/nvivo%2012.dmg",
+          "source_type": "url"
+        },
+        {
+          "artifact_formats": [
+            "dmg"
+          ],
+          "codesig_authorities": [
+            "identifier \"com.qsrinternational.NVivo-%version%\" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = A66L57342X"
+          ],
+          "dependent_count": 1,
+          "dependent_repos": [
+            "jazzace-recipes"
+          ],
+          "description": "Downloads the latest release of NVivo (Version 20 or later).\nThis recipe requires that you have Elliot Jordan's recipes (homebysix-recipes) in your RecipeRepos,\nas his VersionSplitter processor is used.\nNote that if your child recipe requires the current version number, the variable \"version\" will\nbe set to the major version (e.g., 20). Use the variable \"full_version\" or re-fetch the value\nusing a processor like AppDmgVersioner.\n",
+          "display_name": "NVivo",
+          "first_commit": "2018-06-15T14:15:10-06:00",
+          "has_arch_var": false,
+          "has_codesig": true,
+          "has_endofcheck": true,
+          "has_release_var": false,
+          "identifier": "com.github.jazzace.download.NVivo",
+          "input_vars": [
+            "NAME"
+          ],
+          "name_key": "nvivo",
+          "parent_recipe": "",
+          "processors": [
+            "URLDownloader",
+            "EndOfCheckPhase",
+            "AppDmgVersioner",
+            "VersionSplitter",
+            "CodeSignatureVerifier"
+          ],
+          "rel_path": "QSRInternational/NVivo.download.recipe",
+          "repo": "jazzace-recipes",
+          "skip_reason": null,
+          "source_domain": "download.qsrinternational.com",
+          "source_key": "download.qsrinternational.com/software/nvivoformac/nvivo.dmg",
+          "source_type": "url"
+        },
+        {
+          "artifact_formats": [
+            "dmg"
+          ],
+          "codesig_authorities": [
+            "identifier \"com.lumivero.nvivo-%MAJOR_VERSION%\" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = \"8F4S7H8S59\""
+          ],
+          "dependent_count": 2,
+          "dependent_repos": [
+            "joshua-d-miller-recipes"
+          ],
+          "description": "Downloads the latest NVivo for Mac from Lumivero. Set MAJOR_VERSION to follow a newer major release (the download folder is NVivo<MAJOR_VERSION>forMac).\n\nNVivo for Mac is Intel-only (NVivo 15.7.0 ships an x86_64 binary) and needs Rosetta 2. Lumivero says it intends to ship a native Apple silicon version before macOS 28 (late 2027), which drops Rosetta for Intel apps. When it does, check the signature and bundle identifier here still match. Lumivero article (July 2026): https://community.lumivero.com/s/article/NVivo---Apple-Silicon-version",
+          "display_name": "NVivo",
+          "first_commit": "2015-05-06T09:41:38-04:00",
+          "has_arch_var": false,
+          "has_codesig": true,
+          "has_endofcheck": true,
+          "has_release_var": true,
+          "identifier": "com.github.joshua-d-miller.download.nvivo",
+          "input_vars": [
+            "MAJOR_VERSION",
+            "NAME"
+          ],
+          "name_key": "nvivo",
+          "parent_recipe": "",
+          "processors": [
+            "URLDownloader",
+            "EndOfCheckPhase",
+            "CodeSignatureVerifier"
+          ],
+          "rel_path": "NVivo/NVivo.download.recipe",
+          "repo": "joshua-d-miller-recipes",
+          "skip_reason": null,
+          "source_domain": "download.qsrinternational.com",
+          "source_key": "download.qsrinternational.com/software/nvivo15formac/nvivo.dmg",
+          "source_type": "url"
+        }
+      ],
+      "skip_reason": "These recipes target distinct NVivo versions: andrewvalentine targets NVivo 12 (download URL: NVivo12forMac), joshua-d-miller has separate recipes for NVivo 10, 11, and current, and jazzace targets NVivo 20+ (current with VersionSplitter for major version). They download from version-specific URLs at download.qsrinternational.com. These are distinct version-pinned distributions, not true duplicates.",
+      "substitutability": {
+        "compatible_artifact": true,
+        "notes": [
+          "same artifact format: dmg",
+          "joshua-d-miller-recipes description indicates distinct distribution: rosetta"
+        ],
+        "same_product": false
+      },
+      "verdict": "skip"
+    },
+    {
       "app_name": "Postman",
       "duplicate_confidence": "MEDIUM",
       "id": "5ef7a29cb54f",
@@ -31940,6 +33050,114 @@
           "skip_reason": null,
           "source_domain": "trials3.adobe.com",
           "source_key": "trials3.adobe.com/adobeproducts/apro/acrobat_helpx/osx10/acrobat_dc_web_wwmui.dmg",
+          "source_type": "url"
+        }
+      ],
+      "skip_reason": "different artifact formats: dmg, pkg",
+      "substitutability": {
+        "compatible_artifact": false,
+        "notes": [
+          "different artifact formats: dmg, pkg"
+        ],
+        "same_product": true
+      },
+      "verdict": "review"
+    },
+    {
+      "app_name": "Adobe Digital Editions",
+      "duplicate_confidence": "LOW",
+      "id": "5250ada5a5f6",
+      "keeper_confidence": "LOW",
+      "match_reasons": [
+        "same normalized name and code signing authority",
+        "same normalized name and source domain",
+        "same normalized recipe name",
+        "same url source",
+        "similar name plus weak identity match"
+      ],
+      "member_count": 2,
+      "members": [
+        {
+          "artifact_formats": [
+            "dmg",
+            "pkg"
+          ],
+          "codesig_authorities": [
+            "Apple Root CA",
+            "Developer ID Certification Authority",
+            "Developer ID Installer: Adobe Inc. (JQ525L2MZD)"
+          ],
+          "dependent_count": 2,
+          "dependent_repos": [
+            "hansen-m-recipes",
+            "novaksam-recipes"
+          ],
+          "description": "Downloads the latest version of Adobe Digital Editions.",
+          "display_name": "AdobeDigitalEditions",
+          "first_commit": "2014-02-27T12:19:46-05:00",
+          "has_arch_var": false,
+          "has_codesig": true,
+          "has_endofcheck": true,
+          "has_release_var": false,
+          "identifier": "com.github.hansen-m.download.AdobeDigitalEditions",
+          "input_vars": [
+            "NAME",
+            "SEARCH_PATTERN",
+            "SEARCH_URL"
+          ],
+          "name_key": "adobedigitaleditions",
+          "parent_recipe": "",
+          "processors": [
+            "URLTextSearcher",
+            "URLDownloader",
+            "EndOfCheckPhase",
+            "CodeSignatureVerifier"
+          ],
+          "rel_path": "Adobe/AdobeDigitalEditions.download.recipe",
+          "repo": "hansen-m-recipes",
+          "skip_reason": null,
+          "source_domain": "www.adobe.com",
+          "source_key": "www.adobe.com/solutions/ebook/digital-editions/download.html",
+          "source_type": "url"
+        },
+        {
+          "artifact_formats": [
+            "dmg",
+            "pkg"
+          ],
+          "codesig_authorities": [
+            "Apple Root CA",
+            "Developer ID Certification Authority",
+            "Developer ID Installer: Adobe Inc. (JQ525L2MZD)"
+          ],
+          "dependent_count": 2,
+          "dependent_repos": [
+            "joshua-d-miller-recipes"
+          ],
+          "description": "Downloads the latest Adobe Digital Editions.",
+          "display_name": "Adobe Digital Editions",
+          "first_commit": "2026-12-16T01:18:49-05:00",
+          "has_arch_var": false,
+          "has_codesig": true,
+          "has_endofcheck": true,
+          "has_release_var": false,
+          "identifier": "com.github.joshua-d-miller.download.AdobeDigitalEditions",
+          "input_vars": [
+            "NAME"
+          ],
+          "name_key": "adobedigitaleditions",
+          "parent_recipe": "",
+          "processors": [
+            "URLTextSearcher",
+            "URLDownloader",
+            "EndOfCheckPhase",
+            "CodeSignatureVerifier"
+          ],
+          "rel_path": "Adobe/AdobeDigitalEditions.download.recipe",
+          "repo": "joshua-d-miller-recipes",
+          "skip_reason": null,
+          "source_domain": "www.adobe.com",
+          "source_key": "www.adobe.com/solutions/ebook/digital-editions/download.html",
           "source_type": "url"
         }
       ],
@@ -33953,7 +35171,7 @@
             "dmg"
           ],
           "codesig_authorities": [
-            "identifier \"com.clevertouch.clevershare2\" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = LHZP4ZQ39M"
+            "identifier \"com.cvte.clevershare.mac\" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = P76M9BE8DQ"
           ],
           "dependent_count": 2,
           "dependent_repos": [
@@ -35804,107 +37022,6 @@
         "compatible_artifact": false,
         "notes": [
           "different artifact formats: dmg, pkg"
-        ],
-        "same_product": true
-      },
-      "verdict": "review"
-    },
-    {
-      "app_name": "Fathom",
-      "duplicate_confidence": "LOW",
-      "id": "ca2d3854ba73",
-      "keeper_confidence": "LOW",
-      "match_reasons": [
-        "same normalized recipe name"
-      ],
-      "member_count": 2,
-      "members": [
-        {
-          "artifact_formats": [
-            "dmg"
-          ],
-          "codesig_authorities": [
-            "identifier \"video.fathom.electron\" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = JH7GAYKCUH"
-          ],
-          "dependent_count": 2,
-          "dependent_repos": [
-            "almenscorner-recipes",
-            "dataJAR-recipes"
-          ],
-          "description": "Downloads the latest version of Fathom.\n\nNote: The following values have changed!\nTo download Apple Silicon use: \"dmg_arm64\" in the DOWNLOAD_ARCH variable\nTo download Intel use: \"dmg\" in the DOWNLOAD_ARCH variable",
-          "display_name": "Fathom",
-          "first_commit": "2024-07-24T14:57:40+01:00",
-          "has_arch_var": true,
-          "has_codesig": true,
-          "has_endofcheck": true,
-          "has_release_var": false,
-          "identifier": "com.github.dataJAR-recipes.download.Fathom",
-          "input_vars": [
-            "DOWNLOAD_ARCH",
-            "NAME"
-          ],
-          "name_key": "fathom",
-          "parent_recipe": "",
-          "processors": [
-            "URLDownloader",
-            "EndOfCheckPhase",
-            "CodeSignatureVerifier"
-          ],
-          "rel_path": "Fathom/Fathom.download.recipe",
-          "repo": "dataJAR-recipes",
-          "skip_reason": null,
-          "source_domain": "electron-update.fathom.video",
-          "source_key": "electron-update.fathom.video/download/dmg",
-          "source_type": "url"
-        },
-        {
-          "artifact_formats": [
-            "dmg",
-            "zip"
-          ],
-          "codesig_authorities": [
-            "identifier \"org.concord.fathom\" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = T8HS8WBPPQ"
-          ],
-          "dependent_count": 1,
-          "dependent_repos": [
-            "apizz-recipes"
-          ],
-          "description": "Downloads the latest version of Fathom.",
-          "display_name": "Fathom",
-          "first_commit": "2015-01-07T12:57:56-05:00",
-          "has_arch_var": false,
-          "has_codesig": true,
-          "has_endofcheck": true,
-          "has_release_var": false,
-          "identifier": "com.github.joshua-d-miller.download.fathom",
-          "input_vars": [
-            "DOWNLOAD_URL",
-            "NAME"
-          ],
-          "name_key": "fathom",
-          "parent_recipe": "",
-          "processors": [
-            "URLDownloader",
-            "EndOfCheckPhase",
-            "Unarchiver",
-            "Copier",
-            "CodeSignatureVerifier",
-            "FileFinder",
-            "PlistReader"
-          ],
-          "rel_path": "Fathom/Fathom.download.recipe",
-          "repo": "joshua-d-miller-recipes",
-          "skip_reason": null,
-          "source_domain": "fathom.concord.org",
-          "source_key": "fathom.concord.org/wp-content/uploads/software/fathom-installers.zip",
-          "source_type": "url"
-        }
-      ],
-      "skip_reason": "different artifact formats: dmg, zip",
-      "substitutability": {
-        "compatible_artifact": false,
-        "notes": [
-          "different artifact formats: dmg, zip"
         ],
         "same_product": true
       },
@@ -38384,6 +39501,107 @@
       "verdict": "review"
     },
     {
+      "app_name": "Logi Options+",
+      "duplicate_confidence": "LOW",
+      "id": "adb1b48f3700",
+      "keeper_confidence": "LOW",
+      "match_reasons": [
+        "same normalized recipe name"
+      ],
+      "member_count": 2,
+      "members": [
+        {
+          "artifact_formats": [
+            "zip"
+          ],
+          "codesig_authorities": [
+            "identifier \"com.logi.optionsplus.installer\" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = \"QED4VVPZWA\""
+          ],
+          "dependent_count": 1,
+          "dependent_repos": [
+            "joshua-d-miller-recipes"
+          ],
+          "description": "Downloads the latest Logi Options+ offline installer (includes every device depot, about 800 MB).",
+          "display_name": "Logi Options+",
+          "first_commit": "2026-12-16T01:18:50-05:00",
+          "has_arch_var": false,
+          "has_codesig": true,
+          "has_endofcheck": true,
+          "has_release_var": false,
+          "identifier": "com.github.joshua-d-miller.download.LogiOptionsPlus",
+          "input_vars": [
+            "NAME"
+          ],
+          "name_key": "logioptions",
+          "parent_recipe": "",
+          "processors": [
+            "URLDownloader",
+            "EndOfCheckPhase",
+            "Unarchiver",
+            "CodeSignatureVerifier",
+            "Versioner"
+          ],
+          "rel_path": "Logitech/LogiOptionsPlus.download.recipe",
+          "repo": "joshua-d-miller-recipes",
+          "skip_reason": null,
+          "source_domain": "download01.logi.com",
+          "source_key": "download01.logi.com/web/ftp/pub/techsupport/optionsplus/logioptionsplus_installer_offline.zip",
+          "source_type": "url"
+        },
+        {
+          "artifact_formats": [
+            "zip"
+          ],
+          "codesig_authorities": [
+            "identifier \"com.logi.optionsplus.installer\" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = QED4VVPZWA"
+          ],
+          "dependent_count": 1,
+          "dependent_repos": [
+            "smithjw-recipes"
+          ],
+          "description": "Downloads the latest verison of Logitech Options Plus Offline installer\nhttps://prosupport.logi.com/hc/en-gb/articles/6046882446359-Mass-installation-and-configuration-of-Logitech-Options-software#h.k97ihcogiap9\n",
+          "display_name": "Logi Options+",
+          "first_commit": "2026-06-05T17:05:34+10:00",
+          "has_arch_var": false,
+          "has_codesig": true,
+          "has_endofcheck": true,
+          "has_release_var": false,
+          "identifier": "com.github.smithjw.download.logi_options_plus",
+          "input_vars": [
+            "BYPASS_STOP_PROCESSING_IF_DOWNLOAD_UNCHANGED",
+            "DOWNLOAD_MISSING_FILE",
+            "NAME",
+            "SOFTWARE_TITLE"
+          ],
+          "name_key": "logioptions",
+          "parent_recipe": "",
+          "processors": [
+            "URLDownloaderPython",
+            "EndOfCheckPhase",
+            "StopProcessingIf",
+            "Unarchiver",
+            "FileFinder",
+            "CodeSignatureVerifier"
+          ],
+          "rel_path": "Logitech/Logi_Options_Plus.download.recipe.yaml",
+          "repo": "smithjw-recipes",
+          "skip_reason": null,
+          "source_domain": null,
+          "source_key": "processor:URLDownloaderPython",
+          "source_type": "unknown"
+        }
+      ],
+      "skip_reason": "low duplicate confidence; needs qualitative review",
+      "substitutability": {
+        "compatible_artifact": true,
+        "notes": [
+          "same artifact format: zip"
+        ],
+        "same_product": true
+      },
+      "verdict": "review"
+    },
+    {
       "app_name": "Logitech Control Center",
       "duplicate_confidence": "LOW",
       "id": "2ddbd58f13b8",
@@ -38478,6 +39696,98 @@
         "compatible_artifact": false,
         "notes": [
           "different artifact formats: pkg, zip"
+        ],
+        "same_product": true
+      },
+      "verdict": "review"
+    },
+    {
+      "app_name": "Loopdown",
+      "duplicate_confidence": "LOW",
+      "id": "cba4cba6121b",
+      "keeper_confidence": "LOW",
+      "match_reasons": [
+        "same normalized recipe name"
+      ],
+      "member_count": 2,
+      "members": [
+        {
+          "artifact_formats": [
+            "zip"
+          ],
+          "codesig_authorities": [],
+          "dependent_count": 1,
+          "dependent_repos": [
+            "andrewvalentine-recipes"
+          ],
+          "description": "Downloads the loopdown zip archive.\n",
+          "display_name": "loopdown",
+          "first_commit": "2024-03-21T10:52:56Z",
+          "has_arch_var": false,
+          "has_codesig": false,
+          "has_endofcheck": true,
+          "has_release_var": false,
+          "identifier": "com.github.andrewvalentine.download.loopdown",
+          "input_vars": [
+            "NAME"
+          ],
+          "name_key": "loopdown",
+          "parent_recipe": "",
+          "processors": [
+            "URLTextSearcher",
+            "URLDownloader",
+            "EndOfCheckPhase"
+          ],
+          "rel_path": "loopdown/loopdown.download.recipe.yaml",
+          "repo": "andrewvalentine-recipes",
+          "skip_reason": null,
+          "source_domain": "api.github.com",
+          "source_key": "api.github.com/repos/carlashley/loopdown/releases/latest",
+          "source_type": "url"
+        },
+        {
+          "artifact_formats": [
+            "zip"
+          ],
+          "codesig_authorities": [],
+          "dependent_count": 1,
+          "dependent_repos": [
+            "davidbpirie-recipes"
+          ],
+          "description": "Downloads the latest version of Loopdown from GitHub as a\nzip file, then unarchives the app.\n",
+          "display_name": "Loopdown",
+          "first_commit": "2026-12-15T16:09:50+11:00",
+          "has_arch_var": false,
+          "has_codesig": false,
+          "has_endofcheck": true,
+          "has_release_var": false,
+          "identifier": "com.github.davidbpirie.download.Loopdown",
+          "input_vars": [
+            "GITHUB_REPO",
+            "INCLUDE_PRERELEASES",
+            "NAME"
+          ],
+          "name_key": "loopdown",
+          "parent_recipe": "",
+          "processors": [
+            "GitHubReleasesInfoProvider",
+            "URLDownloader",
+            "EndOfCheckPhase",
+            "Unarchiver"
+          ],
+          "rel_path": "Carl Ashley/Loopdown.download.recipe.yaml",
+          "repo": "davidbpirie-recipes",
+          "skip_reason": null,
+          "source_domain": "github.com",
+          "source_key": "carlashley/loopdown",
+          "source_type": "github"
+        }
+      ],
+      "skip_reason": "low duplicate confidence; needs qualitative review",
+      "substitutability": {
+        "compatible_artifact": true,
+        "notes": [
+          "same artifact format: zip"
         ],
         "same_product": true
       },
@@ -38638,7 +39948,7 @@
           "codesig_authorities": [
             "identifier \"org.lyx.lyx\" and certificate leaf = H\"bc48ff7941c33f70838298a129f92745a39e654b\""
           ],
-          "dependent_count": 1,
+          "dependent_count": 2,
           "dependent_repos": [
             "joshua-d-miller-recipes"
           ],
@@ -38768,104 +40078,6 @@
         "compatible_artifact": false,
         "notes": [
           "different artifact formats: tbz2, zip"
-        ],
-        "same_product": true
-      },
-      "verdict": "review"
-    },
-    {
-      "app_name": "mBlock",
-      "duplicate_confidence": "LOW",
-      "id": "ab1ca5bdf7ef",
-      "keeper_confidence": "LOW",
-      "match_reasons": [
-        "same normalized name and source domain",
-        "same normalized recipe name",
-        "similar name plus weak identity match"
-      ],
-      "member_count": 2,
-      "members": [
-        {
-          "artifact_formats": [
-            "dmg"
-          ],
-          "codesig_authorities": [
-            "identifier \"cc.mblock\" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = XWN8AWFG9J"
-          ],
-          "dependent_count": 1,
-          "dependent_repos": [
-            "ahousseini-recipes"
-          ],
-          "description": "Downloads the latest version of mBlock.",
-          "display_name": "mBlock",
-          "first_commit": "2020-06-19T09:57:20+02:00",
-          "has_arch_var": true,
-          "has_codesig": true,
-          "has_endofcheck": true,
-          "has_release_var": false,
-          "identifier": "com.github.ahousseini-recipes.download.mBlock",
-          "input_vars": [
-            "ARCH",
-            "NAME"
-          ],
-          "name_key": "mblock",
-          "parent_recipe": "",
-          "processors": [
-            "URLDownloader",
-            "EndOfCheckPhase",
-            "CodeSignatureVerifier"
-          ],
-          "rel_path": "mBlock/mBlock.download.recipe",
-          "repo": "ahousseini-recipes",
-          "skip_reason": null,
-          "source_domain": "s.mblock.cc",
-          "source_key": "s.mblock.cc/download/pc-mac-arm",
-          "source_type": "url"
-        },
-        {
-          "artifact_formats": [
-            "pkg"
-          ],
-          "codesig_authorities": [
-            "Apple Root CA",
-            "Developer ID Certification Authority",
-            "Developer ID Installer: Makeblock Co., Ltd. (XWN8AWFG9J)"
-          ],
-          "dependent_count": 1,
-          "dependent_repos": [
-            "joshua-d-miller-recipes"
-          ],
-          "description": "Downloads the latest version of mBlock",
-          "display_name": "mBlock",
-          "first_commit": "2021-04-30T13:41:55-04:00",
-          "has_arch_var": false,
-          "has_codesig": true,
-          "has_endofcheck": true,
-          "has_release_var": false,
-          "identifier": "com.github.joshua-d-miller.download.mblock",
-          "input_vars": [
-            "NAME"
-          ],
-          "name_key": "mblock",
-          "parent_recipe": "",
-          "processors": [
-            "URLDownloader",
-            "EndOfCheckPhase",
-            "CodeSignatureVerifier"
-          ],
-          "rel_path": "makeblock/mBlock.download.recipe",
-          "repo": "joshua-d-miller-recipes",
-          "skip_reason": null,
-          "source_domain": "s.mblock.cc",
-          "source_key": "s.mblock.cc/download/pc-mac",
-          "source_type": "url"
-        }
-      ],
-      "skip_reason": "different artifact formats: dmg, pkg",
-      "substitutability": {
-        "compatible_artifact": false,
-        "notes": [
-          "different artifact formats: dmg, pkg"
         ],
         "same_product": true
       },
@@ -40304,6 +41516,113 @@
       "verdict": "review"
     },
     {
+      "app_name": "Prezi Video",
+      "duplicate_confidence": "LOW",
+      "id": "3b4baf726d80",
+      "keeper_confidence": "LOW",
+      "match_reasons": [
+        "same normalized name and code signing authority",
+        "same normalized name and source domain",
+        "same normalized recipe name",
+        "same sparkle source",
+        "similar name plus weak identity match"
+      ],
+      "member_count": 2,
+      "members": [
+        {
+          "artifact_formats": [
+            "dmg",
+            "pkg"
+          ],
+          "codesig_authorities": [
+            "Apple Root CA",
+            "Developer ID Certification Authority",
+            "Developer ID Installer: Prezi Inc. (G3FPFFW4NC)"
+          ],
+          "dependent_count": 1,
+          "dependent_repos": [
+            "aanklewicz-recipes"
+          ],
+          "description": "Downloads the latest version of Prezi Video.",
+          "display_name": "Prezi Video",
+          "first_commit": "2021-02-01T13:03:12-05:00",
+          "has_arch_var": false,
+          "has_codesig": true,
+          "has_endofcheck": true,
+          "has_release_var": false,
+          "identifier": "com.github.aanklewicz.download.PreziVideo",
+          "input_vars": [
+            "NAME"
+          ],
+          "name_key": "prezivideo",
+          "parent_recipe": "",
+          "processors": [
+            "SparkleUpdateInfoProvider",
+            "URLDownloader",
+            "EndOfCheckPhase",
+            "CodeSignatureVerifier"
+          ],
+          "rel_path": "PreziVideo/Prezi Video.download.recipe",
+          "repo": "aanklewicz-recipes",
+          "skip_reason": null,
+          "source_domain": "s3.amazonaws.com",
+          "source_key": "s3.amazonaws.com/prezidesktop/assets/mac/prezi-video/updates/prezi-video.xml",
+          "source_type": "sparkle"
+        },
+        {
+          "artifact_formats": [
+            "pkg",
+            "zip"
+          ],
+          "codesig_authorities": [
+            "Apple Root CA",
+            "Developer ID Certification Authority",
+            "Developer ID Installer: Prezi Inc. (G3FPFFW4NC)"
+          ],
+          "dependent_count": 3,
+          "dependent_repos": [
+            "joshua-d-miller-recipes",
+            "moofit-recipes"
+          ],
+          "description": "Downloads the latest Prezi Video. Prezi Classic is no longer distributed.",
+          "display_name": "Prezi Video",
+          "first_commit": "2014-02-19T15:59:43-05:00",
+          "has_arch_var": false,
+          "has_codesig": true,
+          "has_endofcheck": true,
+          "has_release_var": false,
+          "identifier": "com.github.joshua-d-miller.download.prezi",
+          "input_vars": [
+            "NAME"
+          ],
+          "name_key": "prezivideo",
+          "parent_recipe": "",
+          "processors": [
+            "SparkleUpdateInfoProvider",
+            "URLDownloader",
+            "EndOfCheckPhase",
+            "Unarchiver",
+            "CodeSignatureVerifier"
+          ],
+          "rel_path": "Prezi/Prezi.download.recipe",
+          "repo": "joshua-d-miller-recipes",
+          "skip_reason": null,
+          "source_domain": "s3.amazonaws.com",
+          "source_key": "s3.amazonaws.com/prezidesktop/assets/mac/prezi-video/updates/prezi-video.xml",
+          "source_type": "sparkle"
+        }
+      ],
+      "skip_reason": "different artifact formats: dmg, pkg, zip",
+      "substitutability": {
+        "compatible_artifact": false,
+        "notes": [
+          "different artifact formats: dmg, pkg, zip"
+        ],
+        "same_product": true
+      },
+      "verdict": "review"
+    },
+    {
       "app_name": "PrismaAccessBrowser",
       "duplicate_confidence": "LOW",
       "id": "169a934c40d0",
@@ -40941,107 +42260,6 @@
         "compatible_artifact": false,
         "notes": [
           "different artifact formats: dmg, zip"
-        ],
-        "same_product": true
-      },
-      "verdict": "review"
-    },
-    {
-      "app_name": "ReiKey",
-      "duplicate_confidence": "LOW",
-      "id": "f89594872a4c",
-      "keeper_confidence": "LOW",
-      "match_reasons": [
-        "same normalized recipe name"
-      ],
-      "member_count": 2,
-      "members": [
-        {
-          "artifact_formats": [
-            "zip"
-          ],
-          "codesig_authorities": [
-            "anchor apple generic and identifier \"com.objective-see.reikey\" and (certificate leaf[field.1.2.840.113635.100.6.1.9] /* exists */ or certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = VBG97UB4TA)"
-          ],
-          "dependent_count": 2,
-          "dependent_repos": [
-            "almenscorner-recipes",
-            "dataJAR-recipes"
-          ],
-          "description": "Downloads latest version of the ReiKey.",
-          "display_name": "ReiKey",
-          "first_commit": "2024-06-02T18:19:19+01:00",
-          "has_arch_var": false,
-          "has_codesig": true,
-          "has_endofcheck": true,
-          "has_release_var": false,
-          "identifier": "com.github.dataJAR-recipes.download.ReiKey",
-          "input_vars": [
-            "NAME"
-          ],
-          "name_key": "reikey",
-          "parent_recipe": "",
-          "processors": [
-            "URLTextSearcher",
-            "URLDownloader",
-            "EndOfCheckPhase",
-            "Unarchiver",
-            "CodeSignatureVerifier"
-          ],
-          "rel_path": "ReiKey/ReiKey.download.recipe",
-          "repo": "dataJAR-recipes",
-          "skip_reason": null,
-          "source_domain": "objective-see.org",
-          "source_key": "objective-see.org/tools.html",
-          "source_type": "url"
-        },
-        {
-          "artifact_formats": [
-            "zip"
-          ],
-          "codesig_authorities": [
-            "anchor apple generic and identifier \"com.objectiveSee.ReiKey-Installer\" and (certificate leaf[field.1.2.840.113635.100.6.1.9] /* exists */ or certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = VBG97UB4TA)"
-          ],
-          "dependent_count": 2,
-          "dependent_repos": [
-            "oliverweinm-recipes",
-            "peshay-recipes"
-          ],
-          "description": "Downloads the latest version of ReiKey persistent OS component install monitor.",
-          "display_name": "ReiKey",
-          "first_commit": "2019-01-22T14:08:03+01:00",
-          "has_arch_var": false,
-          "has_codesig": true,
-          "has_endofcheck": true,
-          "has_release_var": false,
-          "identifier": "com.github.peshay.download.ReiKey",
-          "input_vars": [
-            "DOWNLOAD_PAGE_URL",
-            "NAME"
-          ],
-          "name_key": "reikey",
-          "parent_recipe": "",
-          "processors": [
-            "URLTextSearcher",
-            "URLDownloader",
-            "EndOfCheckPhase",
-            "Unarchiver",
-            "FileFinder",
-            "CodeSignatureVerifier"
-          ],
-          "rel_path": "Objective-See/ReiKey.download.recipe",
-          "repo": "peshay-recipes",
-          "skip_reason": null,
-          "source_domain": "objective-see.com",
-          "source_key": "objective-see.com/products/reikey.html",
-          "source_type": "url"
-        }
-      ],
-      "skip_reason": "low duplicate confidence; needs qualitative review",
-      "substitutability": {
-        "compatible_artifact": true,
-        "notes": [
-          "same artifact format: zip"
         ],
         "same_product": true
       },
@@ -41840,6 +43058,101 @@
         "compatible_artifact": false,
         "notes": [
           "different artifact formats: pkg, zip"
+        ],
+        "same_product": true
+      },
+      "verdict": "review"
+    },
+    {
+      "app_name": "Silhouette Studio",
+      "duplicate_confidence": "LOW",
+      "id": "405064d62fdb",
+      "keeper_confidence": "LOW",
+      "match_reasons": [
+        "same normalized recipe name"
+      ],
+      "member_count": 2,
+      "members": [
+        {
+          "artifact_formats": [
+            "dmg"
+          ],
+          "codesig_authorities": [
+            "identifier \"com.silhouettesoftware.Silhouette-Studio\" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = TAX3B9PB9G"
+          ],
+          "dependent_count": 1,
+          "dependent_repos": [
+            "ahousseini-recipes"
+          ],
+          "description": "Downloads the latest version of Silhouette Studio.",
+          "display_name": "Silhouette Studio",
+          "first_commit": "2020-06-04T21:19:39+02:00",
+          "has_arch_var": false,
+          "has_codesig": true,
+          "has_endofcheck": true,
+          "has_release_var": false,
+          "identifier": "com.github.ahousseini-recipes.download.SilhouetteStudio",
+          "input_vars": [
+            "NAME"
+          ],
+          "name_key": "silhouettestudio",
+          "parent_recipe": "",
+          "processors": [
+            "HomebrewCaskURL",
+            "URLDownloader",
+            "EndOfCheckPhase",
+            "CodeSignatureVerifier"
+          ],
+          "rel_path": "SilhouetteStudio/SilhouetteStudio.download.recipe",
+          "repo": "ahousseini-recipes",
+          "skip_reason": null,
+          "source_domain": null,
+          "source_key": "processor:HomebrewCaskURL",
+          "source_type": "unknown"
+        },
+        {
+          "artifact_formats": [
+            "dmg"
+          ],
+          "codesig_authorities": [
+            "identifier \"com.silhouettesoftware.Silhouette-Studio\" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = \"TAX3B9PB9G\""
+          ],
+          "dependent_count": 2,
+          "dependent_repos": [
+            "joshua-d-miller-recipes"
+          ],
+          "description": "Downloads the latest Silhouette Studio.",
+          "display_name": "Silhouette Studio",
+          "first_commit": "2020-10-16T17:37:24-04:00",
+          "has_arch_var": false,
+          "has_codesig": true,
+          "has_endofcheck": true,
+          "has_release_var": false,
+          "identifier": "com.github.joshua-d-miller.download.SilhouetteStudio",
+          "input_vars": [
+            "NAME"
+          ],
+          "name_key": "silhouettestudio",
+          "parent_recipe": "",
+          "processors": [
+            "URLTextSearcher",
+            "URLDownloader",
+            "EndOfCheckPhase",
+            "CodeSignatureVerifier"
+          ],
+          "rel_path": "Silhouette/SilhouetteStudio.download.recipe",
+          "repo": "joshua-d-miller-recipes",
+          "skip_reason": null,
+          "source_domain": "www.silhouetteamerica.com",
+          "source_key": "www.silhouetteamerica.com/software/legacy/id/3",
+          "source_type": "url"
+        }
+      ],
+      "skip_reason": "low duplicate confidence; needs qualitative review",
+      "substitutability": {
+        "compatible_artifact": true,
+        "notes": [
+          "same artifact format: dmg"
         ],
         "same_product": true
       },
@@ -42778,6 +44091,114 @@
         "compatible_artifact": true,
         "notes": [
           "same artifact format: dmg"
+        ],
+        "same_product": true
+      },
+      "verdict": "review"
+    },
+    {
+      "app_name": "Splashtop Streamer",
+      "duplicate_confidence": "LOW",
+      "id": "bdfe41d4df12",
+      "keeper_confidence": "LOW",
+      "match_reasons": [
+        "same normalized name and code signing authority",
+        "same normalized name and source domain",
+        "same normalized recipe name",
+        "same url source",
+        "similar name plus weak identity match"
+      ],
+      "member_count": 2,
+      "members": [
+        {
+          "artifact_formats": [
+            "dmg",
+            "pkg"
+          ],
+          "codesig_authorities": [
+            "Apple Root CA",
+            "Developer ID Certification Authority",
+            "Developer ID Installer: Splashtop Inc. (CPQQ3AW49Y)"
+          ],
+          "dependent_count": 2,
+          "dependent_repos": [
+            "joshua-d-miller-recipes"
+          ],
+          "description": "Downloads the latest Splashtop Streamer.",
+          "display_name": "Splashtop Streamer",
+          "first_commit": "2026-12-16T01:18:49-05:00",
+          "has_arch_var": false,
+          "has_codesig": true,
+          "has_endofcheck": true,
+          "has_release_var": false,
+          "identifier": "com.github.joshua-d-miller.download.SplashtopStreamer",
+          "input_vars": [
+            "NAME"
+          ],
+          "name_key": "splashtopstreamer",
+          "parent_recipe": "",
+          "processors": [
+            "URLDownloader",
+            "EndOfCheckPhase",
+            "CodeSignatureVerifier"
+          ],
+          "rel_path": "Splashtop/SplashtopStreamer.download.recipe",
+          "repo": "joshua-d-miller-recipes",
+          "skip_reason": null,
+          "source_domain": "my.splashtop.com",
+          "source_key": "my.splashtop.com/csrs/mac",
+          "source_type": "url"
+        },
+        {
+          "artifact_formats": [
+            "dmg",
+            "pkg"
+          ],
+          "codesig_authorities": [
+            "Apple Root CA",
+            "Developer ID Certification Authority",
+            "Developer ID Installer: Splashtop Inc. (CPQQ3AW49Y)"
+          ],
+          "dependent_count": 2,
+          "dependent_repos": [
+            "nstrauss-recipes",
+            "peetinc-recipes"
+          ],
+          "description": "Downloads the latest version of Splashtop Streamer.",
+          "display_name": "SplashtopStreamer",
+          "first_commit": "2019-11-13T17:02:55-07:00",
+          "has_arch_var": false,
+          "has_codesig": true,
+          "has_endofcheck": true,
+          "has_release_var": false,
+          "identifier": "com.github.peetinc.download.SplashtopStreamer",
+          "input_vars": [
+            "DOWNLOAD_URL",
+            "NAME"
+          ],
+          "name_key": "splashtopstreamer",
+          "parent_recipe": "",
+          "processors": [
+            "URLDownloader",
+            "EndOfCheckPhase",
+            "CodeSignatureVerifier",
+            "FlatPkgUnpacker",
+            "PkgPayloadUnpacker",
+            "Versioner"
+          ],
+          "rel_path": "SplashtopStreamer/SplashtopStreamer.download.recipe",
+          "repo": "peetinc-recipes",
+          "skip_reason": null,
+          "source_domain": "my.splashtop.com",
+          "source_key": "my.splashtop.com/csrs/mac",
+          "source_type": "url"
+        }
+      ],
+      "skip_reason": "different artifact formats: dmg, pkg",
+      "substitutability": {
+        "compatible_artifact": false,
+        "notes": [
+          "different artifact formats: dmg, pkg"
         ],
         "same_product": true
       },
@@ -44851,8 +46272,10 @@
           "artifact_formats": [
             "dmg"
           ],
-          "codesig_authorities": [],
-          "dependent_count": 1,
+          "codesig_authorities": [
+            "identifier \"com.viber.osx\" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = \"86ZW9CB9ZQ\""
+          ],
+          "dependent_count": 2,
           "dependent_repos": [
             "joshua-d-miller-recipes"
           ],
@@ -44860,7 +46283,7 @@
           "display_name": "Viber",
           "first_commit": "2014-08-01T10:11:15-04:00",
           "has_arch_var": false,
-          "has_codesig": false,
+          "has_codesig": true,
           "has_endofcheck": true,
           "has_release_var": false,
           "identifier": "com.github.joshua-d-miller.download.viber",
@@ -44871,7 +46294,8 @@
           "parent_recipe": "",
           "processors": [
             "URLDownloader",
-            "EndOfCheckPhase"
+            "EndOfCheckPhase",
+            "CodeSignatureVerifier"
           ],
           "rel_path": "Viber/Viber.download.recipe",
           "repo": "joshua-d-miller-recipes",
@@ -45610,12 +47034,12 @@
           "has_release_var": false,
           "identifier": "com.github.n8felton.download.xerox.printdriver",
           "input_vars": [
+            "CONTENT_ID",
             "NAME"
           ],
           "name_key": "xeroxprintdriver",
           "parent_recipe": "",
           "processors": [
-            "URLTextSearcher",
             "URLDownloader",
             "EndOfCheckPhase",
             "CodeSignatureVerifier"
@@ -45624,7 +47048,7 @@
           "repo": "n8felton-recipes",
           "skip_reason": null,
           "source_domain": "www.support.xerox.com",
-          "source_key": "www.support.xerox.com/en-us/product/versalink-c7020-c7025-c7030/downloads",
+          "source_key": "www.support.xerox.com/download/172139",
           "source_type": "url"
         },
         {
@@ -49878,32 +51302,32 @@
   ],
   "summary": {
     "duplicate_confidence": {
-      "HIGH": 101,
-      "LOW": 149,
-      "MEDIUM": 98
+      "HIGH": 107,
+      "LOW": 152,
+      "MEDIUM": 99
     },
-    "generated_at": "2026-12-14T18:02:10.687807+00:00",
+    "generated_at": "2026-12-21T09:44:20.642502+00:00",
     "keeper_confidence": {
-      "HIGH": 11,
-      "LOW": 211,
-      "MEDIUM": 50,
-      "NONE": 76
+      "HIGH": 12,
+      "LOW": 217,
+      "MEDIUM": 52,
+      "NONE": 77
     },
     "scan": {
-      "download_recipes": 4750,
+      "download_recipes": 4762,
       "skipped": {
-        "child_of_download": 113,
-        "deprecated": 579,
+        "child_of_download": 118,
+        "deprecated": 573,
         "package_required": 22,
-        "windows": 278
+        "windows": 280
       },
-      "total_recipe_files": 19518
+      "total_recipe_files": 19591
     },
-    "total_sets": 348,
+    "total_sets": 358,
     "verdicts": {
-      "recommend": 150,
-      "review": 122,
-      "skip": 76
+      "recommend": 156,
+      "review": 125,
+      "skip": 77
     }
   }
 }
